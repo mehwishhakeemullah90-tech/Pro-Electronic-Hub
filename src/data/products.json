@@ -1,0 +1,4420 @@
+{
+ "categories": [
+  {
+   "slug": "refrigerators",
+   "name": "Refrigerators",
+   "description": "Single door, E Star, inverter, side-by-side and T-door refrigerators.",
+   "heroProduct": "hrf-438ifga"
+  },
+  {
+   "slug": "air-conditioners",
+   "name": "Air Conditioners",
+   "description": "Inverter, solar hybrid, cabinet and cassette air conditioners.",
+   "heroProduct": "hsu-13hfn-013wdc-w-t3"
+  },
+  {
+   "slug": "washing-machines",
+   "name": "Washing Machines",
+   "description": "Front load, washer-dryer and twin-tub washing machines.",
+   "heroProduct": "hw80-bp12929s3"
+  },
+  {
+   "slug": "led-tvs",
+   "name": "LED TVs",
+   "description": "Google TV, QLED and Mini LED televisions from 40\" to 100\".",
+   "heroProduct": "h55s85gux"
+  },
+  {
+   "slug": "deep-freezers",
+   "name": "Deep Freezers",
+   "description": "Inverter chest and twin-compartment deep freezers.",
+   "heroProduct": "hdf-245inv"
+  }
+ ],
+ "products": [
+  {
+   "id": "hr-66b",
+   "wpId": 34,
+   "category": "refrigerators",
+   "model": "HR-66B",
+   "name": "Haier HR-66B",
+   "series": "Mini Cool",
+   "image": "images/products/Haier-HR-66B.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HR-66B/HR-66B_1.jpg",
+    "/Haier-Photos/Refrigerators/HR-66B/HR-66B_2.jpg",
+    "/Haier-Photos/Refrigerators/HR-66B/HR-66B_3.jpg",
+    "/Haier-Photos/Refrigerators/HR-66B/HR-66B_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020241113478790889698_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hr-66b.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "Single door, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 72 L; net and compartment volumes pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "H×W×D 476×494×540 mm"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Voltage",
+     "180–240 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate ST"
+    ],
+    [
+     "Weight",
+     "18 kg"
+    ],
+    [
+     "Colour",
+     "black"
+    ],
+    [
+     "Feature",
+     "Compact design, low noise, ice box, integrated handle"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hr-136b",
+   "wpId": 35,
+   "category": "refrigerators",
+   "model": "HR-136B",
+   "name": "Haier HR-136B",
+   "series": "Mini Cool",
+   "image": "images/products/Haier-HR-136B.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HR-136B/HR-136B_1.jpg",
+    "/Haier-Photos/Refrigerators/HR-136B/HR-136B_2.jpg",
+    "/Haier-Photos/Refrigerators/HR-136B/HR-136B_3.jpg",
+    "/Haier-Photos/Refrigerators/HR-136B/HR-136B_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020210809647307562875_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hr-136b.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "Single door, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 90 L, net 90 L (fridge 80, freezer 10)"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Voltage",
+     "180–240 V"
+    ],
+    [
+     "Refrigerant",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Climate class",
+     "climate ST"
+    ],
+    [
+     "Weight",
+     "19 kg"
+    ],
+    [
+     "Colour",
+     "black metal"
+    ],
+    [
+     "Feature",
+     "Compact design, low noise, ice box, integrated handle"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-186ebs",
+   "wpId": 36,
+   "category": "refrigerators",
+   "model": "HRF-186EBS",
+   "name": "Haier HRF-186EBS",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-186EBS.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-186EBS/HRF-186EBS_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-186EBS/HRF-186EBS_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-186EBS/HRF-186EBS_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-186EBS/HRF-186EBS_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020211217685642523003_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-186ebs.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 186 L, net 156 L (fridge 102, freezer 54)"
+    ],
+    [
+     "Dimensions",
+     "H×W×D 1270×475×520 mm"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Voltage",
+     "125–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "33 kg"
+    ],
+    [
+     "Colour",
+     "silver"
+    ],
+    [
+     "Feature",
+     "1-hour icing (1HIT), faster cooling & freezing"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-216ebs",
+   "wpId": 37,
+   "category": "refrigerators",
+   "model": "HRF-216EBS",
+   "name": "Haier HRF-216EBS",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-216EBS.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-216EBS/HRF-216EBS_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-216EBS/HRF-216EBS_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-216EBS/HRF-216EBS_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-216EBS/HRF-216EBS_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020210222457757054436_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-216ebs.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 216 L, net 186 L (fridge 109, freezer 77)"
+    ],
+    [
+     "Dimensions",
+     "H×W×D 1270×550×560"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Voltage",
+     "125–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "45 kg"
+    ],
+    [
+     "Colour",
+     "silver"
+    ],
+    [
+     "Feature",
+     "1HIT, faster cooling & freezing"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-216epr",
+   "wpId": 38,
+   "category": "refrigerators",
+   "model": "HRF-216EPR",
+   "name": "Haier HRF-216EPR",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-216EPR.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-216EPR/HRF-216EPR_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-216EPR/HRF-216EPR_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-216EPR/HRF-216EPR_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-216EPR/HRF-216EPR_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020210223496300226886_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-216epr.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 216 L, net 186 L (fridge 109, freezer 77)"
+    ],
+    [
+     "Dimensions",
+     "H×W×D 1270×550×560"
+    ],
+    [
+     "Compressor",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Voltage",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "45 kg"
+    ],
+    [
+     "Colour",
+     "red glass door"
+    ],
+    [
+     "Feature",
+     "Faster cooling & freezing, digital control with 4 sensors"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-246ebs",
+   "wpId": 39,
+   "category": "refrigerators",
+   "model": "HRF-246EBS",
+   "name": "Haier HRF-246EBS",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-246EBS.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-246EBS/HRF-246EBS_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-246EBS/HRF-246EBS_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-246EBS/HRF-246EBS_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-246EBS/HRF-246EBS_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020210219520658035204_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-246ebs.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 246 L, net 216 L (fridge 139, freezer 77)"
+    ],
+    [
+     "Dimensions",
+     "H×W×D 1420×550×560"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Voltage",
+     "125–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "48 kg"
+    ],
+    [
+     "Colour",
+     "silver"
+    ],
+    [
+     "Feature",
+     "1HIT, faster cooling & freezing, LED light, 2 ice trays"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-246epr",
+   "wpId": 40,
+   "category": "refrigerators",
+   "model": "HRF-246EPR",
+   "name": "Haier HRF-246EPR",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-246EPR.png",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-246EPR/HRF-246EPR_1.png",
+    "/Haier-Photos/Refrigerators/HRF-246EPR/HRF-246EPR_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-246EPR/HRF-246EPR_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-246EPR/HRF-246EPR_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020190926589082165753_1200.png",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-246epr.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 246 L, net 216 L (fridge 139, freezer 77)"
+    ],
+    [
+     "Dimensions",
+     "H×W×D 1420×550×560 mm"
+    ],
+    [
+     "Compressor",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Voltage",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "48 kg"
+    ],
+    [
+     "Colour",
+     "red"
+    ],
+    [
+     "Feature",
+     "Faster cooling & freezing, 1HIT"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-276ebs",
+   "wpId": 41,
+   "category": "refrigerators",
+   "model": "HRF-276EBS",
+   "name": "Haier HRF-276EBS",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-276EBS.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-276EBS/HRF-276EBS_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-276EBS/HRF-276EBS_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-276EBS/HRF-276EBS_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-276EBS/HRF-276EBS_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020210219506286534312_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-276ebs.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 276 L, net 246 L (fridge 169, freezer 77)"
+    ],
+    [
+     "Dimensions",
+     "H×W×D 1515×550×560"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Voltage",
+     "125–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "50 kg"
+    ],
+    [
+     "Colour",
+     "silver"
+    ],
+    [
+     "Feature",
+     "1HIT, faster cooling & freezing, LED light, 2 ice trays"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-276epr",
+   "wpId": 42,
+   "category": "refrigerators",
+   "model": "HRF-276EPR",
+   "name": "Haier HRF-276EPR",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-276EPR.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-276EPR/HRF-276EPR_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-276EPR/HRF-276EPR_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-276EPR/HRF-276EPR_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-276EPR/HRF-276EPR_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020200916510832725810_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-276epr.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 276 L, net 246 L (fridge 169, freezer 77)"
+    ],
+    [
+     "Dimensions",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Voltage",
+     "125–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "50 kg"
+    ],
+    [
+     "Colour",
+     "red"
+    ],
+    [
+     "Temperature",
+     "1HIT, 5-way evaporator, −25°C deep freezing"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-316epr",
+   "wpId": 43,
+   "category": "refrigerators",
+   "model": "HRF-316EPR",
+   "name": "Haier HRF-316EPR",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-316EPR.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-316EPR/HRF-316EPR_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316EPR/HRF-316EPR_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316EPR/HRF-316EPR_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316EPR/HRF-316EPR_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020260728487626240097_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-316epr.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 316 L, net 286 L (fridge 193, freezer 93)"
+    ],
+    [
+     "Dimensions",
+     "1515×595×575 mm"
+    ],
+    [
+     "Compressor",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Voltage",
+     "125–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "53 kg"
+    ],
+    [
+     "Colour",
+     "red"
+    ],
+    [
+     "Feature",
+     "1HIT, faster cooling & freezing, HCS freshness"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-346epb",
+   "wpId": 44,
+   "category": "refrigerators",
+   "model": "HRF-346EPB",
+   "name": "Haier HRF-346EPB",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-346EPB.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-346EPB/HRF-346EPB_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346EPB/HRF-346EPB_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346EPB/HRF-346EPB_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346EPB/HRF-346EPB_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020260727724393789799_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-346epr.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 346 L; net and compartment volumes pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "1650×595×575 mm"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Voltage",
+     "125–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "58 kg"
+    ],
+    [
+     "Feature",
+     "1HIT, faster cooling & freezing"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-368epr",
+   "wpId": 45,
+   "category": "refrigerators",
+   "model": "HRF-368EPR",
+   "name": "Haier HRF-368EPR",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-368EPR.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-368EPR/HRF-368EPR_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-368EPR/HRF-368EPR_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-368EPR/HRF-368EPR_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-368EPR/HRF-368EPR_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020200919706903671906_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-368epr.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 368 L, net 338 L (fridge 218, freezer 120)"
+    ],
+    [
+     "Dimensions",
+     "1575×660×610 mm"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Voltage",
+     "125–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "70 kg"
+    ],
+    [
+     "Colour",
+     "red"
+    ],
+    [
+     "Feature",
+     "1HIT, faster cooling & freezing"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-398epr",
+   "wpId": 46,
+   "category": "refrigerators",
+   "model": "HRF-398EPR",
+   "name": "Haier HRF-398EPR",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-398EPR.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-398EPR/HRF-398EPR_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-398EPR/HRF-398EPR_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-398EPR/HRF-398EPR_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-398EPR/HRF-398EPR_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020200921609102895138_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-398epr.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 398 L, net 368 L (fridge 248, freezer 120)"
+    ],
+    [
+     "Dimensions",
+     "1675×660×610 mm"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Voltage",
+     "125–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "73 kg"
+    ],
+    [
+     "Colour",
+     "red"
+    ],
+    [
+     "Temperature",
+     "1HIT, 5-way evaporator, −25°C deep freezing"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-438epb",
+   "wpId": 47,
+   "category": "refrigerators",
+   "model": "HRF-438EPB",
+   "name": "Haier HRF-438EPB",
+   "series": "E Star",
+   "image": "images/products/Haier-HRF-438EPB.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-438EPB/HRF-438EPB_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-438EPB/HRF-438EPB_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-438EPB/HRF-438EPB_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-438EPB/HRF-438EPB_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020200921677837226549_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-438epb.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "E-Star, direct cool"
+    ],
+    [
+     "Capacity",
+     "Gross 438 L, net 408 L (fridge 288, freezer 120)"
+    ],
+    [
+     "Dimensions",
+     "1775×660×610 mm"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Voltage",
+     "125–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "76 kg"
+    ],
+    [
+     "Colour",
+     "black"
+    ],
+    [
+     "Temperature",
+     "1HIT, 5-way evaporator, −25°C deep freezing"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-538epg",
+   "wpId": 48,
+   "category": "refrigerators",
+   "model": "HRF-538EPG",
+   "name": "Haier HRF-538EPG",
+   "series": "E Star",
+   "image": null,
+   "imageSource": null,
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-538epg.shtml",
+   "specs": [
+    [
+     "Feature",
+     "E-Star"
+    ],
+    [
+     "Dimensions",
+     "1775×760×630 mm"
+    ],
+    [
+     "Capacity",
+     "Gross 538 L; net capacity pending Haier confirmation"
+    ],
+    [
+     "Compressor",
+     "regular compressor"
+    ],
+    [
+     "Cooling",
+     "direct cool"
+    ],
+    [
+     "Voltage",
+     "150–260 V"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Feature",
+     "1-hour icing"
+    ],
+    [
+     "Feature",
+     "removable gasket"
+    ],
+    [
+     "Feature",
+     "LED light"
+    ],
+    [
+     "Weight",
+     "76 kg"
+    ],
+    [
+     "Colour",
+     "green"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-316ippa",
+   "wpId": 49,
+   "category": "refrigerators",
+   "model": "HRF-316IPPA",
+   "name": "Haier HRF-316IPPA",
+   "series": "Smart Inverter with Magic Cooling",
+   "image": "images/products/Haier-HRF-316IPPA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-316IPPA/HRF-316IPPA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316IPPA/HRF-316IPPA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316IPPA/HRF-316IPPA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316IPPA/HRF-316IPPA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020260805683334930240_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-316ippa.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Smart Inverter"
+    ],
+    [
+     "Capacity",
+     "Gross 316 L; net capacity pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "1515×595×575 mm"
+    ],
+    [
+     "Compressor",
+     "inverter compressor"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R-600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "53 kg"
+    ],
+    [
+     "Colour",
+     "purple"
+    ],
+    [
+     "Feature",
+     "Touch control, Magic Cooling, A.SPE sterilisation, one-touch saving"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-346ippa",
+   "wpId": 50,
+   "category": "refrigerators",
+   "model": "HRF-346IPPA",
+   "name": "Haier HRF-346IPPA",
+   "series": "Smart Inverter with Magic Cooling",
+   "image": "images/products/Haier-HRF-346IPPA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-346IPPA/HRF-346IPPA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IPPA/HRF-346IPPA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IPPA/HRF-346IPPA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IPPA/HRF-346IPPA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020260728490288222821_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-346ippa.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Smart Inverter"
+    ],
+    [
+     "Capacity",
+     "Gross 346 L; net and compartment volumes pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "1650×595×575 mm"
+    ],
+    [
+     "Compressor",
+     "inverter compressor"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R-600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "58 kg"
+    ],
+    [
+     "Colour",
+     "purple"
+    ],
+    [
+     "Feature",
+     "Touch control, Magic Cooling, A.SPE sterilisation, 5-way evaporator"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-418ipga",
+   "wpId": 51,
+   "category": "refrigerators",
+   "model": "HRF-418IPGA",
+   "name": "Haier HRF-418IPGA",
+   "series": "Smart Inverter with Magic Cooling",
+   "image": "images/products/Haier-HRF-418IPGA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-418IPGA/HRF-418IPGA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-418IPGA/HRF-418IPGA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-418IPGA/HRF-418IPGA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-418IPGA/HRF-418IPGA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020260805496119173092_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-418ipga.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Smart Inverter"
+    ],
+    [
+     "Capacity",
+     "Gross 418 L, net 400 L (fridge 275, freezer 125)"
+    ],
+    [
+     "Dimensions",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Compressor",
+     "inverter compressor"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R-600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "74 kg"
+    ],
+    [
+     "Colour",
+     "green"
+    ],
+    [
+     "Feature",
+     "Touch control, Magic Cooling, A.SPE, 3rd-gen inverter"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-458ipga",
+   "wpId": 52,
+   "category": "refrigerators",
+   "model": "HRF-458IPGA",
+   "name": "Haier HRF-458IPGA",
+   "series": "Smart Inverter with Magic Cooling",
+   "image": "images/products/Haier-HRF-458IPGA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-458IPGA/HRF-458IPGA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-458IPGA/HRF-458IPGA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-458IPGA/HRF-458IPGA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-458IPGA/HRF-458IPGA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020260805515823613674_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-458ipga.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Smart Inverter"
+    ],
+    [
+     "Capacity",
+     "Gross 458 L, net 428 L (fridge 303, freezer 125)"
+    ],
+    [
+     "Dimensions",
+     "1775×660×650 mm"
+    ],
+    [
+     "Compressor",
+     "inverter compressor"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R-600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "78 kg"
+    ],
+    [
+     "Colour",
+     "green"
+    ],
+    [
+     "Feature",
+     "Smart control, 3rd-gen inverter, 5-way evaporator, A.SPE"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-538ipga",
+   "wpId": 53,
+   "category": "refrigerators",
+   "model": "HRF-538IPGA",
+   "name": "Haier HRF-538IPGA",
+   "series": "Smart Inverter with Magic Cooling",
+   "image": "images/products/Haier-HRF-538IPGA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-538IPGA/HRF-538IPGA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-538IPGA/HRF-538IPGA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-538IPGA/HRF-538IPGA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-538IPGA/HRF-538IPGA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020260805666110672691_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-538ipga.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Smart Inverter, Digital Inverter series"
+    ],
+    [
+     "Dimensions",
+     "1775×760×630 mm"
+    ],
+    [
+     "Capacity",
+     "gross 538 L, net 508 L (fridge 356, freezer 152)"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Cooling",
+     "direct cooling"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Refrigerant",
+     "R-600a"
+    ],
+    [
+     "Weight",
+     "82 kg"
+    ],
+    [
+     "Feature",
+     "A.SPE sterilisation"
+    ],
+    [
+     "Feature",
+     "Magic Cooling"
+    ],
+    [
+     "Feature",
+     "5-way evaporator"
+    ],
+    [
+     "Feature",
+     "turbo cooling"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-346idga",
+   "wpId": 54,
+   "category": "refrigerators",
+   "model": "HRF-346IDGA",
+   "name": "Haier HRF-346IDGA",
+   "series": "Digital Inverter with Magic Cooling",
+   "image": "images/products/Haier-HRF-346IDGA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-346IDGA/HRF-346IDGA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IDGA/HRF-346IDGA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IDGA/HRF-346IDGA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IDGA/HRF-346IDGA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020260727708931053594_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-346idga.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter"
+    ],
+    [
+     "Capacity",
+     "Gross 346 L; net and compartment volumes pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "1650×595×575 mm"
+    ],
+    [
+     "Compressor",
+     "inverter compressor"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R-600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "58 kg"
+    ],
+    [
+     "Colour",
+     "gold"
+    ],
+    [
+     "Feature",
+     "Digital control, 4-sensor temperature system, turbo cooling"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-316iapa",
+   "wpId": 55,
+   "category": "refrigerators",
+   "model": "HRF-316IAPA",
+   "name": "Haier HRF-316IAPA",
+   "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "image": "images/products/Haier-HRF-316IAPA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-316IAPA/HRF-316IAPA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316IAPA/HRF-316IAPA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316IAPA/HRF-316IAPA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316IAPA/HRF-316IAPA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020260727458003819161_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-316iapa.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter (anti-bacterial)"
+    ],
+    [
+     "Capacity",
+     "Gross 316 L, net 286 L (fridge 193, freezer 93)"
+    ],
+    [
+     "Dimensions",
+     "1515×595×575 mm"
+    ],
+    [
+     "Compressor",
+     "inverter compressor"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "53 kg"
+    ],
+    [
+     "Colour",
+     "purple"
+    ],
+    [
+     "Feature",
+     "4-sensor digital control, A.SPE sterilisation, 3rd-gen FD inverter"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-346iapa",
+   "wpId": 56,
+   "category": "refrigerators",
+   "model": "HRF-346IAPA",
+   "name": "Haier HRF-346IAPA",
+   "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "image": "images/products/Haier-HRF-346IAPA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-346IAPA/HRF-346IAPA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IAPA/HRF-346IAPA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IAPA/HRF-346IAPA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IAPA/HRF-346IAPA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020250121517220276427_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-346iapa.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter (anti-bacterial)"
+    ],
+    [
+     "Capacity",
+     "Gross 346 L; net and compartment volumes pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "1650×595×575 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "58 kg"
+    ],
+    [
+     "Colour",
+     "purple"
+    ],
+    [
+     "Feature",
+     "4-sensor digital control, A.SPE sterilisation, 3rd-gen FD inverter"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-368iapa",
+   "wpId": 57,
+   "category": "refrigerators",
+   "model": "HRF-368IAPA+",
+   "name": "Haier HRF-368IAPA+",
+   "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "image": "images/products/Haier-HRF-368IAPA-Plus.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-368IAPA+/HRF-368IAPA+_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-368IAPA+/HRF-368IAPA+_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-368IAPA+/HRF-368IAPA+_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-368IAPA+/HRF-368IAPA+_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020230313503717002421_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-368iapa.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter (anti-bacterial)"
+    ],
+    [
+     "Capacity",
+     "Gross 368 L, net 338 L (fridge 218, freezer 120)"
+    ],
+    [
+     "Dimensions",
+     "1575×660×610 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "66 kg"
+    ],
+    [
+     "Colour",
+     "purple"
+    ],
+    [
+     "Feature",
+     "4-sensor digital control, A.SPE sterilisation, 2nd-gen FD inverter"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-398iapa",
+   "wpId": 58,
+   "category": "refrigerators",
+   "model": "HRF-398IAPA+",
+   "name": "Haier HRF-398IAPA+",
+   "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "image": "images/products/Haier-HRF-398IAPA-Plus.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-398IAPA+/HRF-398IAPA+_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-398IAPA+/HRF-398IAPA+_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-398IAPA+/HRF-398IAPA+_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-398IAPA+/HRF-398IAPA+_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020230313744259453762_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-398iapa.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter (anti-bacterial)"
+    ],
+    [
+     "Capacity",
+     "Gross 398 L, net 368 L (fridge 248, freezer 120)"
+    ],
+    [
+     "Dimensions",
+     "1675×660×610 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "70 kg"
+    ],
+    [
+     "Colour",
+     "purple"
+    ],
+    [
+     "Feature",
+     "4-sensor digital control, A.SPE, 2nd-gen FD inverter, HCS"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-438iapa",
+   "wpId": 59,
+   "category": "refrigerators",
+   "model": "HRF-438IAPA+",
+   "name": "Haier HRF-438IAPA+",
+   "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "image": "images/products/Haier-HRF-438IAPA-Plus.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-438IAPA+/HRF-438IAPA+_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-438IAPA+/HRF-438IAPA+_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-438IAPA+/HRF-438IAPA+_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-438IAPA+/HRF-438IAPA+_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020230314459702232276_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-438iapa.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter (anti-bacterial)"
+    ],
+    [
+     "Capacity",
+     "Gross 438 L, net 408 L (fridge 288, freezer 120)"
+    ],
+    [
+     "Dimensions",
+     "1775×660×610 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600A"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "72 kg"
+    ],
+    [
+     "Colour",
+     "purple"
+    ],
+    [
+     "Feature",
+     "HCS freshness, 2nd-gen FD inverter, 4-sensor digital control"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-538iapa",
+   "wpId": 60,
+   "category": "refrigerators",
+   "model": "HRF-538IAPA+",
+   "name": "Haier HRF-538IAPA+",
+   "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "image": "images/products/Haier-HRF-538IAPA-Plus.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-538IAPA+/HRF-538IAPA+_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-538IAPA+/HRF-538IAPA+_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-538IAPA+/HRF-538IAPA+_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-538IAPA+/HRF-538IAPA+_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020230315713043262771_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-538iapa.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter (anti-bacterial)"
+    ],
+    [
+     "Capacity",
+     "Gross 538 L, net 508 L (fridge 331, freezer 177)"
+    ],
+    [
+     "Dimensions",
+     "1775×760×630 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600A"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "79 kg"
+    ],
+    [
+     "Feature",
+     "4-sensor digital control, A.SPE sterilisation, HCS humidity control, 2nd-gen FD inverter"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-316ifga",
+   "wpId": 61,
+   "category": "refrigerators",
+   "model": "HRF-316IFGA",
+   "name": "Haier HRF-316IFGA",
+   "series": "Digital Inverter+ with HCS and ASPE",
+   "image": "images/products/Haier-HRF-316IFGA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-316IFGA/HRF-316IFGA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316IFGA/HRF-316IFGA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316IFGA/HRF-316IFGA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-316IFGA/HRF-316IFGA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020260727523539161847_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-316ifga.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter"
+    ],
+    [
+     "Capacity",
+     "Gross 316 L, net 286 L (fridge 193, freezer 93)"
+    ],
+    [
+     "Dimensions",
+     "1515×595×575 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600A"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "53 kg"
+    ],
+    [
+     "Colour",
+     "green"
+    ],
+    [
+     "Feature",
+     "4-sensor digital control, 2nd-gen FD inverter, HCS humidity control"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-346ifga",
+   "wpId": 62,
+   "category": "refrigerators",
+   "model": "HRF-346IFGA",
+   "name": "Haier HRF-346IFGA",
+   "series": "Digital Inverter+ with HCS and ASPE",
+   "image": "images/products/Haier-HRF-346IFGA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-346IFGA/HRF-346IFGA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IFGA/HRF-346IFGA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IFGA/HRF-346IFGA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-346IFGA/HRF-346IFGA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020250121484982956263_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-346ifga.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter"
+    ],
+    [
+     "Capacity",
+     "Gross 346 L; net and compartment volumes pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "1650×595×575 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600A"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "58 kg"
+    ],
+    [
+     "Colour",
+     "green"
+    ],
+    [
+     "Feature",
+     "HCS humidity control, 3rd-gen FD inverter, 4-sensor digital control"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-368ifga",
+   "wpId": 63,
+   "category": "refrigerators",
+   "model": "HRF-368IFGA",
+   "name": "Haier HRF-368IFGA",
+   "series": "Digital Inverter+ with HCS and ASPE",
+   "image": "images/products/Haier-HRF-368IFGA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-368IFGA/HRF-368IFGA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-368IFGA/HRF-368IFGA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-368IFGA/HRF-368IFGA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-368IFGA/HRF-368IFGA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020211221638939354905_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-368ifga.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter"
+    ],
+    [
+     "Capacity",
+     "Gross 368 L, net 338 L (fridge 218, freezer 120)"
+    ],
+    [
+     "Dimensions",
+     "1575×660×610 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600A"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "66 kg"
+    ],
+    [
+     "Colour",
+     "green"
+    ],
+    [
+     "Feature",
+     "4-sensor digital control, 2nd-gen FD inverter, HCS"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-398ifga",
+   "wpId": 64,
+   "category": "refrigerators",
+   "model": "HRF-398IFGA",
+   "name": "Haier HRF-398IFGA",
+   "series": "Digital Inverter+ with HCS and ASPE",
+   "image": "images/products/Haier-HRF-398IFGA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-398IFGA/HRF-398IFGA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-398IFGA/HRF-398IFGA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-398IFGA/HRF-398IFGA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-398IFGA/HRF-398IFGA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020211221501717023695_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-398ifga.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter"
+    ],
+    [
+     "Capacity",
+     "Gross 398 L, net 368 L (fridge 248, freezer 120)"
+    ],
+    [
+     "Dimensions",
+     "1675×660×610 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600A"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "70 kg"
+    ],
+    [
+     "Colour",
+     "green"
+    ],
+    [
+     "Feature",
+     "Digital control, HCS humidity control"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-438ifga",
+   "wpId": 65,
+   "category": "refrigerators",
+   "model": "HRF-438IFGA",
+   "name": "Haier HRF-438IFGA",
+   "series": "Digital Inverter+ with HCS and ASPE",
+   "image": "images/products/Haier-HRF-438IFGA.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-438IFGA/HRF-438IFGA_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-438IFGA/HRF-438IFGA_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-438IFGA/HRF-438IFGA_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-438IFGA/HRF-438IFGA_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020211221478063846171_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-438ifga.shtml",
+   "specs": [
+    [
+     "Feature",
+     "Digital Inverter"
+    ],
+    [
+     "Capacity",
+     "Gross 438 L, net 408 L (fridge 288, freezer 120)"
+    ],
+    [
+     "Dimensions",
+     "1775×660×610 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600A"
+    ],
+    [
+     "Climate class",
+     "climate T"
+    ],
+    [
+     "Weight",
+     "72 kg"
+    ],
+    [
+     "Colour",
+     "green"
+    ],
+    [
+     "Feature",
+     "HCS, 2nd-gen FD inverter, 4-sensor digital control, A.SPE"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-622ibs",
+   "wpId": 66,
+   "category": "refrigerators",
+   "model": "HRF-622IBS",
+   "name": "Haier HRF-622IBS",
+   "series": "SBS (Side-by-Side)",
+   "image": "images/products/Haier-HRF-622IBS.png",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-622IBS/HRF-622IBS_1.png",
+    "/Haier-Photos/Refrigerators/HRF-622IBS/HRF-622IBS_2.png",
+    "/Haier-Photos/Refrigerators/HRF-622IBS/HRF-622IBS_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-622IBS/HRF-622IBS_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020190926509280165543_1200.png",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-622ibs.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "Side-by-side, no frost"
+    ],
+    [
+     "Capacity",
+     "Gross 550 L, net 465 L (fridge 279, freezer 186)"
+    ],
+    [
+     "Dimensions",
+     "1790×903×650 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "187–252 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "85 kg"
+    ],
+    [
+     "Colour",
+     "black metal"
+    ],
+    [
+     "Feature",
+     "T-ABT sterilisation, HCS freshness, multi air flow, twin inverter"
+    ]
+   ],
+   "reviewNote": "Model number 622 vs official gross 550 L – Haier confirmation required"
+  },
+  {
+   "id": "hrf-622icg",
+   "wpId": 67,
+   "category": "refrigerators",
+   "model": "HRF-622ICG",
+   "name": "Haier HRF-622ICG",
+   "series": "SBS (Side-by-Side)",
+   "image": "images/products/Haier-HRF-622ICG.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-622ICG/HRF-622ICG_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-622ICG/HRF-622ICG_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-622ICG/HRF-622ICG_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-622ICG/HRF-622ICG_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020200521122271144618_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-622icg.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "Side-by-side, no frost"
+    ],
+    [
+     "Capacity",
+     "Gross 550 L, net 465 L (fridge 279, freezer 186)"
+    ],
+    [
+     "Dimensions",
+     "1790×908×655 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "187–252 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "95 kg"
+    ],
+    [
+     "Colour",
+     "chocolate glass"
+    ],
+    [
+     "Feature",
+     "Negative-ion sterilisation, humidity control, multi-airflow, twin inverter"
+    ]
+   ],
+   "reviewNote": "Model number 622 vs official gross 550 L – Haier confirmation required"
+  },
+  {
+   "id": "hrf-622ibg",
+   "wpId": 68,
+   "category": "refrigerators",
+   "model": "HRF-622IBG",
+   "name": "Haier HRF-622IBG",
+   "series": "SBS (Side-by-Side)",
+   "image": "images/products/Haier-HRF-622IBG.png",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-622IBG/HRF-622IBG_1.png",
+    "/Haier-Photos/Refrigerators/HRF-622IBG/HRF-622IBG_2.png",
+    "/Haier-Photos/Refrigerators/HRF-622IBG/HRF-622IBG_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-622IBG/HRF-622IBG_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020190926504593785219_1200.png",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-622ibg.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "Side-by-side, no frost"
+    ],
+    [
+     "Capacity",
+     "Gross 550 L, net 465 L (fridge 279, freezer 186)"
+    ],
+    [
+     "Dimensions",
+     "1790×908×655 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "187–252 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "95 kg"
+    ],
+    [
+     "Colour",
+     "black glass"
+    ],
+    [
+     "Feature",
+     "T-ABT sterilisation, HCS, multi air flow, twin inverter"
+    ]
+   ],
+   "reviewNote": "Model number 622 vs official gross 550 L – Haier confirmation required"
+  },
+  {
+   "id": "hrf-578tbg",
+   "wpId": 69,
+   "category": "refrigerators",
+   "model": "HRF-578TBG",
+   "name": "Haier HRF-578TBG",
+   "series": "T Door",
+   "image": "images/products/Haier-HRF-578TBG.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-578TBG/HRF-578TBG_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-578TBG/HRF-578TBG_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-578TBG/HRF-578TBG_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-578TBG/HRF-578TBG_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020200903713457529907_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-578tbg.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "T-Door, no frost"
+    ],
+    [
+     "Capacity",
+     "Gross 505 L, net 456 L (fridge 274, freezer 182)"
+    ],
+    [
+     "Dimensions",
+     "1804×833×666 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "187–252 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "105 kg"
+    ],
+    [
+     "Colour",
+     "black glass"
+    ],
+    [
+     "Feature",
+     "T-door design, HCS, T-ABT sterilisation, twin inverter"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hrf-678tgg",
+   "wpId": 70,
+   "category": "refrigerators",
+   "model": "HRF-678TGG",
+   "name": "Haier HRF-678TGG",
+   "series": "T Door",
+   "image": "images/products/Haier-HRF-678TGG.jpg",
+   "gallery": [
+    "/Haier-Photos/Refrigerators/HRF-678TGG/HRF-678TGG_1.jpg",
+    "/Haier-Photos/Refrigerators/HRF-678TGG/HRF-678TGG_2.jpg",
+    "/Haier-Photos/Refrigerators/HRF-678TGG/HRF-678TGG_3.jpg",
+    "/Haier-Photos/Refrigerators/HRF-678TGG/HRF-678TGG_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/refrigerators/W020210322714033632120_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/refrigerators/hrf-678tgg.shtml",
+   "specs": [
+    [
+     "Cooling",
+     "T-Door, no frost"
+    ],
+    [
+     "Capacity",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "1900×905×648 mm"
+    ],
+    [
+     "Feature",
+     "inverter"
+    ],
+    [
+     "Voltage",
+     "187–252 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "114 kg"
+    ],
+    [
+     "Colour",
+     "golden glass"
+    ],
+    [
+     "Feature",
+     "T-door design, HCS, T-ABT sterilisation, twin inverter"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "solar-hybrid-iii-ow-t3",
+   "wpId": 71,
+   "category": "air-conditioners",
+   "model": "Solar Hybrid-III(OW)-T3",
+   "name": "Haier Solar Hybrid-III(OW)-T3",
+   "series": "Solar Hybrid AC",
+   "image": "images/products/Haier-Solar-Hybrid-III-OW-T3.png",
+   "gallery": [
+    "/Haier-Photos/Air Conditioners/Solar-Hybrid-III-OW--T3/Solar-Hybrid-III-OW--T3_1.png",
+    "/Haier-Photos/Air Conditioners/Solar-Hybrid-III-OW--T3/Solar-Hybrid-III-OW--T3_2.png",
+    "/Haier-Photos/Air Conditioners/Solar-Hybrid-III-OW--T3/Solar-Hybrid-III-OW--T3_3.png",
+    "/Haier-Photos/Air Conditioners/Solar-Hybrid-III-OW--T3/Solar-Hybrid-III-OW--T3_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/air-conditioners/W020260403671077887274_1200.png",
+   "officialPage": "https://www.haier.com/pk/air-conditioners/solarhybrid-iii-ow--t3.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Solar Hybrid T3 Plus DC inverter, 1.5 ton: 21,000 BTU cooling / 23,000 BTU heating"
+    ],
+    [
+     "Refrigerant",
+     "R-32"
+    ],
+    [
+     "Power input",
+     "input 0.52–1.85 kW"
+    ],
+    [
+     "Airflow",
+     "airflow 1,150 m³/h"
+    ],
+    [
+     "Dimensions",
+     "indoor 1015×325×225 mm, outdoor 820×310×630 mm"
+    ],
+    [
+     "Feature",
+     "Direct solar-panel connection, solar/grid auto balance, Wi-Fi app monitoring"
+    ],
+    [
+     "Warranty",
+     "Warranty: compressor 10 yrs, all parts 5 yrs"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hsu-13hfn-013wdc-w-t3",
+   "wpId": 72,
+   "category": "air-conditioners",
+   "model": "HSU-13HFN/013WDC(W)-T3",
+   "name": "Haier HSU-13HFN/013WDC(W)-T3",
+   "series": "12000~14000 BTU",
+   "image": "images/products/Haier-HSU-13HFN-013WDC-W-T3.png",
+   "gallery": [
+    "/Haier-Photos/Air Conditioners/HSU-13HFN-013WDC-W--T3/HSU-13HFN-013WDC-W--T3_1.png",
+    "/Haier-Photos/Air Conditioners/HSU-13HFN-013WDC-W--T3/HSU-13HFN-013WDC-W--T3_2.png",
+    "/Haier-Photos/Air Conditioners/HSU-13HFN-013WDC-W--T3/HSU-13HFN-013WDC-W--T3_3.png",
+    "/Haier-Photos/Air Conditioners/HSU-13HFN-013WDC-W--T3/HSU-13HFN-013WDC-W--T3_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/air-conditioners/W020260404477656044190_1200.png",
+   "officialPage": "https://www.haier.com/pk/air-conditioners/hsu-13hfn013wdc-w--t3.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "T3 DC inverter: 13,500 BTU cooling / 15,000 BTU heating"
+    ],
+    [
+     "Refrigerant",
+     "R-32"
+    ],
+    [
+     "Power input",
+     "input 0.36–1.39 kW"
+    ],
+    [
+     "Airflow",
+     "airflow 750 m³/h"
+    ],
+    [
+     "Dimensions",
+     "indoor 850×295×210 mm, outdoor 800×345×560 mm"
+    ],
+    [
+     "Feature",
+     "Self-clean, UPS enabled, Wi-Fi, AI ECO"
+    ],
+    [
+     "Warranty",
+     "Warranty: compressor 10 yrs, all parts 5 yrs"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hsu-13lfcm-023dc-w",
+   "wpId": 73,
+   "category": "air-conditioners",
+   "model": "HSU-13LFCM/023DC(W)",
+   "name": "Haier HSU-13LFCM/023DC(W)",
+   "series": "12000~14000 BTU",
+   "image": "images/products/Haier-HSU-13LFCM-023DC-W.png",
+   "gallery": [
+    "/Haier-Photos/Air Conditioners/HSU-13LFCM-023DC-W/HSU-13LFCM-023DC-W_1.png",
+    "/Haier-Photos/Air Conditioners/HSU-13LFCM-023DC-W/HSU-13LFCM-023DC-W_2.png",
+    "/Haier-Photos/Air Conditioners/HSU-13LFCM-023DC-W/HSU-13LFCM-023DC-W_3.png",
+    "/Haier-Photos/Air Conditioners/HSU-13LFCM-023DC-W/HSU-13LFCM-023DC-W_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/air-conditioners/W020260404656608575658_1200.png",
+   "officialPage": "https://www.haier.com/pk/air-conditioners/hsu-13lfcm023dc-w-.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Cool Inverter (cooling only), 1 ton label: 13,300 BTU"
+    ],
+    [
+     "Feature",
+     "DC inverter"
+    ],
+    [
+     "Refrigerant",
+     "R-32"
+    ],
+    [
+     "Power input",
+     "input 0.36–1.39 kW"
+    ],
+    [
+     "Airflow",
+     "airflow 750 m³/h"
+    ],
+    [
+     "Dimensions",
+     "indoor 850×295×210 mm, outdoor 700×245×535 mm"
+    ],
+    [
+     "Feature",
+     "ECO mode, 1.2 A energy saving, Hyper PCB, self-clean"
+    ],
+    [
+     "Warranty",
+     "Warranty: compressor 10 yrs, all parts 5 yrs"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hsu-12cfcp-023l-w",
+   "wpId": 74,
+   "category": "air-conditioners",
+   "model": "HSU-12CFCP/023L(W)",
+   "name": "Haier HSU-12CFCP/023L(W)",
+   "series": "12000~14000 BTU",
+   "image": "images/products/Haier-HSU-12CFCP-023L-W.png",
+   "gallery": [
+    "/Haier-Photos/Air Conditioners/HSU-12CFCP-023L-W/HSU-12CFCP-023L-W_1.png",
+    "/Haier-Photos/Air Conditioners/HSU-12CFCP-023L-W/HSU-12CFCP-023L-W_2.png",
+    "/Haier-Photos/Air Conditioners/HSU-12CFCP-023L-W/HSU-12CFCP-023L-W_3.png",
+    "/Haier-Photos/Air Conditioners/HSU-12CFCP-023L-W/HSU-12CFCP-023L-W_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/air-conditioners/W020260404680514923292_1200.png",
+   "officialPage": "https://www.haier.com/pk/air-conditioners/hsu-12cfcm013l-w-.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Turbo Cool, fixed speed (cooling only), 1 ton: 12,000 BTU"
+    ],
+    [
+     "Refrigerant",
+     "R-32"
+    ],
+    [
+     "Power input",
+     "input 1.19 kW"
+    ],
+    [
+     "Airflow",
+     "airflow 750 m³/h"
+    ],
+    [
+     "Dimensions",
+     "indoor 850×295×210 mm, outdoor 700×245×535 mm"
+    ],
+    [
+     "Feature",
+     "Oxygen-free copper, golden fin, turbo cooling"
+    ],
+    [
+     "Warranty",
+     "Warranty: compressor 10 yrs, all parts 5 yrs"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hsu-19hfs-023wdc-s-t3-pro",
+   "wpId": 75,
+   "category": "air-conditioners",
+   "model": "HSU-19HFS/023WDC(S)-T3 Pro",
+   "name": "Haier HSU-19HFS/023WDC(S)-T3 Pro",
+   "series": "18000~20000 BTU",
+   "image": "images/products/Haier-HSU-19HFS-023WDC-S-T3-Pro.png",
+   "gallery": [
+    "/Haier-Photos/Air Conditioners/HSU-19HFS-023WDC-S--T3-Pro/HSU-19HFS-023WDC-S--T3-Pro_1.png",
+    "/Haier-Photos/Air Conditioners/HSU-19HFS-023WDC-S--T3-Pro/HSU-19HFS-023WDC-S--T3-Pro_2.png",
+    "/Haier-Photos/Air Conditioners/HSU-19HFS-023WDC-S--T3-Pro/HSU-19HFS-023WDC-S--T3-Pro_3.png",
+    "/Haier-Photos/Air Conditioners/HSU-19HFS-023WDC-S--T3-Pro/HSU-19HFS-023WDC-S--T3-Pro_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/air-conditioners/W020260404454289599807_1200.png",
+   "officialPage": "https://www.haier.com/pk/air-conditioners/hsu-19hfs023wdc-s--t3pro.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Super T3 Pro DC inverter, 1.5 ton label: 21,000 BTU cooling / 22,000 BTU heating"
+    ],
+    [
+     "Refrigerant",
+     "R-32 (1,200 g)"
+    ],
+    [
+     "Power input",
+     "input 0.52–2.06 kW"
+    ],
+    [
+     "Airflow",
+     "airflow 1,100 m³/h"
+    ],
+    [
+     "Dimensions",
+     "indoor 1015×325×225 mm, outdoor 820×310×630 mm"
+    ],
+    [
+     "Feature",
+     "Self-clean, UPS-enabled (extra device), Wi-Fi"
+    ],
+    [
+     "Warranty",
+     "Warranty: compressor 10 yrs, all parts 5 yrs"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hsu-19lfcm-023dc-w",
+   "wpId": 76,
+   "category": "air-conditioners",
+   "model": "HSU-19LFCM/023DC(W)",
+   "name": "Haier HSU-19LFCM/023DC(W)",
+   "series": "18000~20000 BTU",
+   "image": "images/products/Haier-HSU-19LFCM-023DC-W.png",
+   "gallery": [
+    "/Haier-Photos/Air Conditioners/HSU-19LFCM-023DC-W/HSU-19LFCM-023DC-W_1.png",
+    "/Haier-Photos/Air Conditioners/HSU-19LFCM-023DC-W/HSU-19LFCM-023DC-W_2.png",
+    "/Haier-Photos/Air Conditioners/HSU-19LFCM-023DC-W/HSU-19LFCM-023DC-W_3.png",
+    "/Haier-Photos/Air Conditioners/HSU-19LFCM-023DC-W/HSU-19LFCM-023DC-W_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/air-conditioners/W020260404660966512252_1200.png",
+   "officialPage": "https://www.haier.com/pk/air-conditioners/hsu-19lfcm023dc-w-.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Cool Inverter (cooling only), 1.5 ton: 19,000 BTU"
+    ],
+    [
+     "Feature",
+     "DC inverter"
+    ],
+    [
+     "Refrigerant",
+     "R-32"
+    ],
+    [
+     "Power input",
+     "input 0.52–2.21 kW"
+    ],
+    [
+     "Airflow",
+     "airflow 850 m³/h"
+    ],
+    [
+     "Dimensions",
+     "indoor 900×215×310 mm, outdoor 800×345×560 mm"
+    ],
+    [
+     "Feature",
+     "ECO mode, 1.2 A energy saving, Hyper PCB, self-clean"
+    ],
+    [
+     "Warranty",
+     "Warranty: compressor 10 yrs, all parts 5 yrs"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hsu-18cfcp-023l-w",
+   "wpId": 77,
+   "category": "air-conditioners",
+   "model": "HSU-18CFCP/023L(W)",
+   "name": "Haier HSU-18CFCP/023L(W)",
+   "series": "18000~20000 BTU",
+   "image": "images/products/Haier-HSU-18CFCP-023L-W.png",
+   "gallery": [
+    "/Haier-Photos/Air Conditioners/HSU-18CFCP-023L-W/HSU-18CFCP-023L-W_1.png",
+    "/Haier-Photos/Air Conditioners/HSU-18CFCP-023L-W/HSU-18CFCP-023L-W_2.png",
+    "/Haier-Photos/Air Conditioners/HSU-18CFCP-023L-W/HSU-18CFCP-023L-W_3.png",
+    "/Haier-Photos/Air Conditioners/HSU-18CFCP-023L-W/HSU-18CFCP-023L-W_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/air-conditioners/W020260404686636429236_1200.png",
+   "officialPage": "https://www.haier.com/pk/air-conditioners/hsu-18cfcm013l-w-.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Turbo Cool, fixed speed (cooling only), 1.5 ton: 18,000 BTU"
+    ],
+    [
+     "Refrigerant",
+     "R-32"
+    ],
+    [
+     "Power input",
+     "input 1.88 kW"
+    ],
+    [
+     "Airflow",
+     "airflow 850 m³/h"
+    ],
+    [
+     "Dimensions",
+     "indoor 900×215×310, outdoor 700×245×535"
+    ],
+    [
+     "Feature",
+     "Turbo cooling, strong airflow, copper tubes, golden fin"
+    ],
+    [
+     "Warranty",
+     "Warranty: compressor 10 yrs, all parts 5 yrs"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hpu-24ce03-x-ik",
+   "wpId": 78,
+   "category": "air-conditioners",
+   "model": "HPU-24CE03/X-IK",
+   "name": "Haier HPU-24CE03/X-IK",
+   "series": "24000~26000 BTU",
+   "image": "images/products/Haier-HPU-24CE03-X-IK.png",
+   "gallery": [
+    "/Haier-Photos/Commercial ACs/HPU-24CE03-X-IK/HPU-24CE03-X-IK_1.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/commercial-air-conditioners/W020240531531148814852_1200.png",
+   "officialPage": "https://www.haier.com/pk/commercial-air-conditioners/hpu-24ce03x-ik.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Conventional cabinet (floor-standing), cool only, 2 ton: cooling 7.1 kW"
+    ],
+    [
+     "Power supply",
+     "1-phase 220 V"
+    ],
+    [
+     "Power input",
+     "rated input 2.4 kW"
+    ],
+    [
+     "Dimensions",
+     "size 51 × 30.5 × 176.5 (unit not stated)"
+    ],
+    [
+     "Feature",
+     "Auto restart, long airflow"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hsu-24cfcm-023l-w",
+   "wpId": 79,
+   "category": "air-conditioners",
+   "model": "HSU-24CFCM/023L(W)",
+   "name": "Haier HSU-24CFCM/023L(W)",
+   "series": "24000~26000 BTU",
+   "image": "images/products/Haier-HSU-24CFCM-023L-W.png",
+   "gallery": [
+    "/Haier-Photos/Air Conditioners/HSU-24CFCM-023L-W/HSU-24CFCM-023L-W_1.png",
+    "/Haier-Photos/Air Conditioners/HSU-24CFCM-023L-W/HSU-24CFCM-023L-W_2.png",
+    "/Haier-Photos/Air Conditioners/HSU-24CFCM-023L-W/HSU-24CFCM-023L-W_3.png",
+    "/Haier-Photos/Air Conditioners/HSU-24CFCM-023L-W/HSU-24CFCM-023L-W_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/air-conditioners/W020260404690742820810_1200.png",
+   "officialPage": "https://www.haier.com/pk/air-conditioners/hsu-24cfcm023l-w-.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Turbo Cool, fixed speed (cooling only), 2 ton: 24,000 BTU"
+    ],
+    [
+     "Refrigerant",
+     "R-32"
+    ],
+    [
+     "Power input",
+     "input 2.73 kW"
+    ],
+    [
+     "Airflow",
+     "airflow 1,150 m³/h"
+    ],
+    [
+     "Dimensions",
+     "indoor 1015×325×225 mm, outdoor 820×300×610 mm"
+    ],
+    [
+     "Feature",
+     "Oxygen-free copper, golden fin, turbo cooling"
+    ],
+    [
+     "Warranty",
+     "Warranty: compressor 10 yrs, all parts 5 yrs"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hwm120-35ff",
+   "wpId": 81,
+   "category": "washing-machines",
+   "model": "HWM120-35FF",
+   "name": "Haier HWM120-35FF",
+   "series": "Semi Auto",
+   "image": null,
+   "gallery": [
+    "/Haier-Photos/Washing Machines/HWM120-35FF/HWM120-35FF_1.png"
+   ],
+   "imageSource": null,
+   "officialPage": "https://www.haier.com/pk/washing-machines/hwm120-35ff.shtml",
+   "specs": [
+    [
+     "Design",
+     "Top-load style with transparent top cover"
+    ],
+    [
+     "Capacity",
+     "12 kg wash"
+    ],
+    [
+     "Programmes",
+     "cotton, synthetics, delicate, wool, silk, jeans, baby care, hand wash, sport"
+    ],
+    [
+     "Feature",
+     "High efficiency, low noise"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hwm-75-as",
+   "wpId": 82,
+   "category": "washing-machines",
+   "model": "HWM 75-AS",
+   "name": "Haier HWM 75-AS",
+   "series": "Semi Auto",
+   "image": "images/products/Haier-HWM-75-AS.png",
+   "gallery": [
+    "/Haier-Photos/Washing Machines/HWM-75-AS/HWM-75-AS_1.png",
+    "/Haier-Photos/Washing Machines/HWM-75-AS/HWM-75-AS_2.png",
+    "/Haier-Photos/Washing Machines/HWM-75-AS/HWM-75-AS_3.png",
+    "/Haier-Photos/Washing Machines/HWM-75-AS/HWM-75-AS_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/washing-machines/W020191010568927290384_1200.png",
+   "officialPage": "https://www.haier.com/pk/washing-machines/hwm75-as.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Twin tub: 7.5 kg wash / 5 kg spin"
+    ],
+    [
+     "Motor",
+     "99.99% copper motor"
+    ],
+    [
+     "Spin speed",
+     "850 rpm spin"
+    ],
+    [
+     "Dimensions",
+     "755×435×905 mm"
+    ],
+    [
+     "Feature",
+     "Lint filter, Standard/Strong programmes"
+    ],
+    [
+     "Warranty",
+     "Warranty 2+1 years"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hwm-80-as",
+   "wpId": 83,
+   "category": "washing-machines",
+   "model": "HWM 80-AS",
+   "name": "Haier HWM 80-AS",
+   "series": "Semi Auto",
+   "image": "images/products/Haier-HWM-80-AS.png",
+   "gallery": [
+    "/Haier-Photos/Washing Machines/HWM-80-AS/HWM-80-AS_1.png",
+    "/Haier-Photos/Washing Machines/HWM-80-AS/HWM-80-AS_2.png",
+    "/Haier-Photos/Washing Machines/HWM-80-AS/HWM-80-AS_3.png",
+    "/Haier-Photos/Washing Machines/HWM-80-AS/HWM-80-AS_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/washing-machines/W020190927598273990960_1200.png",
+   "officialPage": "https://www.haier.com/pk/washing-machines/hwm80-as.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Twin tub: 8 kg wash / 6 kg spin"
+    ],
+    [
+     "Motor",
+     "99.99% copper motor"
+    ],
+    [
+     "Spin speed",
+     "850 rpm spin"
+    ],
+    [
+     "Dimensions",
+     "755×435×905 mm"
+    ],
+    [
+     "Feature",
+     "Lint filter, Standard/Strong programmes"
+    ],
+    [
+     "Warranty",
+     "Warranty 2+1 years"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hw80-bp12929s6",
+   "wpId": 84,
+   "category": "washing-machines",
+   "model": "HW80-BP12929S6",
+   "name": "Haier HW80-BP12929S6",
+   "series": "Front Load",
+   "image": null,
+   "gallery": [
+    "/Haier-Photos/Washing Machines/HW80-BP12929S6/HW80-BP12929S6_1.jpg",
+    "/Haier-Photos/Washing Machines/HW80-BP12929S6/HW80-BP12929S6_2.jpg",
+    "/Haier-Photos/Washing Machines/HW80-BP12929S6/HW80-BP12929S6_3.jpg"
+   ],
+   "imageSource": null,
+   "officialPage": "https://www.haier.com/pk/washing-machines/hw80-bp12929s6.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Motor",
+     "inverter BLDC motor"
+    ],
+    [
+     "Spin speed",
+     "1,200 rpm"
+    ],
+    [
+     "Dimensions",
+     "595×400×850 mm"
+    ],
+    [
+     "Feature",
+     "525 mm super drum, Refresh mode"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hw80-bp12929s3",
+   "wpId": 85,
+   "category": "washing-machines",
+   "model": "HW80-BP12929S3",
+   "name": "Haier HW80-BP12929S3",
+   "series": "Front Load",
+   "image": "images/products/Haier-HW80-BP12929S3.jpg",
+   "gallery": [
+    "/Haier-Photos/Washing Machines/HW80-BP12929S3/HW80-BP12929S3_1.jpg",
+    "/Haier-Photos/Washing Machines/HW80-BP12929S3/HW80-BP12929S3_2.jpg",
+    "/Haier-Photos/Washing Machines/HW80-BP12929S3/HW80-BP12929S3_3.jpg",
+    "/Haier-Photos/Washing Machines/HW80-BP12929S3/HW80-BP12929S3_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/washing-machines/W020240904512496775534_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/washing-machines/hw80-bp12929s3.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Motor",
+     "inverter BLDC motor"
+    ],
+    [
+     "Spin speed",
+     "1,200 rpm"
+    ],
+    [
+     "Dimensions",
+     "595×400×850 mm"
+    ],
+    [
+     "Feature",
+     "525 mm super drum, Refresh mode"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hw90-bp12357s8",
+   "wpId": 86,
+   "category": "washing-machines",
+   "model": "HW90-BP12357S8",
+   "name": "Haier HW90-BP12357S8",
+   "series": "Front Load",
+   "image": null,
+   "gallery": [
+    "/Haier-Photos/Washing Machines/HW90-BP12357S8/HW90-BP12357S8_1.png",
+    "/Haier-Photos/Washing Machines/HW90-BP12357S8/HW90-BP12357S8_2.png",
+    "/Haier-Photos/Washing Machines/HW90-BP12357S8/HW90-BP12357S8_3.png",
+    "/Haier-Photos/Washing Machines/HW90-BP12357S8/HW90-BP12357S8_4.png"
+   ],
+   "imageSource": null,
+   "officialPage": "https://www.haier.com/pk/washing-machines/hw90-bp12357s8.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Front load: 9 kg"
+    ],
+    [
+     "Motor",
+     "inverter motor"
+    ],
+    [
+     "Spin speed",
+     "1,200 rpm"
+    ],
+    [
+     "Dimensions",
+     "595×480×850 mm"
+    ],
+    [
+     "Feature",
+     "525 mm super drum, dual spray"
+    ],
+    [
+     "Warranty",
+     "Warranty: 2 yrs product, 10 yrs motor"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hw100-bp14929s6",
+   "wpId": 87,
+   "category": "washing-machines",
+   "model": "HW100-BP14929S6",
+   "name": "Haier HW100-BP14929S6",
+   "series": "Front Load",
+   "image": null,
+   "gallery": [
+    "/Haier-Photos/Washing Machines/HW100-BP14929S6/HW100-BP14929S6_1.jpg",
+    "/Haier-Photos/Washing Machines/HW100-BP14929S6/HW100-BP14929S6_2.jpg",
+    "/Haier-Photos/Washing Machines/HW100-BP14929S6/HW100-BP14929S6_3.jpg"
+   ],
+   "imageSource": null,
+   "officialPage": "https://www.haier.com/pk/washing-machines/hw100-bp14929s6.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Front load: 10 kg"
+    ],
+    [
+     "Motor",
+     "inverter BLDC motor"
+    ],
+    [
+     "Spin speed",
+     "1,400 rpm"
+    ],
+    [
+     "Dimensions",
+     "595×550×850 mm"
+    ],
+    [
+     "Feature",
+     "525 mm super drum, Refresh mode"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hw100-bp14929s3",
+   "wpId": 88,
+   "category": "washing-machines",
+   "model": "HW100-BP14929S3",
+   "name": "Haier HW100-BP14929S3",
+   "series": "Front Load",
+   "image": null,
+   "gallery": [
+    "/Haier-Photos/Washing Machines/HW100-BP14929S3/HW100-BP14929S3_1.jpg",
+    "/Haier-Photos/Washing Machines/HW100-BP14929S3/HW100-BP14929S3_2.jpg",
+    "/Haier-Photos/Washing Machines/HW100-BP14929S3/HW100-BP14929S3_3.jpg",
+    "/Haier-Photos/Washing Machines/HW100-BP14929S3/HW100-BP14929S3_4.jpg"
+   ],
+   "imageSource": null,
+   "officialPage": "https://www.haier.com/pk/washing-machines/hw100-bp14929.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Front load: 10 kg"
+    ],
+    [
+     "Motor",
+     "inverter BLDC motor"
+    ],
+    [
+     "Spin speed",
+     "1,400 rpm"
+    ],
+    [
+     "Dimensions",
+     "595×550×850 mm"
+    ],
+    [
+     "Feature",
+     "525 mm drum, Refresh mode"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hw120-bp12357s8",
+   "wpId": 89,
+   "category": "washing-machines",
+   "model": "HW120-BP12357S8",
+   "name": "Haier HW120-BP12357S8",
+   "series": "Front Load",
+   "image": "images/products/Haier-HW120-BP12357S8.png",
+   "gallery": [
+    "/Haier-Photos/Washing Machines/HW120-BP12357S8/HW120-BP12357S8_1.png",
+    "/Haier-Photos/Washing Machines/HW120-BP12357S8/HW120-BP12357S8_2.png",
+    "/Haier-Photos/Washing Machines/HW120-BP12357S8/HW120-BP12357S8_3.png",
+    "/Haier-Photos/Washing Machines/HW120-BP12357S8/HW120-BP12357S8_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/washing-machines/W020260724554707177645_1200.png",
+   "officialPage": "https://www.haier.com/pk/washing-machines/hw120-bp12357s8.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Front load: 12 kg"
+    ],
+    [
+     "Motor",
+     "inverter BLDC motor"
+    ],
+    [
+     "Spin speed",
+     "1,200 rpm"
+    ],
+    [
+     "Dimensions",
+     "595×513×850 mm"
+    ],
+    [
+     "Weight",
+     "59 kg"
+    ],
+    [
+     "Feature",
+     "525 mm super drum, dual spray"
+    ],
+    [
+     "Warranty",
+     "Warranty: 2 yrs product, 10 yrs motor"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hwd140-bpd14387gnu1",
+   "wpId": 90,
+   "category": "washing-machines",
+   "model": "HWD140-BPD14387GNU1",
+   "name": "Haier HWD140-BPD14387GNU1",
+   "series": "Front Load",
+   "image": null,
+   "gallery": [
+    "/Haier-Photos/Washing Machines/HWD140-BPD14387GNU1/HWD140-BPD14387GNU1_1.jpg",
+    "/Haier-Photos/Washing Machines/HWD140-BPD14387GNU1/HWD140-BPD14387GNU1_2.jpg",
+    "/Haier-Photos/Washing Machines/HWD140-BPD14387GNU1/HWD140-BPD14387GNU1_3.jpg",
+    "/Haier-Photos/Washing Machines/HWD140-BPD14387GNU1/HWD140-BPD14387GNU1_4.jpg"
+   ],
+   "imageSource": null,
+   "officialPage": "https://www.haier.com/pk/washing-machines/hwd140-bpd14387gnu1.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "Front-load washer-dryer: 14 kg wash / 8 kg dry"
+    ],
+    [
+     "Motor",
+     "inverter motor"
+    ],
+    [
+     "Spin speed",
+     "1,400 rpm"
+    ],
+    [
+     "Dimensions",
+     "595×662×850 mm"
+    ],
+    [
+     "Feature",
+     "Ultra Fresh Air, AI Wash, smart dosing, Wi-Fi"
+    ],
+    [
+     "Warranty",
+     "Warranty 2 yrs (motor 10)"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-245inv",
+   "wpId": 103,
+   "category": "deep-freezers",
+   "model": "HDF-245INV",
+   "name": "Haier HDF-245INV",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-245INV.jpg",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-245INV/HDF-245INV_1.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-245INV/HDF-245INV_2.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-245INV/HDF-245INV_3.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-245INV/HDF-245INV_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020241003073885123930_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-245inv.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter chest freezer"
+    ],
+    [
+     "Capacity",
+     "245 L (8.66 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "790×745×895"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "42 kg"
+    ],
+    [
+     "Feature",
+     "Balance cooling, super freeze, ref/DF adjustable"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-285inv",
+   "wpId": 104,
+   "category": "deep-freezers",
+   "model": "HDF-285INV",
+   "name": "Haier HDF-285INV",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-285INV.jpg",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-285INV/HDF-285INV_1.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-285INV/HDF-285INV_2.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-285INV/HDF-285INV_3.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-285INV/HDF-285INV_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020241003072562155315_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-285inv.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter chest freezer"
+    ],
+    [
+     "Capacity",
+     "285 L (10.07 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "920×745×895"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "45 kg"
+    ],
+    [
+     "Voltage",
+     "50% energy saving, wide voltage, 100-hour retention"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-405inv",
+   "wpId": 105,
+   "category": "deep-freezers",
+   "model": "HDF-405INV",
+   "name": "Haier HDF-405INV",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-405INV.jpg",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-405INV/HDF-405INV_1.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-405INV/HDF-405INV_2.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-405INV/HDF-405INV_3.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-405INV/HDF-405INV_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020241003069471674669_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-405inv.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter chest freezer"
+    ],
+    [
+     "Capacity",
+     "405 L (14.31 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "1242×745×895"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "58 kg"
+    ],
+    [
+     "Feature",
+     "Super freeze, ref/DF adjustable, 5-side copper evaporator, ~100-hour retention"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-465inv",
+   "wpId": 106,
+   "category": "deep-freezers",
+   "model": "HDF-465INV",
+   "name": "Haier HDF-465INV",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-465INV.jpg",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-465INV/HDF-465INV_1.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-465INV/HDF-465INV_2.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-465INV/HDF-465INV_3.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-465INV/HDF-465INV_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020260623676321119008_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-465inv.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter chest freezer"
+    ],
+    [
+     "Capacity",
+     "465 L (16.43 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "1409×710×900 mm"
+    ],
+    [
+     "Temperature",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Voltage",
+     "160–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R290"
+    ],
+    [
+     "Colour",
+     "white"
+    ],
+    [
+     "Feature",
+     "Balance cooling, super freeze, ref/DF adjustable"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-545inv",
+   "wpId": 107,
+   "category": "deep-freezers",
+   "model": "HDF-545INV",
+   "name": "Haier HDF-545INV",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-545INV.jpg",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-545INV/HDF-545INV_1.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-545INV/HDF-545INV_2.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-545INV/HDF-545INV_3.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-545INV/HDF-545INV_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020241003066889272281_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-545inv.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter chest freezer"
+    ],
+    [
+     "Capacity",
+     "545 L (19.26 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "1654×745×905"
+    ],
+    [
+     "Temperature",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "76 kg"
+    ],
+    [
+     "Feature",
+     "Balance cooling, super freeze, ref/DF adjustable, 100-hour retention"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-230inv",
+   "wpId": 108,
+   "category": "deep-freezers",
+   "model": "HDF-230INV",
+   "name": "Haier HDF-230INV",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-230INV.png",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-230INV/HDF-230INV_1.png",
+    "/Haier-Photos/Deep Freezers/HDF-230INV/HDF-230INV_2.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-230INV/HDF-230INV_3.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-230INV/HDF-230INV_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020250526122644177475_1200.png",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-230inv.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter twin-cabinet freezer, double door"
+    ],
+    [
+     "Capacity",
+     "230 L (8.12 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "1057×544×870"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "160–260 V"
+    ],
+    [
+     "Feature",
+     "Balance cooling, separate fridge & freezer, no stabiliser needed"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-320inv",
+   "wpId": 109,
+   "category": "deep-freezers",
+   "model": "HDF-320INV",
+   "name": "Haier HDF-320INV",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-320INV.png",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-320INV/HDF-320INV_1.png",
+    "/Haier-Photos/Deep Freezers/HDF-320INV/HDF-320INV_2.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-320INV/HDF-320INV_3.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-320INV/HDF-320INV_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020250526120971044074_1200.png",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-320inv.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter twin-cabinet freezer, double door"
+    ],
+    [
+     "Capacity",
+     "320 L (11.3 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "160–260 V"
+    ],
+    [
+     "Feature",
+     "Balance cooling, separate fridge & freezer, 70% frozen space"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-385inv",
+   "wpId": 110,
+   "category": "deep-freezers",
+   "model": "HDF-385INV",
+   "name": "Haier HDF-385INV",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-385INV.jpg",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-385INV/HDF-385INV_1.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-385INV/HDF-385INV_2.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-385INV/HDF-385INV_3.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-385INV/HDF-385INV_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020241003064814473071_1200.jpg",
+   "officialPage": "https://haier.com/pk/freezers/hdf-385inv.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter twin-compartment freezer"
+    ],
+    [
+     "Capacity",
+     "385 L (13.6 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "1242×745×895 mm"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "160–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "58 kg"
+    ],
+    [
+     "Colour",
+     "white"
+    ],
+    [
+     "Feature",
+     "Separate fridge & freezer, 100-hour retention"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-535inv",
+   "wpId": 111,
+   "category": "deep-freezers",
+   "model": "HDF-535INV",
+   "name": "Haier HDF-535INV",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-535INV.jpg",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-535INV/HDF-535INV_1.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-535INV/HDF-535INV_2.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-535INV/HDF-535INV_3.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-535INV/HDF-535INV_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020260623685923712459_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-535inv.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter freezer"
+    ],
+    [
+     "Capacity",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Temperature",
+     "min −35°C"
+    ],
+    [
+     "Voltage",
+     "160–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R290"
+    ],
+    [
+     "Feature",
+     "−35°C temperature depth, 50% faster cooling"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-175ig",
+   "wpId": 112,
+   "category": "deep-freezers",
+   "model": "HDF-175IG",
+   "name": "Haier HDF-175IG",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-175IG.jpg",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-175IG/HDF-175IG_1.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-175IG/HDF-175IG_2.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-175IG/HDF-175IG_3.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-175IG/HDF-175IG_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020260414122337984289_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-175ig.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter Grey chest freezer"
+    ],
+    [
+     "Capacity",
+     "175 L (6.19 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "720×550×880"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "42 kg"
+    ],
+    [
+     "Colour",
+     "grey"
+    ],
+    [
+     "Voltage",
+     "50% energy saving, wide voltage, −28°C rapid freeze"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-245ig",
+   "wpId": 113,
+   "category": "deep-freezers",
+   "model": "HDF-245IG",
+   "name": "Haier HDF-245IG",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-245IG.png",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-245IG/HDF-245IG_1.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020250525022445086701_1200.png",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-245ig.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter Grey chest freezer"
+    ],
+    [
+     "Capacity",
+     "245 L (8.66 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "790×745×895"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "42 kg"
+    ],
+    [
+     "Colour",
+     "grey"
+    ],
+    [
+     "Feature",
+     "~50% energy saving, wide voltage, ref/freezer convertible"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-285ig",
+   "wpId": 114,
+   "category": "deep-freezers",
+   "model": "HDF-285IG",
+   "name": "Haier HDF-285IG",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-285IG.png",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-285IG/HDF-285IG_1.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020250525026651614436_1200.png",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-285ig.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter Grey chest freezer"
+    ],
+    [
+     "Capacity",
+     "285 L (10.07 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "920×745×895"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "45 kg"
+    ],
+    [
+     "Colour",
+     "grey"
+    ],
+    [
+     "Feature",
+     "Balance cooling, super freeze, ref/freezer convertible"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-345ig",
+   "wpId": 115,
+   "category": "deep-freezers",
+   "model": "HDF-345IG",
+   "name": "Haier HDF-345IG",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-345IG.png",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-345IG/HDF-345IG_1.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020250525030955162298_1200.png",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-345ig.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter Grey chest freezer"
+    ],
+    [
+     "Capacity",
+     "345 L (12.19 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "1050×745×895"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "160–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "51 kg"
+    ],
+    [
+     "Colour",
+     "grey"
+    ],
+    [
+     "Feature",
+     "Balance cooling, super freeze, ref/freezer convertible"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-405ig",
+   "wpId": 116,
+   "category": "deep-freezers",
+   "model": "HDF-405IG",
+   "name": "Haier HDF-405IG",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-405IG.png",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-405IG/HDF-405IG_1.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020250525038017175560_1200.png",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-405ig.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter Grey chest freezer"
+    ],
+    [
+     "Capacity",
+     "405 L (14.31 cu ft)"
+    ],
+    [
+     "Dimensions",
+     "1239×690×900"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "105–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "58 kg"
+    ],
+    [
+     "Colour",
+     "grey"
+    ],
+    [
+     "Feature",
+     "Balance cooling, super freeze, 50% energy saving, 100-hour retention"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hdf-385ig",
+   "wpId": 117,
+   "category": "deep-freezers",
+   "model": "HDF-385IG",
+   "name": "Haier HDF-385IG",
+   "series": "Inverter",
+   "image": "images/products/Haier-HDF-385IG.jpg",
+   "gallery": [
+    "/Haier-Photos/Deep Freezers/HDF-385IG/HDF-385IG_1.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-385IG/HDF-385IG_2.jpg",
+    "/Haier-Photos/Deep Freezers/HDF-385IG/HDF-385IG_3.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/freezers/W020241003063831398520_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/freezers/hdf-385ig.shtml",
+   "specs": [
+    [
+     "Type",
+     "Inverter Grey twin-compartment freezer"
+    ],
+    [
+     "Capacity",
+     "385 L (13.6 cu ft; fridge 209, freezer 176)"
+    ],
+    [
+     "Dimensions",
+     "1239×690×900 mm"
+    ],
+    [
+     "Temperature",
+     "min −28°C"
+    ],
+    [
+     "Voltage",
+     "160–260 V"
+    ],
+    [
+     "Refrigerant",
+     "R600a"
+    ],
+    [
+     "Weight",
+     "58 kg"
+    ],
+    [
+     "Colour",
+     "grey"
+    ],
+    [
+     "Feature",
+     "Separate fridge & freezer, 100-hour retention"
+    ],
+    [
+     "Warranty",
+     "10-yr compressor warranty"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "hbu-18he-dc",
+   "wpId": 80,
+   "category": "air-conditioners",
+   "model": "HBU-18HE/DC",
+   "name": "Haier HBU-18HE/DC",
+   "series": "DC Inverter Series – 4-Way Cassette Type – Heat & Cool",
+   "image": "images/products/Haier-HBU-18HE-DC.png",
+   "gallery": [
+    "/Haier-Photos/Commercial ACs/HBU-18HE-DC/HBU-18HE-DC_1.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/commercial-air-conditioners/W020250321529957653379_1200.png",
+   "officialPage": "https://www.haier.com/pk/commercial-air-conditioners/hbu-18hedc.shtml",
+   "specs": [
+    [
+     "Capacity",
+     "DC inverter 4-way cassette, heat & cool, 1.5 ton: cooling 5.274 kW / heating 5.36 kW"
+    ],
+    [
+     "Refrigerant",
+     "R410A"
+    ],
+    [
+     "Power supply",
+     "1-phase 220 V 50 Hz"
+    ],
+    [
+     "Power input",
+     "rated input 1.587 kW cooling / 1.675 kW heating"
+    ],
+    [
+     "Airflow",
+     "airflow 700 m³/h"
+    ],
+    [
+     "Feature",
+     "Round airflow, low-voltage start"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h40k85ffx",
+   "wpId": 91,
+   "category": "led-tvs",
+   "model": "H40K85FFX",
+   "name": "Haier H40K85FFX",
+   "series": "Google TV (Android 14)",
+   "image": "images/products/Haier-H40K85FFX.png",
+   "gallery": [
+    "/Haier-Photos/LED TVs/H40K85FFX/H40K85FFX_1.png",
+    "/Haier-Photos/LED TVs/H40K85FFX/H40K85FFX_2.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/tvs/W020260825513064323637_1200.png",
+   "officialPage": "https://www.haier.com/pk/tvs/h40k85ffx.shtml",
+   "specs": [
+    [
+     "Overview",
+     "40\" Full HD (1920×1080), 60 Hz, Google TV, 1.5 GB RAM / 8 GB ROM, 10 W × 2 speakers, 3 HDMI / 2 USB, bezel-less, DBX-TV"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h55k85fux",
+   "wpId": 92,
+   "category": "led-tvs",
+   "model": "H55K85FUX",
+   "name": "Haier H55K85FUX",
+   "series": "UHD Google TV (Android 14)",
+   "image": "images/products/Haier-H55K85FUX.png",
+   "imageSource": "https://image.haier.com/pk/tvs/W020260512624868079819_1200.png",
+   "officialPage": "https://www.haier.com/pk/tvs/h55k85fux.shtml",
+   "specs": [
+    [
+     "Overview",
+     "55\" 4K UHD (3840×2160) D-LED, 60 Hz, HDR10, Google TV (Android 14), 2 GB / 32 GB, 4 HDMI / 2 USB, Bluetooth 5.1"
+    ],
+    [
+     "Speakers",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "1227.6×712.7×81.3 mm without stand"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h50s80gfx",
+   "wpId": 93,
+   "category": "led-tvs",
+   "model": "H50S80GFX",
+   "name": "Haier H50S80GFX",
+   "series": "FHD QLED Google TV (Android 14)",
+   "image": "images/products/Haier-H50S80GFX.jpg",
+   "gallery": [
+    "/Haier-Photos/LED TVs/H50S80GFX/H50S80GFX_1.jpg",
+    "/Haier-Photos/LED TVs/H50S80GFX/H50S80GFX_2.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/tvs/W020260827538354084634_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/tvs/h50s80gfx.shtml",
+   "specs": [
+    [
+     "Overview",
+     "50\" QLED Full HD (1920×1080), 60 Hz, HDR10, Google TV, 1.5 GB / 16 GB, 3 HDMI (1 ARC) / 2 USB, Bluetooth remote, bezel-less"
+    ],
+    [
+     "Dimensions",
+     "1111×71×647 mm without stand"
+    ],
+    [
+     "Weight",
+     "9.9 kg"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h43s80eux",
+   "wpId": 94,
+   "category": "led-tvs",
+   "model": "H43S80EUX",
+   "name": "Haier H43S80EUX",
+   "series": "UHD QLED Google TV",
+   "image": "images/products/Haier-H43S80EUX.jpg",
+   "gallery": [
+    "/Haier-Photos/LED TVs/H43S80EUX/H43S80EUX_1.jpg",
+    "/Haier-Photos/LED TVs/H43S80EUX/H43S80EUX_2.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/tvs/W020250125629929889579_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/tvs/h43s80eux.shtml",
+   "specs": [
+    [
+     "Overview",
+     "43\" QLED 4K (3840×2160), HDR, Google TV, 2 GB / 32 GB, 4 HDMI (1 ARC) / 2 USB, Bluetooth, MEMC, HDMI 2.1"
+    ],
+    [
+     "Dimensions",
+     "957×563 mm without stand"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h75s80eux-gux",
+   "wpId": 95,
+   "category": "led-tvs",
+   "model": "H75S80EUX/GUX",
+   "name": "Haier H75S80EUX/GUX",
+   "series": "UHD QLED Google TV",
+   "image": "images/products/Haier-H75S80EUX-GUX.jpg",
+   "gallery": [
+    "/Haier-Photos/LED TVs/H75S80EUX-GUX/H75S80EUX-GUX_1.jpg",
+    "/Haier-Photos/LED TVs/H75S80EUX-GUX/H75S80EUX-GUX_2.jpg",
+    "/Haier-Photos/LED TVs/H75S80EUX-GUX/H75S80EUX-GUX_3.png",
+    "/Haier-Photos/LED TVs/H75S80EUX-GUX/H75S80EUX-GUX_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/tvs/W020240829692794816452_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/tvs/h75s80eux.shtml",
+   "specs": [
+    [
+     "Overview",
+     "75\" QLED 4K, 120 Hz, HDR10+, Google TV (Android 14), 2 GB / 32 GB, 4 HDMI (one 2.1) / 2 USB"
+    ],
+    [
+     "Speakers",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "1668.1×956.4×89.1 mm without stand"
+    ],
+    [
+     "Weight",
+     "32.9 kg boxed"
+    ],
+    [
+     "Feature",
+     "MEMC 120 Hz, HDMI 2.1"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h55s800ux-pro",
+   "wpId": 96,
+   "category": "led-tvs",
+   "model": "H55S800UX PRO",
+   "name": "Haier H55S800UX PRO",
+   "series": "UHD QLED Google TV",
+   "image": "images/products/Haier-H55S800UX-PRO.jpg",
+   "gallery": [
+    "/Haier-Photos/LED TVs/H55S800UX-PRO/H55S800UX-PRO_1.jpg",
+    "/Haier-Photos/LED TVs/H55S800UX-PRO/H55S800UX-PRO_2.jpg",
+    "/Haier-Photos/LED TVs/H55S800UX-PRO/H55S800UX-PRO_3.jpg",
+    "/Haier-Photos/LED TVs/H55S800UX-PRO/H55S800UX-PRO_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/tvs/W020250506659382754306_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/tvs/h55s800uxpro.shtml",
+   "specs": [
+    [
+     "Overview",
+     "55\" QD-LED/QLED 4K, DLG 120 Hz, HDR10 + Dolby Vision, Google TV, 2 GB / 32 GB, 12 W × 2, 4 HDMI 2.1 / 2 USB"
+    ],
+    [
+     "Dimensions",
+     "1226×84×719 mm without stand"
+    ],
+    [
+     "Feature",
+     "Dolby Atmos, MEMC 120 Hz, hands-free voice"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h65s800ux-pro",
+   "wpId": 97,
+   "category": "led-tvs",
+   "model": "H65S800UX PRO",
+   "name": "Haier H65S800UX PRO",
+   "series": "UHD QLED Google TV",
+   "image": "images/products/Haier-H65S800UX-PRO.jpg",
+   "gallery": [
+    "/Haier-Photos/LED TVs/H65S800UX-PRO/H65S800UX-PRO_1.jpg",
+    "/Haier-Photos/LED TVs/H65S800UX-PRO/H65S800UX-PRO_2.jpg",
+    "/Haier-Photos/LED TVs/H65S800UX-PRO/H65S800UX-PRO_3.jpg",
+    "/Haier-Photos/LED TVs/H65S800UX-PRO/H65S800UX-PRO_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/tvs/W020230928504922440392_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/tvs/h65s800uxpro.shtml",
+   "specs": [
+    [
+     "Overview",
+     "65\" QD-LED/QLED 4K, DLG 120 Hz, HDR10 + Dolby Vision, Google TV, 2 GB / 32 GB, 4 HDMI 2.1 / 2 USB"
+    ],
+    [
+     "Speakers",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "1445.5×839×84.3 mm without stand"
+    ],
+    [
+     "Weight",
+     "23 kg boxed"
+    ],
+    [
+     "Feature",
+     "Hands-free voice control"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h55s85gux",
+   "wpId": 98,
+   "category": "led-tvs",
+   "model": "H55S85GUX",
+   "name": "Haier H55S85GUX",
+   "series": "UHD QLED Google TV",
+   "image": "images/products/Haier-H55S85GUX.png",
+   "gallery": [
+    "/Haier-Photos/LED TVs/H55S85GUX/H55S85GUX_1.png",
+    "/Haier-Photos/LED TVs/H55S85GUX/H55S85GUX_2.png",
+    "/Haier-Photos/LED TVs/H55S85GUX/H55S85GUX_3.png",
+    "/Haier-Photos/LED TVs/H55S85GUX/H55S85GUX_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/tvs/W020260922669125662555_1200.png",
+   "officialPage": "https://www.haier.com/pk/tvs/h55s85gux.shtml",
+   "specs": [
+    [
+     "Overview",
+     "55\" QLED 4K, DLG 120 Hz, Dolby Vision + HDR10+, Google TV, 2 GB / 32 GB, 50 W 2.1 sound, 4 HDMI 2.1 / 2 USB"
+    ],
+    [
+     "Dimensions",
+     "1226×715×79 mm without stand"
+    ],
+    [
+     "Weight",
+     "15.2 kg"
+    ],
+    [
+     "Feature",
+     "Dolby Atmos, ALLM/VRR gaming"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h65s85gux",
+   "wpId": 99,
+   "category": "led-tvs",
+   "model": "H65S85GUX",
+   "name": "Haier H65S85GUX",
+   "series": "UHD QLED Google TV",
+   "image": "images/products/Haier-H65S85GUX.png",
+   "gallery": [
+    "/Haier-Photos/LED TVs/H65S85GUX/H65S85GUX_1.png",
+    "/Haier-Photos/LED TVs/H65S85GUX/H65S85GUX_2.png",
+    "/Haier-Photos/LED TVs/H65S85GUX/H65S85GUX_3.png",
+    "/Haier-Photos/LED TVs/H65S85GUX/H65S85GUX_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/tvs/W020261022638740457499_1200.png",
+   "officialPage": "https://www.haier.com/pk/tvs/h65s85gux.shtml",
+   "specs": [
+    [
+     "Overview",
+     "65\" QLED 4K, DLG 120 Hz, Dolby Vision + HDR10+, Google TV, 2 GB / 32 GB, 50 W 2.1, 4 HDMI 2.1 (ALLM/VRR/eARC) / 2 USB"
+    ],
+    [
+     "Dimensions",
+     "1446×839×76 mm without stand"
+    ],
+    [
+     "Weight",
+     "21.5 kg"
+    ],
+    [
+     "Feature",
+     "Dolby Atmos, hands-free voice"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h75s85gux",
+   "wpId": 100,
+   "category": "led-tvs",
+   "model": "H75S85GUX",
+   "name": "Haier H75S85GUX",
+   "series": "UHD QLED Google TV",
+   "image": "images/products/Haier-H75S85GUX.png",
+   "gallery": [
+    "/Haier-Photos/LED TVs/H75S85GUX/H75S85GUX_1.png",
+    "/Haier-Photos/LED TVs/H75S85GUX/H75S85GUX_2.png",
+    "/Haier-Photos/LED TVs/H75S85GUX/H75S85GUX_3.png",
+    "/Haier-Photos/LED TVs/H75S85GUX/H75S85GUX_4.png"
+   ],
+   "imageSource": "https://image.haier.com/pk/tvs/W020261022643891526371_1200.png",
+   "officialPage": "https://www.haier.com/pk/tvs/h75s85gux.shtml",
+   "specs": [
+    [
+     "Overview",
+     "75\" QLED 4K, DLG 120 Hz, Dolby Vision + HDR10+, Google TV, 2 GB / 32 GB, 50 W 2.1, 4 HDMI 2.1 / 2 USB"
+    ],
+    [
+     "Dimensions",
+     "1668×965×78 mm without stand"
+    ],
+    [
+     "Weight",
+     "30.8 kg boxed"
+    ],
+    [
+     "Feature",
+     "94% DCI-P3, Dolby Atmos, ALLM/VRR"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h85s800ux",
+   "wpId": 101,
+   "category": "led-tvs",
+   "model": "H85S800UX",
+   "name": "Haier H85S800UX",
+   "series": "UHD QLED Google TV",
+   "image": "images/products/Haier-H85S800UX.jpg",
+   "gallery": [
+    "/Haier-Photos/LED TVs/H85S800UX/H85S800UX_1.jpg",
+    "/Haier-Photos/LED TVs/H85S800UX/H85S800UX_2.jpg",
+    "/Haier-Photos/LED TVs/H85S800UX/H85S800UX_3.jpg",
+    "/Haier-Photos/LED TVs/H85S800UX/H85S800UX_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/tvs/W020250122720301889708_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/tvs/h85s800ux.shtml",
+   "specs": [
+    [
+     "Overview",
+     "85\" QD-LED/QLED 4K, DLG 120 Hz, HDR10 + Dolby Vision, Google TV, 2 GB / 32 GB, 4 HDMI 2.1 / 2 USB"
+    ],
+    [
+     "Speakers",
+     "Pending Haier confirmation"
+    ],
+    [
+     "Dimensions",
+     "1890.1×95.2×1091.1 without stand"
+    ],
+    [
+     "Weight",
+     "43 kg boxed"
+    ],
+    [
+     "Feature",
+     "Hands-free voice control"
+    ]
+   ],
+   "reviewNote": ""
+  },
+  {
+   "id": "h100s90fux",
+   "wpId": 102,
+   "category": "led-tvs",
+   "model": "H100S90FUX",
+   "name": "Haier H100S90FUX",
+   "series": "Mini QLED UHD Google TV",
+   "image": "images/products/Haier-H100S90FUX.jpg",
+   "gallery": [
+    "/Haier-Photos/LED TVs/H100S90FUX/H100S90FUX_1.jpg",
+    "/Haier-Photos/LED TVs/H100S90FUX/H100S90FUX_2.jpg",
+    "/Haier-Photos/LED TVs/H100S90FUX/H100S90FUX_3.jpg",
+    "/Haier-Photos/LED TVs/H100S90FUX/H100S90FUX_4.jpg"
+   ],
+   "imageSource": "https://image.haier.com/pk/tvs/W020260709519299887459_1200.jpg",
+   "officialPage": "https://www.haier.com/pk/tvs/h100s90fux.shtml",
+   "specs": [
+    [
+     "Overview",
+     "100\" QD Mini LED 4K, 144 Hz native / DLG 244 Hz gaming, HDR10+ & Dolby Vision IQ, Google TV (Android 14), 4 GB / 64 GB, KEF 2.1 55 W, 4 HDMI 2.1 / 3 USB"
+    ],
+    [
+     "Dimensions",
+     "2225×95×1278 mm without stand"
+    ],
+    [
+     "Weight",
+     "50.6 kg"
+    ]
+   ],
+   "reviewNote": ""
+  }
+ ],
+ "featured": [
+  {
+   "id": "hrf-438ifga",
+   "title": "Digital Inverter+ Refrigerator",
+   "points": [
+    "Gross 438 L, net 408 L",
+    "HCS humidity control, 4-sensor digital control"
+   ]
+  },
+  {
+   "id": "hrf-578tbg",
+   "title": "T-Door Refrigerator",
+   "points": [
+    "Gross 505 L, net 456 L",
+    "No frost, twin inverter, black glass"
+   ]
+  },
+  {
+   "id": "hsu-19hfs-023wdc-s-t3-pro",
+   "title": "Super T3 Pro DC Inverter AC",
+   "points": [
+    "1.5 ton label, heat & cool",
+    "Self-clean, Wi-Fi"
+   ]
+  },
+  {
+   "id": "solar-hybrid-iii-ow-t3",
+   "title": "Solar Hybrid AC",
+   "points": [
+    "T3 Plus DC inverter, 1.5 ton",
+    "Direct solar-panel connection, Wi-Fi app"
+   ]
+  },
+  {
+   "id": "hw120-bp12357s8",
+   "title": "Front Load Washing Machine",
+   "points": [
+    "12 kg front load, 1,200 rpm",
+    "Inverter BLDC motor, dual spray"
+   ]
+  },
+  {
+   "id": "h65s85gux",
+   "title": "65\" QLED 4K Google TV",
+   "points": [
+    "Dolby Vision + HDR10+, DLG 120 Hz",
+    "Dolby Atmos, hands-free voice"
+   ]
+  },
+  {
+   "id": "hdf-405inv",
+   "title": "Inverter Chest Freezer",
+   "points": [
+    "405 L (14.31 cu ft)",
+    "Super freeze, ref/DF adjustable"
+   ]
+  },
+  {
+   "id": "h100s90fux",
+   "title": "100\" Mini QLED 4K Google TV",
+   "points": [
+    "QD Mini LED, 144 Hz native",
+    "KEF 2.1 sound, Google TV"
+   ]
+  }
+ ]
+}

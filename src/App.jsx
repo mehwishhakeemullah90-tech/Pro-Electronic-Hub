@@ -1,0 +1,29 @@
+import { Route, Routes } from "react-router-dom";
+import Layout from "./components/Layout";
+import Home from "./pages/Home";
+import Products from "./pages/Products";
+import Category from "./pages/Category";
+import ProductDetail from "./pages/ProductDetail";
+import Compare from "./pages/Compare";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
+import DealerLocator from "./pages/DealerLocator";
+import NotFound from "./pages/NotFound";
+
+export default function App() {
+  return (
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/products" element={<Products />} />
+        <Route path="/category/:slug" element={<Category />} />
+        <Route path="/product/:id" element={<ProductDetail />} />
+        <Route path="/compare" element={<Compare />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/dealers" element={<DealerLocator />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
+  );
+}

@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------
+   Brand tokens – change a colour here and the whole site updates.
+   Each token becomes Tailwind classes, e.g. --color-brand-600
+   gives you bg-brand-600, text-brand-600, border-brand-600 …
+   ------------------------------------------------------------ */
+@theme {
+  --font-sans: "Poppins", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --color-brand-900: #0b2a5b;
+  --color-brand-700: #0646b5;
+  --color-brand-600: #0755c9;
+  --color-brand-500: #1f7fe8;
+  --color-brand-400: #39a9f5;
+  --color-brand-100: #eef6ff;
+  --color-brand-50: #f6faff;
+  --color-sky-soft: #cfe3ff;
+  --color-line: #dce8f8;
+  --color-muted: #5a6b85;
+  --color-ink: #142542;
+
+  --shadow-soft: 0 10px 30px rgb(7 85 201 / 0.08);
+  --shadow-lift: 0 18px 50px rgb(7 85 201 / 0.16);
+  --shadow-btn: 0 8px 20px rgb(7 85 201 / 0.25);
+  --shadow-float: 0 30px 60px rgb(3 30 80 / 0.35);
+}
+
+/* Custom utilities used across components */
+@utility bg-grad {
+  background-image: linear-gradient(135deg, #0646b5 0%, #1f7fe8 55%, #39a9f5 100%);
+}
+@utility bg-grad-dark {
+  background-image: linear-gradient(135deg, #082552 0%, #0755c9 100%);
+}
+@utility bg-card-media {
+  background-image: linear-gradient(160deg, #ffffff 0%, #eef6ff 100%);
+}
+@utility wrap {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 24px;
+  @media (max-width: 640px) {
+    padding-inline: 16px;
+  }
+}
+@utility section-y {
+  padding-block: clamp(56px, 8vw, 88px);
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    line-height: 1.6;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply text-brand-900;
+    line-height: 1.15;
+  }
+  a {
+    @apply text-brand-600 transition-colors hover:text-brand-700;
+  }
+}
+
+/* Scroll-reveal animation (see src/components/Reveal.jsx) */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Decorative rings behind the hero */
+.hero-rings::before,
+.hero-rings::after {
+  content: "";
+  position: absolute;
+  border-radius: 9999px;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  pointer-events: none;
+}
+.hero-rings::before {
+  width: 620px;
+  height: 620px;
+  right: -160px;
+  top: -220px;
+}
+.hero-rings::after {
+  width: 900px;
+  height: 900px;
+  right: -320px;
+  top: -360px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+  /* Product photos: keep a simple fade, drop every zoom and slide. */
+  .fade-only {
+    transition: opacity 0.2s ease !important;
+    transform: none !important;
+    /* Tailwind v4 scale-* / translate-* go through these variables, not transform */
+    --tw-scale-x: 100% !important;
+    --tw-scale-y: 100% !important;
+    --tw-scale-z: 100% !important;
+    --tw-translate-x: 0px !important;
+    --tw-translate-y: 0px !important;
+  }
+}
