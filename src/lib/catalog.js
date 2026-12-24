@@ -8,6 +8,52 @@ export const FEATURED = data.featured;
 export const PENDING = "Pending Haier confirmation";
 export const COMPARE_MAX = 3;
 
+export const PRICE_LIST = data.priceList;
+
+// Prices come only from products.json and are shown exactly as stored, never rounded.
+// Digits are grouped the Pakistani way, with a non-breaking space after "Rs": 123400 → "Rs 1,23,400". No valid price → null (show nothing).
+export function formatPrice(amount) {
+  if (typeof amount !== "number" || !Number.isFinite(amount) || amount <= 0) return null;
+  const [whole, decimals] = String(amount).split(".");
+  const last3 = whole.slice(-3);
+  const rest = whole.slice(0, -3).replace(/\B(?=(\d{2})+(?!\d))/g, ",");
+  return `Rs\u00a0${rest ? `${rest},${last3}` : last3}${decimals ? `.${decimals}` : ""}`;
+}
+
+export const mrpOf = (p) => (formatPrice(p?.price?.mrp) ? p.price.mrp : null);
+
+// "Rs 33,500 (without tax Rs 28,390 + sales tax Rs 5,110)", or just the MRP if the split is missing.
+export function priceBreakdown(p) {
+  const mrp = formatPrice(p?.price?.mrp);
+  if (!mrp) return null;
+  const exTax = formatPrice(p.price.exTax);
+  const tax = formatPrice(p.price.salesTax);
+  return exTax && tax ? `${mrp} (without tax ${exTax} + sales tax ${tax})` : mrp;
+}
+
+// "2026-12-01" → "1 Dec 2026"
+export const priceListDate = () =>
+  PRICE_LIST?.effectiveFrom
+    ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(new Date(PRICE_LIST.effectiveFrom))
+    : null;
+
+// Sort options for product grids. Products without a price go last; "Default" keeps the file order.
+export const SORTS = [
+  { value: "default", label: "Default" },
+  { value: "price-asc", label: "Price low to high" },
+  { value: "price-desc", label: "Price high to low" },
+];
+export function sortProducts(list, sort) {
+  if (sort !== "price-asc" && sort !== "price-desc") return list;
+  const dir = sort === "price-asc" ? 1 : -1;
+  return [...list].sort((a, b) => {
+    const x = mrpOf(a);
+    const y = mrpOf(b);
+    if (x === null || y === null) return (x === null) - (y === null);
+    return (x - y) * dir;
+  });
+}
+
 export const getProduct = (id) => PRODUCTS.find((p) => p.id === id);
 export const getCategory = (slug) => CATEGORIES.find((c) => c.slug === slug);
 export const productsIn = (slug) => PRODUCTS.filter((p) => p.category === slug);

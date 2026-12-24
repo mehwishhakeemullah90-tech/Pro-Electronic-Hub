@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useCanHover } from "../hooks/useMediaQuery";
-import { getCategory, hoverPhotoUrl, imageUrl, keyFeatures, photoCount } from "../lib/catalog";
+import { formatPrice, getCategory, hoverPhotoUrl, imageUrl, keyFeatures, photoCount } from "../lib/catalog";
 import { buttonClass } from "./Button";
 import CompareButton from "./CompareButton";
 import ProductImage from "./ProductImage";
@@ -64,6 +64,7 @@ function CardPhotos({ product: p }) {
 
 export default function ProductCard({ product: p, title, points = [] }) {
   const url = `/product/${p.id}`;
+  const price = formatPrice(p.price?.mrp);
   return (
     <Reveal
       as="article"
@@ -81,6 +82,12 @@ export default function ProductCard({ product: p, title, points = [] }) {
       <p className="break-words text-[13px] text-muted">
         Model: <strong className="text-ink">{p.model}</strong>
       </p>
+      {price && (
+        <p className="text-[15px] font-bold text-brand-600 sm:text-[17px]">
+          <span className="sr-only">MRP </span>
+          {price}
+        </p>
+      )}
       {points.length > 0 && (
         <ul className="mb-1.5 mt-0.5 hidden list-disc pl-[18px] text-[13px] text-muted sm:block">
           {points.map((t) => (

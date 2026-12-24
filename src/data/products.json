@@ -39,6 +39,13 @@
    "model": "HR-66B",
    "name": "Haier HR-66B",
    "series": "Mini Cool",
+   "price": {
+    "mrp": 33500,
+    "exTax": 28390,
+    "salesTax": 5110,
+    "priceListModel": "HR-66 B",
+    "priceListRow": 1
+   },
    "image": "images/products/Haier-HR-66B.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HR-66B/HR-66B_1.jpg",
@@ -99,6 +106,13 @@
    "model": "HR-136B",
    "name": "Haier HR-136B",
    "series": "Mini Cool",
+   "price": {
+    "mrp": 46000,
+    "exTax": 36800,
+    "salesTax": 9200,
+    "priceListModel": "HR-136 B",
+    "priceListRow": 2
+   },
    "image": "images/products/Haier-HR-136B.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HR-136B/HR-136B_1.jpg",
@@ -155,6 +169,13 @@
    "model": "HRF-186EBS",
    "name": "Haier HRF-186EBS",
    "series": "E Star",
+   "price": {
+    "mrp": 54000,
+    "exTax": 45763,
+    "salesTax": 8237,
+    "priceListModel": "HRF-186 EBS/EBD",
+    "priceListRow": 3
+   },
    "image": "images/products/Haier-HRF-186EBS.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-186EBS/HRF-186EBS_1.jpg",
@@ -215,6 +236,13 @@
    "model": "HRF-216EBS",
    "name": "Haier HRF-216EBS",
    "series": "E Star",
+   "price": {
+    "mrp": 65000,
+    "exTax": 55085,
+    "salesTax": 9915,
+    "priceListModel": "HRF-216 EBS/EBD",
+    "priceListRow": 4
+   },
    "image": "images/products/Haier-HRF-216EBS.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-216EBS/HRF-216EBS_1.jpg",
@@ -275,6 +303,13 @@
    "model": "HRF-216EPR",
    "name": "Haier HRF-216EPR",
    "series": "E Star",
+   "price": {
+    "mrp": 69000,
+    "exTax": 58475,
+    "salesTax": 10525,
+    "priceListModel": "HRF 216 EPR/EPB",
+    "priceListRow": 5
+   },
    "image": "images/products/Haier-HRF-216EPR.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-216EPR/HRF-216EPR_1.jpg",
@@ -335,6 +370,13 @@
    "model": "HRF-246EBS",
    "name": "Haier HRF-246EBS",
    "series": "E Star",
+   "price": {
+    "mrp": 70000,
+    "exTax": 59322,
+    "salesTax": 10678,
+    "priceListModel": "HRF-246 EBS/EBD",
+    "priceListRow": 6
+   },
    "image": "images/products/Haier-HRF-246EBS.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-246EBS/HRF-246EBS_1.jpg",
@@ -395,6 +437,13 @@
    "model": "HRF-246EPR",
    "name": "Haier HRF-246EPR",
    "series": "E Star",
+   "price": {
+    "mrp": 75000,
+    "exTax": 63559,
+    "salesTax": 11441,
+    "priceListModel": "HRF 246 EPR/EPB",
+    "priceListRow": 7
+   },
    "image": "images/products/Haier-HRF-246EPR.png",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-246EPR/HRF-246EPR_1.png",
@@ -455,6 +504,13 @@
    "model": "HRF-276EBS",
    "name": "Haier HRF-276EBS",
    "series": "E Star",
+   "price": {
+    "mrp": 75000,
+    "exTax": 63559,
+    "salesTax": 11441,
+    "priceListModel": "HRF-276 EBS/EBD",
+    "priceListRow": 8
+   },
    "image": "images/products/Haier-HRF-276EBS.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-276EBS/HRF-276EBS_1.jpg",
@@ -515,6 +571,13 @@
    "model": "HRF-276EPR",
    "name": "Haier HRF-276EPR",
    "series": "E Star",
+   "price": {
+    "mrp": 80000,
+    "exTax": 67797,
+    "salesTax": 12203,
+    "priceListModel": "HRF 276 EPR/EPB",
+    "priceListRow": 9
+   },
    "image": "images/products/Haier-HRF-276EPR.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-276EPR/HRF-276EPR_1.jpg",
@@ -575,6 +638,13 @@
    "model": "HRF-316EPR",
    "name": "Haier HRF-316EPR",
    "series": "E Star",
+   "price": {
+    "mrp": 89000,
+    "exTax": 75424,
+    "salesTax": 13576,
+    "priceListModel": "HRF-316 EPR/EPB",
+    "priceListRow": 10
+   },
    "image": "images/products/Haier-HRF-316EPR.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-316EPR/HRF-316EPR_1.jpg",
@@ -635,6 +705,13 @@
    "model": "HRF-346EPB",
    "name": "Haier HRF-346EPB",
    "series": "E Star",
+   "price": {
+    "mrp": 93000,
+    "exTax": 78814,
+    "salesTax": 14186,
+    "priceListModel": "HRF-346 EPR/EPB",
+    "priceListRow": 11
+   },
    "image": "images/products/Haier-HRF-346EPB.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-346EPB/HRF-346EPB_1.jpg",
@@ -691,6 +768,13 @@
    "model": "HRF-368EPR",
    "name": "Haier HRF-368EPR",
    "series": "E Star",
+   "price": {
+    "mrp": 100000,
+    "exTax": 84746,
+    "salesTax": 15254,
+    "priceListModel": "HRF-368 EPR/EPB",
+    "priceListRow": 12
+   },
    "image": "images/products/Haier-HRF-368EPR.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-368EPR/HRF-368EPR_1.jpg",
@@ -751,6 +835,13 @@
    "model": "HRF-398EPR",
    "name": "Haier HRF-398EPR",
    "series": "E Star",
+   "price": {
+    "mrp": 105000,
+    "exTax": 88983,
+    "salesTax": 16017,
+    "priceListModel": "HRF-398 EPR/EPB",
+    "priceListRow": 13
+   },
    "image": "images/products/Haier-HRF-398EPR.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-398EPR/HRF-398EPR_1.jpg",
@@ -811,6 +902,13 @@
    "model": "HRF-438EPB",
    "name": "Haier HRF-438EPB",
    "series": "E Star",
+   "price": {
+    "mrp": 110400,
+    "exTax": 93559,
+    "salesTax": 16841,
+    "priceListModel": "HRF-438 EPR/EPB",
+    "priceListRow": 14
+   },
    "image": "images/products/Haier-HRF-438EPB.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-438EPB/HRF-438EPB_1.jpg",
@@ -871,6 +969,13 @@
    "model": "HRF-538EPG",
    "name": "Haier HRF-538EPG",
    "series": "E Star",
+   "price": {
+    "mrp": 116400,
+    "exTax": 98644,
+    "salesTax": 17756,
+    "priceListModel": "HRF-538 EPR/EPG",
+    "priceListRow": 15
+   },
    "image": null,
    "imageSource": null,
    "officialPage": "https://www.haier.com/pk/refrigerators/hrf-538epg.shtml",
@@ -937,6 +1042,13 @@
    "model": "HRF-316IPPA",
    "name": "Haier HRF-316IPPA",
    "series": "Smart Inverter with Magic Cooling",
+   "price": {
+    "mrp": 93000,
+    "exTax": 78814,
+    "salesTax": 14186,
+    "priceListModel": "HRF-316 IPRA/IPGA/IPPA",
+    "priceListRow": 18
+   },
    "image": "images/products/Haier-HRF-316IPPA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-316IPPA/HRF-316IPPA_1.jpg",
@@ -997,6 +1109,13 @@
    "model": "HRF-346IPPA",
    "name": "Haier HRF-346IPPA",
    "series": "Smart Inverter with Magic Cooling",
+   "price": {
+    "mrp": 97000,
+    "exTax": 82203,
+    "salesTax": 14797,
+    "priceListModel": "HRF-346 IPRA/IPGA/IPPA",
+    "priceListRow": 19
+   },
    "image": "images/products/Haier-HRF-346IPPA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-346IPPA/HRF-346IPPA_1.jpg",
@@ -1057,6 +1176,13 @@
    "model": "HRF-418IPGA",
    "name": "Haier HRF-418IPGA",
    "series": "Smart Inverter with Magic Cooling",
+   "price": {
+    "mrp": 108000,
+    "exTax": 91525,
+    "salesTax": 16475,
+    "priceListModel": "HRF-418 IPRA/IPGA/IPPA",
+    "priceListRow": 20
+   },
    "image": "images/products/Haier-HRF-418IPGA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-418IPGA/HRF-418IPGA_1.jpg",
@@ -1117,6 +1243,13 @@
    "model": "HRF-458IPGA",
    "name": "Haier HRF-458IPGA",
    "series": "Smart Inverter with Magic Cooling",
+   "price": {
+    "mrp": 113400,
+    "exTax": 96102,
+    "salesTax": 17298,
+    "priceListModel": "HRF-458 IPRA/IPGA/IPPA",
+    "priceListRow": 21
+   },
    "image": "images/products/Haier-HRF-458IPGA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-458IPGA/HRF-458IPGA_1.jpg",
@@ -1177,6 +1310,13 @@
    "model": "HRF-538IPGA",
    "name": "Haier HRF-538IPGA",
    "series": "Smart Inverter with Magic Cooling",
+   "price": {
+    "mrp": 123400,
+    "exTax": 104576,
+    "salesTax": 18824,
+    "priceListModel": "HRF-538 IPRA/IPGA/IPPA",
+    "priceListRow": 22
+   },
    "image": "images/products/Haier-HRF-538IPGA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-538IPGA/HRF-538IPGA_1.jpg",
@@ -1249,6 +1389,13 @@
    "model": "HRF-346IDGA",
    "name": "Haier HRF-346IDGA",
    "series": "Digital Inverter with Magic Cooling",
+   "price": {
+    "mrp": 101000,
+    "exTax": 85593,
+    "salesTax": 15407,
+    "priceListModel": "HRF-346 IDGA/IDRGA",
+    "priceListRow": 24
+   },
    "image": "images/products/Haier-HRF-346IDGA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-346IDGA/HRF-346IDGA_1.jpg",
@@ -1309,6 +1456,13 @@
    "model": "HRF-316IAPA",
    "name": "Haier HRF-316IAPA",
    "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "price": {
+    "mrp": 97000,
+    "exTax": 82203,
+    "salesTax": 14797,
+    "priceListModel": "HRF-316 IAPA+/IARA",
+    "priceListRow": 28
+   },
    "image": "images/products/Haier-HRF-316IAPA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-316IAPA/HRF-316IAPA_1.jpg",
@@ -1369,6 +1523,13 @@
    "model": "HRF-346IAPA",
    "name": "Haier HRF-346IAPA",
    "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "price": {
+    "mrp": 101000,
+    "exTax": 85593,
+    "salesTax": 15407,
+    "priceListModel": "HRF-346 IAPA+/IARA",
+    "priceListRow": 29
+   },
    "image": "images/products/Haier-HRF-346IAPA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-346IAPA/HRF-346IAPA_1.jpg",
@@ -1429,6 +1590,13 @@
    "model": "HRF-368IAPA+",
    "name": "Haier HRF-368IAPA+",
    "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "price": {
+    "mrp": 110000,
+    "exTax": 93220,
+    "salesTax": 16780,
+    "priceListModel": "HRF-368 IAPA+/IARA",
+    "priceListRow": 30
+   },
    "image": "images/products/Haier-HRF-368IAPA-Plus.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-368IAPA+/HRF-368IAPA+_1.jpg",
@@ -1489,6 +1657,13 @@
    "model": "HRF-398IAPA+",
    "name": "Haier HRF-398IAPA+",
    "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "price": {
+    "mrp": 112000,
+    "exTax": 94915,
+    "salesTax": 17085,
+    "priceListModel": "HRF-398 IAPA+/IARA",
+    "priceListRow": 31
+   },
    "image": "images/products/Haier-HRF-398IAPA-Plus.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-398IAPA+/HRF-398IAPA+_1.jpg",
@@ -1549,6 +1724,13 @@
    "model": "HRF-438IAPA+",
    "name": "Haier HRF-438IAPA+",
    "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "price": {
+    "mrp": 117400,
+    "exTax": 99492,
+    "salesTax": 17908,
+    "priceListModel": "HRF-438 IAPA+/IARA",
+    "priceListRow": 33
+   },
    "image": "images/products/Haier-HRF-438IAPA-Plus.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-438IAPA+/HRF-438IAPA+_1.jpg",
@@ -1609,6 +1791,13 @@
    "model": "HRF-538IAPA+",
    "name": "Haier HRF-538IAPA+",
    "series": "Digital Inverter with Anti-Bacterial+ Technology",
+   "price": {
+    "mrp": 127400,
+    "exTax": 107966,
+    "salesTax": 19434,
+    "priceListModel": "HRF-538 IAPA+/IARA",
+    "priceListRow": 35
+   },
    "image": "images/products/Haier-HRF-538IAPA-Plus.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-538IAPA+/HRF-538IAPA+_1.jpg",
@@ -1665,6 +1854,13 @@
    "model": "HRF-316IFGA",
    "name": "Haier HRF-316IFGA",
    "series": "Digital Inverter+ with HCS and ASPE",
+   "price": {
+    "mrp": 100000,
+    "exTax": 84746,
+    "salesTax": 15254,
+    "priceListModel": "HRF-316 IFGA/IFRA",
+    "priceListRow": 36
+   },
    "image": "images/products/Haier-HRF-316IFGA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-316IFGA/HRF-316IFGA_1.jpg",
@@ -1725,6 +1921,13 @@
    "model": "HRF-346IFGA",
    "name": "Haier HRF-346IFGA",
    "series": "Digital Inverter+ with HCS and ASPE",
+   "price": {
+    "mrp": 104000,
+    "exTax": 88136,
+    "salesTax": 15864,
+    "priceListModel": "HRF-346 IFGA/IFRA",
+    "priceListRow": 37
+   },
    "image": "images/products/Haier-HRF-346IFGA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-346IFGA/HRF-346IFGA_1.jpg",
@@ -1785,6 +1988,13 @@
    "model": "HRF-368IFGA",
    "name": "Haier HRF-368IFGA",
    "series": "Digital Inverter+ with HCS and ASPE",
+   "price": {
+    "mrp": 115000,
+    "exTax": 97458,
+    "salesTax": 17542,
+    "priceListModel": "HRF-368 IFGA/IFRA",
+    "priceListRow": 38
+   },
    "image": "images/products/Haier-HRF-368IFGA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-368IFGA/HRF-368IFGA_1.jpg",
@@ -1845,6 +2055,13 @@
    "model": "HRF-398IFGA",
    "name": "Haier HRF-398IFGA",
    "series": "Digital Inverter+ with HCS and ASPE",
+   "price": {
+    "mrp": 116000,
+    "exTax": 98305,
+    "salesTax": 17695,
+    "priceListModel": "HRF-398 IFGA/IFRA",
+    "priceListRow": 39
+   },
    "image": "images/products/Haier-HRF-398IFGA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-398IFGA/HRF-398IFGA_1.jpg",
@@ -1905,6 +2122,13 @@
    "model": "HRF-438IFGA",
    "name": "Haier HRF-438IFGA",
    "series": "Digital Inverter+ with HCS and ASPE",
+   "price": {
+    "mrp": 121400,
+    "exTax": 102881,
+    "salesTax": 18519,
+    "priceListModel": "HRF-438 IFGA/IFRA/IFPA",
+    "priceListRow": 41
+   },
    "image": "images/products/Haier-HRF-438IFGA.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-438IFGA/HRF-438IFGA_1.jpg",
@@ -1965,6 +2189,13 @@
    "model": "HRF-622IBS",
    "name": "Haier HRF-622IBS",
    "series": "SBS (Side-by-Side)",
+   "price": {
+    "mrp": 240000,
+    "exTax": 192000,
+    "salesTax": 48000,
+    "priceListModel": "HRF-622 IBS",
+    "priceListRow": 50
+   },
    "image": "images/products/Haier-HRF-622IBS.png",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-622IBS/HRF-622IBS_1.png",
@@ -2021,6 +2252,13 @@
    "model": "HRF-622ICG",
    "name": "Haier HRF-622ICG",
    "series": "SBS (Side-by-Side)",
+   "price": {
+    "mrp": 252000,
+    "exTax": 201600,
+    "salesTax": 50400,
+    "priceListModel": "HRF-622 ICG",
+    "priceListRow": 51
+   },
    "image": "images/products/Haier-HRF-622ICG.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-622ICG/HRF-622ICG_1.jpg",
@@ -2077,6 +2315,13 @@
    "model": "HRF-622IBG",
    "name": "Haier HRF-622IBG",
    "series": "SBS (Side-by-Side)",
+   "price": {
+    "mrp": 255000,
+    "exTax": 204000,
+    "salesTax": 51000,
+    "priceListModel": "HRF-622 IBG",
+    "priceListRow": 52
+   },
    "image": "images/products/Haier-HRF-622IBG.png",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-622IBG/HRF-622IBG_1.png",
@@ -2133,6 +2378,13 @@
    "model": "HRF-578TBG",
    "name": "Haier HRF-578TBG",
    "series": "T Door",
+   "price": {
+    "mrp": 216000,
+    "exTax": 183051,
+    "salesTax": 32949,
+    "priceListModel": "HRF-578 TBG",
+    "priceListRow": 54
+   },
    "image": "images/products/Haier-HRF-578TBG.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-578TBG/HRF-578TBG_1.jpg",
@@ -2189,6 +2441,13 @@
    "model": "HRF-678TGG",
    "name": "Haier HRF-678TGG",
    "series": "T Door",
+   "price": {
+    "mrp": 344000,
+    "exTax": 275200,
+    "salesTax": 68800,
+    "priceListModel": "HRF-678 TGG",
+    "priceListRow": 57
+   },
    "image": "images/products/Haier-HRF-678TGG.jpg",
    "gallery": [
     "/Haier-Photos/Refrigerators/HRF-678TGG/HRF-678TGG_1.jpg",
@@ -2245,6 +2504,13 @@
    "model": "Solar Hybrid-III(OW)-T3",
    "name": "Haier Solar Hybrid-III(OW)-T3",
    "series": "Solar Hybrid AC",
+   "price": {
+    "mrp": 193000,
+    "exTax": 163559,
+    "salesTax": 29441,
+    "priceListModel": "Solar Hybrid-III(OW)-T3 Plus Wall Mount 1.5 Ton",
+    "priceListRow": 60
+   },
    "image": "images/products/Haier-Solar-Hybrid-III-OW-T3.png",
    "gallery": [
     "/Haier-Photos/Air Conditioners/Solar-Hybrid-III-OW--T3/Solar-Hybrid-III-OW--T3_1.png",
@@ -2293,6 +2559,13 @@
    "model": "HSU-13HFN/013WDC(W)-T3",
    "name": "Haier HSU-13HFN/013WDC(W)-T3",
    "series": "12000~14000 BTU",
+   "price": {
+    "mrp": 122000,
+    "exTax": 103390,
+    "salesTax": 18610,
+    "priceListModel": "HSU-13HFN/013WDC(W)-T3",
+    "priceListRow": 70
+   },
    "image": "images/products/Haier-HSU-13HFN-013WDC-W-T3.png",
    "gallery": [
     "/Haier-Photos/Air Conditioners/HSU-13HFN-013WDC-W--T3/HSU-13HFN-013WDC-W--T3_1.png",
@@ -2341,6 +2614,13 @@
    "model": "HSU-13LFCM/023DC(W)",
    "name": "Haier HSU-13LFCM/023DC(W)",
    "series": "12000~14000 BTU",
+   "price": {
+    "mrp": 102500,
+    "exTax": 86864,
+    "salesTax": 15636,
+    "priceListModel": "HSU-13LFCM/SUPREME/PRIME-23DC(W)",
+    "priceListRow": 74
+   },
    "image": "images/products/Haier-HSU-13LFCM-023DC-W.png",
    "gallery": [
     "/Haier-Photos/Air Conditioners/HSU-13LFCM-023DC-W/HSU-13LFCM-023DC-W_1.png",
@@ -2393,6 +2673,13 @@
    "model": "HSU-12CFCP/023L(W)",
    "name": "Haier HSU-12CFCP/023L(W)",
    "series": "12000~14000 BTU",
+   "price": {
+    "mrp": 95000,
+    "exTax": 80508,
+    "salesTax": 14492,
+    "priceListModel": "HSU-12CFCP/023L(W)",
+    "priceListRow": 75
+   },
    "image": "images/products/Haier-HSU-12CFCP-023L-W.png",
    "gallery": [
     "/Haier-Photos/Air Conditioners/HSU-12CFCP-023L-W/HSU-12CFCP-023L-W_1.png",
@@ -2441,6 +2728,13 @@
    "model": "HSU-19HFS/023WDC(S)-T3 Pro",
    "name": "Haier HSU-19HFS/023WDC(S)-T3 Pro",
    "series": "18000~20000 BTU",
+   "price": {
+    "mrp": 170000,
+    "exTax": 144068,
+    "salesTax": 25932,
+    "priceListModel": "HSU-19HFS/023WDC(S-G)-T3 Pro",
+    "priceListRow": 82
+   },
    "image": "images/products/Haier-HSU-19HFS-023WDC-S-T3-Pro.png",
    "gallery": [
     "/Haier-Photos/Air Conditioners/HSU-19HFS-023WDC-S--T3-Pro/HSU-19HFS-023WDC-S--T3-Pro_1.png",
@@ -2489,6 +2783,13 @@
    "model": "HSU-19LFCM/023DC(W)",
    "name": "Haier HSU-19LFCM/023DC(W)",
    "series": "18000~20000 BTU",
+   "price": {
+    "mrp": 129500,
+    "exTax": 109746,
+    "salesTax": 19754,
+    "priceListModel": "HSU-19LFCM/SUPREME/PRIME-23DC(W)",
+    "priceListRow": 89
+   },
    "image": "images/products/Haier-HSU-19LFCM-023DC-W.png",
    "gallery": [
     "/Haier-Photos/Air Conditioners/HSU-19LFCM-023DC-W/HSU-19LFCM-023DC-W_1.png",
@@ -2541,6 +2842,13 @@
    "model": "HSU-18CFCP/023L(W)",
    "name": "Haier HSU-18CFCP/023L(W)",
    "series": "18000~20000 BTU",
+   "price": {
+    "mrp": 121500,
+    "exTax": 102966,
+    "salesTax": 18534,
+    "priceListModel": "HSU-18CFCP/023L(W)",
+    "priceListRow": 90
+   },
    "image": "images/products/Haier-HSU-18CFCP-023L-W.png",
    "gallery": [
     "/Haier-Photos/Air Conditioners/HSU-18CFCP-023L-W/HSU-18CFCP-023L-W_1.png",
@@ -2589,6 +2897,13 @@
    "model": "HPU-24CE03/X-IK",
    "name": "Haier HPU-24CE03/X-IK",
    "series": "24000~26000 BTU",
+   "price": {
+    "mrp": 237000,
+    "exTax": 200847,
+    "salesTax": 36153,
+    "priceListModel": "HPU-24CE03/X-IK",
+    "priceListRow": 95
+   },
    "image": "images/products/Haier-HPU-24CE03-X-IK.png",
    "gallery": [
     "/Haier-Photos/Commercial ACs/HPU-24CE03-X-IK/HPU-24CE03-X-IK_1.png"
@@ -2626,6 +2941,13 @@
    "model": "HSU-24CFCM/023L(W)",
    "name": "Haier HSU-24CFCM/023L(W)",
    "series": "24000~26000 BTU",
+   "price": {
+    "mrp": 170000,
+    "exTax": 144068,
+    "salesTax": 25932,
+    "priceListModel": "HSU-24CFCM/023L(W)",
+    "priceListRow": 99
+   },
    "image": "images/products/Haier-HSU-24CFCM-023L-W.png",
    "gallery": [
     "/Haier-Photos/Air Conditioners/HSU-24CFCM-023L-W/HSU-24CFCM-023L-W_1.png",
@@ -2674,6 +2996,13 @@
    "model": "HWM120-35FF",
    "name": "Haier HWM120-35FF",
    "series": "Semi Auto",
+   "price": {
+    "mrp": 27500,
+    "exTax": 23305,
+    "salesTax": 4195,
+    "priceListModel": "HWM 120-35FF (Milky white/Gray)",
+    "priceListRow": 109
+   },
    "image": null,
    "gallery": [
     "/Haier-Photos/Washing Machines/HWM120-35FF/HWM120-35FF_1.png"
@@ -2707,6 +3036,13 @@
    "model": "HWM 75-AS",
    "name": "Haier HWM 75-AS",
    "series": "Semi Auto",
+   "price": {
+    "mrp": 30000,
+    "exTax": 25424,
+    "salesTax": 4576,
+    "priceListModel": "HWM 75AS (White)",
+    "priceListRow": 113
+   },
    "image": "images/products/Haier-HWM-75-AS.png",
    "gallery": [
     "/Haier-Photos/Washing Machines/HWM-75-AS/HWM-75-AS_1.png",
@@ -2751,6 +3087,13 @@
    "model": "HWM 80-AS",
    "name": "Haier HWM 80-AS",
    "series": "Semi Auto",
+   "price": {
+    "mrp": 30100,
+    "exTax": 25508,
+    "salesTax": 4592,
+    "priceListModel": "HWM 80AS (White)",
+    "priceListRow": 115
+   },
    "image": "images/products/Haier-HWM-80-AS.png",
    "gallery": [
     "/Haier-Photos/Washing Machines/HWM-80-AS/HWM-80-AS_1.png",
@@ -2795,6 +3138,13 @@
    "model": "HW80-BP12929S6",
    "name": "Haier HW80-BP12929S6",
    "series": "Front Load",
+   "price": {
+    "mrp": 155000,
+    "exTax": 124000,
+    "salesTax": 31000,
+    "priceListModel": "HW80-BP12929S6",
+    "priceListRow": 161
+   },
    "image": null,
    "gallery": [
     "/Haier-Photos/Washing Machines/HW80-BP12929S6/HW80-BP12929S6_1.jpg",
@@ -2834,6 +3184,13 @@
    "model": "HW80-BP12929S3",
    "name": "Haier HW80-BP12929S3",
    "series": "Front Load",
+   "price": {
+    "mrp": 155000,
+    "exTax": 124000,
+    "salesTax": 31000,
+    "priceListModel": "HW80-BP12929S3",
+    "priceListRow": 162
+   },
    "image": "images/products/Haier-HW80-BP12929S3.jpg",
    "gallery": [
     "/Haier-Photos/Washing Machines/HW80-BP12929S3/HW80-BP12929S3_1.jpg",
@@ -2874,6 +3231,13 @@
    "model": "HW90-BP12357S8",
    "name": "Haier HW90-BP12357S8",
    "series": "Front Load",
+   "price": {
+    "mrp": 150000,
+    "exTax": 120000,
+    "salesTax": 30000,
+    "priceListModel": "HW90-BP12357S8",
+    "priceListRow": 163
+   },
    "image": null,
    "gallery": [
     "/Haier-Photos/Washing Machines/HW90-BP12357S8/HW90-BP12357S8_1.png",
@@ -2918,6 +3282,13 @@
    "model": "HW100-BP14929S6",
    "name": "Haier HW100-BP14929S6",
    "series": "Front Load",
+   "price": {
+    "mrp": 185000,
+    "exTax": 148000,
+    "salesTax": 37000,
+    "priceListModel": "HW100-BP14929S6",
+    "priceListRow": 166
+   },
    "image": null,
    "gallery": [
     "/Haier-Photos/Washing Machines/HW100-BP14929S6/HW100-BP14929S6_1.jpg",
@@ -2957,6 +3328,13 @@
    "model": "HW100-BP14929S3",
    "name": "Haier HW100-BP14929S3",
    "series": "Front Load",
+   "price": {
+    "mrp": 185000,
+    "exTax": 148000,
+    "salesTax": 37000,
+    "priceListModel": "HW100-BP14929S3",
+    "priceListRow": 167
+   },
    "image": null,
    "gallery": [
     "/Haier-Photos/Washing Machines/HW100-BP14929S3/HW100-BP14929S3_1.jpg",
@@ -2997,6 +3375,13 @@
    "model": "HW120-BP12357S8",
    "name": "Haier HW120-BP12357S8",
    "series": "Front Load",
+   "price": {
+    "mrp": 175000,
+    "exTax": 140000,
+    "salesTax": 35000,
+    "priceListModel": "HW120-BP12357S8",
+    "priceListRow": 174
+   },
    "image": "images/products/Haier-HW120-BP12357S8.png",
    "gallery": [
     "/Haier-Photos/Washing Machines/HW120-BP12357S8/HW120-BP12357S8_1.png",
@@ -3045,6 +3430,13 @@
    "model": "HWD140-BPD14387GNU1",
    "name": "Haier HWD140-BPD14387GNU1",
    "series": "Front Load",
+   "price": {
+    "mrp": 260000,
+    "exTax": 208000,
+    "salesTax": 52000,
+    "priceListModel": "HWD140-BPD14387GNU1",
+    "priceListRow": 177
+   },
    "image": null,
    "gallery": [
     "/Haier-Photos/Washing Machines/HWD140-BPD14387GNU1/HWD140-BPD14387GNU1_1.jpg",
@@ -3089,6 +3481,13 @@
    "model": "HDF-245INV",
    "name": "Haier HDF-245INV",
    "series": "Inverter",
+   "price": {
+    "mrp": 80000,
+    "exTax": 67797,
+    "salesTax": 12203,
+    "priceListModel": "HDF-245 Inverter",
+    "priceListRow": 198
+   },
    "image": "images/products/Haier-HDF-245INV.jpg",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-245INV/HDF-245INV_1.jpg",
@@ -3145,6 +3544,13 @@
    "model": "HDF-285INV",
    "name": "Haier HDF-285INV",
    "series": "Inverter",
+   "price": {
+    "mrp": 83000,
+    "exTax": 70339,
+    "salesTax": 12661,
+    "priceListModel": "HDF-285 Inverter",
+    "priceListRow": 199
+   },
    "image": "images/products/Haier-HDF-285INV.jpg",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-285INV/HDF-285INV_1.jpg",
@@ -3201,6 +3607,13 @@
    "model": "HDF-405INV",
    "name": "Haier HDF-405INV",
    "series": "Inverter",
+   "price": {
+    "mrp": 103500,
+    "exTax": 87712,
+    "salesTax": 15788,
+    "priceListModel": "HDF-405 Inverter",
+    "priceListRow": 200
+   },
    "image": "images/products/Haier-HDF-405INV.jpg",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-405INV/HDF-405INV_1.jpg",
@@ -3257,6 +3670,13 @@
    "model": "HDF-465INV",
    "name": "Haier HDF-465INV",
    "series": "Inverter",
+   "price": {
+    "mrp": 107000,
+    "exTax": 90678,
+    "salesTax": 16322,
+    "priceListModel": "HDF-465 Inverter (New)",
+    "priceListRow": 201
+   },
    "image": "images/products/Haier-HDF-465INV.jpg",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-465INV/HDF-465INV_1.jpg",
@@ -3313,6 +3733,13 @@
    "model": "HDF-545INV",
    "name": "Haier HDF-545INV",
    "series": "Inverter",
+   "price": {
+    "mrp": 133500,
+    "exTax": 113136,
+    "salesTax": 20364,
+    "priceListModel": "HDF-545 Inverter",
+    "priceListRow": 202
+   },
    "image": "images/products/Haier-HDF-545INV.jpg",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-545INV/HDF-545INV_1.jpg",
@@ -3369,6 +3796,13 @@
    "model": "HDF-230INV",
    "name": "Haier HDF-230INV",
    "series": "Inverter",
+   "price": {
+    "mrp": 65000,
+    "exTax": 55085,
+    "salesTax": 9915,
+    "priceListModel": "HDF-230 Inverter",
+    "priceListRow": 203
+   },
    "image": "images/products/Haier-HDF-230INV.png",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-230INV/HDF-230INV_1.png",
@@ -3417,6 +3851,13 @@
    "model": "HDF-320INV",
    "name": "Haier HDF-320INV",
    "series": "Inverter",
+   "price": {
+    "mrp": 75500,
+    "exTax": 63983,
+    "salesTax": 11517,
+    "priceListModel": "HDF-320 Inverter",
+    "priceListRow": 204
+   },
    "image": "images/products/Haier-HDF-320INV.png",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-320INV/HDF-320INV_1.png",
@@ -3465,6 +3906,13 @@
    "model": "HDF-385INV",
    "name": "Haier HDF-385INV",
    "series": "Inverter",
+   "price": {
+    "mrp": 98000,
+    "exTax": 83051,
+    "salesTax": 14949,
+    "priceListModel": "HDF-385 Inverter",
+    "priceListRow": 205
+   },
    "image": "images/products/Haier-HDF-385INV.jpg",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-385INV/HDF-385INV_1.jpg",
@@ -3525,6 +3973,13 @@
    "model": "HDF-535INV",
    "name": "Haier HDF-535INV",
    "series": "Inverter",
+   "price": {
+    "mrp": 118500,
+    "exTax": 100424,
+    "salesTax": 18076,
+    "priceListModel": "HDF-535 Inverter (New)",
+    "priceListRow": 206
+   },
    "image": "images/products/Haier-HDF-535INV.jpg",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-535INV/HDF-535INV_1.jpg",
@@ -3573,6 +4028,13 @@
    "model": "HDF-175IG",
    "name": "Haier HDF-175IG",
    "series": "Inverter",
+   "price": {
+    "mrp": 59000,
+    "exTax": 50000,
+    "salesTax": 9000,
+    "priceListModel": "HDF-175 Inverter Grey (New)",
+    "priceListRow": 207
+   },
    "image": "images/products/Haier-HDF-175IG.jpg",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-175IG/HDF-175IG_1.jpg",
@@ -3633,6 +4095,13 @@
    "model": "HDF-245IG",
    "name": "Haier HDF-245IG",
    "series": "Inverter",
+   "price": {
+    "mrp": 80000,
+    "exTax": 67797,
+    "salesTax": 12203,
+    "priceListModel": "HDF-245 Inverter Grey",
+    "priceListRow": 208
+   },
    "image": "images/products/Haier-HDF-245IG.png",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-245IG/HDF-245IG_1.png"
@@ -3690,6 +4159,13 @@
    "model": "HDF-285IG",
    "name": "Haier HDF-285IG",
    "series": "Inverter",
+   "price": {
+    "mrp": 83000,
+    "exTax": 70339,
+    "salesTax": 12661,
+    "priceListModel": "HDF-285 Inverter Grey",
+    "priceListRow": 209
+   },
    "image": "images/products/Haier-HDF-285IG.png",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-285IG/HDF-285IG_1.png"
@@ -3747,6 +4223,13 @@
    "model": "HDF-345IG",
    "name": "Haier HDF-345IG",
    "series": "Inverter",
+   "price": {
+    "mrp": 89500,
+    "exTax": 75847,
+    "salesTax": 13653,
+    "priceListModel": "HDF-345 Inverter Grey",
+    "priceListRow": 210
+   },
    "image": "images/products/Haier-HDF-345IG.png",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-345IG/HDF-345IG_1.png"
@@ -3804,6 +4287,13 @@
    "model": "HDF-405IG",
    "name": "Haier HDF-405IG",
    "series": "Inverter",
+   "price": {
+    "mrp": 103500,
+    "exTax": 87712,
+    "salesTax": 15788,
+    "priceListModel": "HDF-405 Inverter Grey",
+    "priceListRow": 211
+   },
    "image": "images/products/Haier-HDF-405IG.png",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-405IG/HDF-405IG_1.png"
@@ -3861,6 +4351,13 @@
    "model": "HDF-385IG",
    "name": "Haier HDF-385IG",
    "series": "Inverter",
+   "price": {
+    "mrp": 98000,
+    "exTax": 83051,
+    "salesTax": 14949,
+    "priceListModel": "HDF-385 Inverter Grey",
+    "priceListRow": 212
+   },
    "image": "images/products/Haier-HDF-385IG.jpg",
    "gallery": [
     "/Haier-Photos/Deep Freezers/HDF-385IG/HDF-385IG_1.jpg",
@@ -3920,6 +4417,13 @@
    "model": "HBU-18HE/DC",
    "name": "Haier HBU-18HE/DC",
    "series": "DC Inverter Series – 4-Way Cassette Type – Heat & Cool",
+   "price": {
+    "mrp": 300000,
+    "exTax": 254237,
+    "salesTax": 45763,
+    "priceListModel": "HBU-18HE/DC",
+    "priceListRow": 218
+   },
    "image": "images/products/Haier-HBU-18HE-DC.png",
    "gallery": [
     "/Haier-Photos/Commercial ACs/HBU-18HE-DC/HBU-18HE-DC_1.png"
@@ -3961,6 +4465,13 @@
    "model": "H40K85FFX",
    "name": "Haier H40K85FFX",
    "series": "Google TV (Android 14)",
+   "price": {
+    "mrp": 75900,
+    "exTax": 64322,
+    "salesTax": 11578,
+    "priceListModel": "H40K85FFX",
+    "priceListRow": 231
+   },
    "image": "images/products/Haier-H40K85FFX.png",
    "gallery": [
     "/Haier-Photos/LED TVs/H40K85FFX/H40K85FFX_1.png",
@@ -3983,6 +4494,13 @@
    "model": "H55K85FUX",
    "name": "Haier H55K85FUX",
    "series": "UHD Google TV (Android 14)",
+   "price": {
+    "mrp": 129900,
+    "exTax": 110085,
+    "salesTax": 19815,
+    "priceListModel": "H55K85FUX/GUX",
+    "priceListRow": 233
+   },
    "image": "images/products/Haier-H55K85FUX.png",
    "imageSource": "https://image.haier.com/pk/tvs/W020260512624868079819_1200.png",
    "officialPage": "https://www.haier.com/pk/tvs/h55k85fux.shtml",
@@ -4009,6 +4527,13 @@
    "model": "H50S80GFX",
    "name": "Haier H50S80GFX",
    "series": "FHD QLED Google TV (Android 14)",
+   "price": {
+    "mrp": 101400,
+    "exTax": 85932,
+    "salesTax": 15468,
+    "priceListModel": "H50S80GFX",
+    "priceListRow": 238
+   },
    "image": "images/products/Haier-H50S80GFX.jpg",
    "gallery": [
     "/Haier-Photos/LED TVs/H50S80GFX/H50S80GFX_1.jpg",
@@ -4039,6 +4564,13 @@
    "model": "H43S80EUX",
    "name": "Haier H43S80EUX",
    "series": "UHD QLED Google TV",
+   "price": {
+    "mrp": 101400,
+    "exTax": 85932,
+    "salesTax": 15468,
+    "priceListModel": "H43S80EUX/GUX",
+    "priceListRow": 239
+   },
    "image": "images/products/Haier-H43S80EUX.jpg",
    "gallery": [
     "/Haier-Photos/LED TVs/H43S80EUX/H43S80EUX_1.jpg",
@@ -4065,6 +4597,13 @@
    "model": "H75S80EUX/GUX",
    "name": "Haier H75S80EUX/GUX",
    "series": "UHD QLED Google TV",
+   "price": {
+    "mrp": 300900,
+    "exTax": 255000,
+    "salesTax": 45900,
+    "priceListModel": "H75S80EUX/GUX",
+    "priceListRow": 243
+   },
    "image": "images/products/Haier-H75S80EUX-GUX.jpg",
    "gallery": [
     "/Haier-Photos/LED TVs/H75S80EUX-GUX/H75S80EUX-GUX_1.jpg",
@@ -4105,6 +4644,13 @@
    "model": "H55S800UX PRO",
    "name": "Haier H55S800UX PRO",
    "series": "UHD QLED Google TV",
+   "price": {
+    "mrp": 159900,
+    "exTax": 135508,
+    "salesTax": 24392,
+    "priceListModel": "H55S800UX PRO",
+    "priceListRow": 244
+   },
    "image": "images/products/Haier-H55S800UX-PRO.jpg",
    "gallery": [
     "/Haier-Photos/LED TVs/H55S800UX-PRO/H55S800UX-PRO_1.jpg",
@@ -4137,6 +4683,13 @@
    "model": "H65S800UX PRO",
    "name": "Haier H65S800UX PRO",
    "series": "UHD QLED Google TV",
+   "price": {
+    "mrp": 239900,
+    "exTax": 203305,
+    "salesTax": 36595,
+    "priceListModel": "H65S800UX PRO",
+    "priceListRow": 245
+   },
    "image": "images/products/Haier-H65S800UX-PRO.jpg",
    "gallery": [
     "/Haier-Photos/LED TVs/H65S800UX-PRO/H65S800UX-PRO_1.jpg",
@@ -4177,6 +4730,13 @@
    "model": "H55S85GUX",
    "name": "Haier H55S85GUX",
    "series": "UHD QLED Google TV",
+   "price": {
+    "mrp": 161900,
+    "exTax": 137203,
+    "salesTax": 24697,
+    "priceListModel": "H55S85GUX",
+    "priceListRow": 246
+   },
    "image": "images/products/Haier-H55S85GUX.png",
    "gallery": [
     "/Haier-Photos/LED TVs/H55S85GUX/H55S85GUX_1.png",
@@ -4213,6 +4773,13 @@
    "model": "H65S85GUX",
    "name": "Haier H65S85GUX",
    "series": "UHD QLED Google TV",
+   "price": {
+    "mrp": 241900,
+    "exTax": 205000,
+    "salesTax": 36900,
+    "priceListModel": "H65S85GUX",
+    "priceListRow": 247
+   },
    "image": "images/products/Haier-H65S85GUX.png",
    "gallery": [
     "/Haier-Photos/LED TVs/H65S85GUX/H65S85GUX_1.png",
@@ -4249,6 +4816,13 @@
    "model": "H75S85GUX",
    "name": "Haier H75S85GUX",
    "series": "UHD QLED Google TV",
+   "price": {
+    "mrp": 321900,
+    "exTax": 272797,
+    "salesTax": 49103,
+    "priceListModel": "H75S85GUX",
+    "priceListRow": 248
+   },
    "image": "images/products/Haier-H75S85GUX.png",
    "gallery": [
     "/Haier-Photos/LED TVs/H75S85GUX/H75S85GUX_1.png",
@@ -4285,6 +4859,13 @@
    "model": "H85S800UX",
    "name": "Haier H85S800UX",
    "series": "UHD QLED Google TV",
+   "price": {
+    "mrp": 569900,
+    "exTax": 482966,
+    "salesTax": 86934,
+    "priceListModel": "H85S800UX",
+    "priceListRow": 249
+   },
    "image": "images/products/Haier-H85S800UX.jpg",
    "gallery": [
     "/Haier-Photos/LED TVs/H85S800UX/H85S800UX_1.jpg",
@@ -4325,6 +4906,13 @@
    "model": "H100S90FUX",
    "name": "Haier H100S90FUX",
    "series": "Mini QLED UHD Google TV",
+   "price": {
+    "mrp": 899900,
+    "exTax": 762627,
+    "salesTax": 137273,
+    "priceListModel": "H100S90FUX",
+    "priceListRow": 254
+   },
    "image": "images/products/Haier-H100S90FUX.jpg",
    "gallery": [
     "/Haier-Photos/LED TVs/H100S90FUX/H100S90FUX_1.jpg",
@@ -4416,5 +5004,11 @@
     "KEF 2.1 sound, Google TV"
    ]
   }
- ]
+ ],
+ "priceList": {
+  "title": "Haier MRP Price List",
+  "effectiveFrom": "2026-12-01",
+  "currency": "PKR",
+  "note": "MRP includes sales tax. Dealer prices may vary."
+ }
 }
