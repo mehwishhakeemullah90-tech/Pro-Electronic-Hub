@@ -5,6 +5,7 @@ const VARIANTS = {
   primary: "border-2 border-transparent bg-grad text-white shadow-btn hover:text-white hover:shadow-[0_12px_26px_rgb(7_85_201/0.35)]",
   white: "border-2 border-transparent bg-white text-brand-600 hover:text-brand-700",
   ghost: "border-2 border-white text-white hover:bg-white/12 hover:text-white",
+  whatsapp: "border-2 border-transparent bg-[#0F7A3E] text-white shadow-soft hover:bg-[#0B6331]",
   outline: "border-[1.5px] border-brand-600 bg-white text-brand-600 hover:bg-brand-600 hover:text-white",
 };
 const SIZES = {

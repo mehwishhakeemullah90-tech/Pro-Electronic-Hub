@@ -17,8 +17,13 @@ import { CATEGORIES, FEATURED, PRODUCTS, getCategory, getProduct, imageUrl, prod
 
 const arrowLink = "whitespace-nowrap text-[15px] font-semibold";
 
+// Transparent cut-outs made for the hero; the catalogue photos keep their white background.
+const HERO_FRIDGES = [
+  { id: "hrf-276ebs", src: "/images/hero/haier-hrf-276ebs.png", width: 339, height: 910 },
+  { id: "hrf-438epb", src: "/images/hero/haier-hrf-438epb.png", width: 392, height: 987 },
+];
+
 function Hero() {
-  const items = ["hrf-276ebs", "hrf-438epb"].map(getProduct);
   return (
     <section className="hero-rings relative overflow-hidden bg-grad pb-[clamp(110px,12vw,140px)] pt-[clamp(56px,8vw,96px)] text-white">
       <div className="wrap relative z-[1] grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
@@ -35,16 +40,10 @@ function Hero() {
             <ButtonLink to="/dealers" variant="ghost">Find a dealer</ButtonLink>
           </div>
         </div>
-        <div className="relative grid max-w-[300px] grid-cols-2 gap-3 before:absolute before:inset-x-[5%] before:inset-y-[10%] before:bg-[radial-gradient(circle,rgb(255_255_255/0.45),transparent_65%)] before:blur-[10px] sm:max-w-[440px] sm:gap-[18px] lg:max-w-none">
-          {items.map((p, i) => (
-            <Link
-              key={p.id}
-              to={`/product/${p.id}`}
-              className={`relative block aspect-[3/4] overflow-hidden rounded-[18px] bg-white p-2.5 shadow-float transition duration-300 sm:rounded-[26px] sm:p-[18px] ${
-                i === 1 ? "translate-y-7 hover:translate-y-5" : "hover:-translate-y-1.5"
-              }`}
-            >
-              <ProductImage src={imageUrl(p)} alt={`${p.name} refrigerator`} eager />
+        <div className="relative flex items-end justify-center gap-9 before:absolute before:inset-x-[5%] before:inset-y-[10%] before:bg-[radial-gradient(circle,rgb(255_255_255/0.45),transparent_65%)] before:blur-[10px] sm:gap-14 lg:gap-10 xl:gap-14">
+          {HERO_FRIDGES.map(({ id, ...img }) => (
+            <Link key={id} to={`/product/${id}`} className="relative block transition duration-300 hover:-translate-y-1.5">
+              <img {...img} alt={`${getProduct(id).name} refrigerator`} decoding="async" className="h-[min(360px,100vw)] w-auto max-w-none sm:h-[460px] xl:h-[520px]" />
             </Link>
           ))}
         </div>

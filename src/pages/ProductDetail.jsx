@@ -1,19 +1,22 @@
 import { Link, useParams } from "react-router-dom";
-import { buttonClass, ButtonLink } from "../components/Button";
+import Button, { buttonClass, ButtonLink } from "../components/Button";
 import CompareButton from "../components/CompareButton";
 import EmptyState from "../components/EmptyState";
 import HelpBand from "../components/HelpBand";
+import { WhatsAppIcon } from "../components/Icons";
 import PageHero from "../components/PageHero";
 import ProductCard from "../components/ProductCard";
 import ProductGallery from "../components/ProductGallery";
 import SectionHead from "../components/SectionHead";
 import SpecValue from "../components/SpecValue";
+import { useWhatsApp } from "../context/WhatsAppContext";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import { getCategory, getProduct, productPhotos, productsIn } from "../lib/catalog";
 
 export default function ProductDetail() {
   const { id } = useParams();
   const p = getProduct(id);
+  const openChat = useWhatsApp();
   useDocumentTitle(p?.name ?? "Product not found");
 
   if (!p)
@@ -51,6 +54,9 @@ export default function ProductDetail() {
             <p className="text-muted">The specifications below are taken from Haier Pakistan’s official product page.</p>
 
             <div className="mb-[30px] mt-[22px] flex flex-wrap items-center gap-2.5">
+              <Button variant="whatsapp" onClick={openChat}>
+                <WhatsAppIcon /> Ask on WhatsApp
+              </Button>
               <ButtonLink to={`/contact?model=${encodeURIComponent(p.model)}`}>Enquire about this model</ButtonLink>
               <Link to="/dealers" className={buttonClass("outline", "md")}>Find a dealer</Link>
               <CompareButton id={p.id} />
