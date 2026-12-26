@@ -1,11 +1,14 @@
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import Button from "../components/Button";
+import Button, { buttonClass } from "../components/Button";
 import { HeadsetIcon } from "../components/Icons";
 import InfoCard from "../components/InfoCard";
+import OffersCheckbox from "../components/OffersCheckbox";
 import PageHero from "../components/PageHero";
+import { useWhatsApp } from "../context/WhatsAppContext";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import { CATEGORIES, productsIn } from "../lib/catalog";
+import { normalizePhone, saveLead, WHATSAPP_DISPLAY, whatsappUrl } from "../lib/whatsapp";
 
 const field =
   "w-full rounded-xl border border-line bg-brand-50 px-3.5 py-3 text-[15px] text-ink outline-none transition focus:border-brand-400 focus:bg-white focus:ring-4 focus:ring-brand-400/15";
@@ -14,12 +17,38 @@ const labelCls = "mb-1.5 block text-[13.5px] font-semibold text-brand-900";
 export default function Contact() {
   useDocumentTitle("Contact us");
   const [params] = useSearchParams();
-  const [sent, setSent] = useState(false);
+  const openChat = useWhatsApp();
+  const [error, setError] = useState("");
+  const [chatUrl, setChatUrl] = useState("");
 
   function handleSubmit(e) {
     e.preventDefault();
-    // TODO: connect to a form service (e.g. Formspree or Web3Forms) or your email/WhatsApp before launch.
-    setSent(true);
+    const form = e.currentTarget;
+    const data = new FormData(form);
+    const get = (key) => data.get(key).trim();
+    const name = get("name");
+    const phone = normalizePhone(get("phone"));
+    setChatUrl("");
+    if (!name) {
+      setError("Please enter your name.");
+      form.elements.name.focus();
+      return;
+    }
+    if (!phone) {
+      setError("Please enter a valid mobile number, for example 0300 1234567.");
+      form.elements.phone.focus();
+      return;
+    }
+    setError("");
+    saveLead({ name, phone, offers: data.has("offers"), email: get("email"), topic: get("type"), model: get("model"), source: "/contact" });
+
+    const url = whatsappUrl(
+      [`Hi Pro Electronic Hub, I'm ${name}.`, get("type"), get("model") && `Model: ${get("model")}`, get("email") && `Email: ${get("email")}`, get("message")]
+        .filter(Boolean)
+        .join("\n"),
+    );
+    window.open(url, "_blank", "noopener");
+    setChatUrl(url);
   }
 
   return (
@@ -31,14 +60,14 @@ export default function Contact() {
             <div className="grid gap-4 sm:grid-cols-2">
               <div>
                 <label htmlFor="cf-name" className={labelCls}>Full name</label>
-                <input id="cf-name" name="name" type="text" autoComplete="name" required className={field} />
+                <input id="cf-name" name="name" type="text" autoComplete="name" maxLength={80} required className={field} />
               </div>
               <div>
-                <label htmlFor="cf-phone" className={labelCls}>Phone</label>
-                <input id="cf-phone" name="phone" type="tel" autoComplete="tel" className={field} />
+                <label htmlFor="cf-phone" className={labelCls}>WhatsApp number</label>
+                <input id="cf-phone" name="phone" type="tel" autoComplete="tel" placeholder="0300 1234567" maxLength={24} required className={field} />
               </div>
               <div className="sm:col-span-2">
-                <label htmlFor="cf-email" className={labelCls}>Email</label>
+                <label htmlFor="cf-email" className={labelCls}>Email (optional)</label>
                 <input id="cf-email" name="email" type="email" autoComplete="email" className={field} />
               </div>
               <div>
@@ -65,25 +94,36 @@ export default function Contact() {
               </div>
               <div className="sm:col-span-2">
                 <label htmlFor="cf-msg" className={labelCls}>Message</label>
-                <textarea id="cf-msg" name="message" rows={5} className={field} />
+                <textarea id="cf-msg" name="message" rows={5} maxLength={1500} className={field} />
               </div>
               <div className="sm:col-span-2">
-                <Button type="submit">Send message</Button>
+                <OffersCheckbox />
+              </div>
+              <div className="sm:col-span-2">
+                <p role="alert" className="mb-3 text-sm font-semibold text-[#B42318] empty:hidden">{error}</p>
+                <Button type="submit">Send on WhatsApp</Button>
+                <p className="mt-3 text-[12.5px] text-muted">We save your details so we can follow up on your enquiry.</p>
               </div>
               <div className="sm:col-span-2" role="status">
-                {sent && <p className="rounded-xl bg-[#FFF4E0] px-4 py-3 text-sm text-[#7A4A00]">This form is not connected yet. Add your form service or contact details before going live.</p>}
+                {chatUrl && (
+                  <div className="grid justify-items-start gap-3 rounded-xl bg-brand-100 px-4 py-3 text-sm">
+                    <p>Your message is ready in WhatsApp. Press send there to reach us.</p>
+                    <a href={chatUrl} target="_blank" rel="noopener noreferrer" className={buttonClass("whatsapp", "sm", "hover:text-white")}>Open WhatsApp again</a>
+                  </div>
+                )}
               </div>
             </div>
           </form>
 
           <InfoCard icon={HeadsetIcon} title="Get in touch">
-            {/* TODO: add real contact details */}
+            {/* TODO: add the remaining contact details */}
             <p>
               Address: <em>to be added</em>
               <br />
               Phone: <em>to be added</em>
               <br />
-              WhatsApp: <em>to be added</em>
+              WhatsApp:{" "}
+              <button type="button" onClick={openChat} className="cursor-pointer font-semibold text-brand-600 underline hover:text-brand-700">{WHATSAPP_DISPLAY}</button>
               <br />
               Email: <em>to be added</em>
               <br />

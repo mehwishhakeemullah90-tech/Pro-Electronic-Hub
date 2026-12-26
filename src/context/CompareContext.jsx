@@ -1,13 +1,15 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { COMPARE_MAX, getProduct } from "../lib/catalog";
+import { useCatalog } from "./CatalogContext";
 
 const KEY = "peh-compare";
 const CompareContext = createContext(null);
 
+// The saved list is checked against the catalogue once it has loaded (see below).
 function readStored() {
   try {
     const ids = JSON.parse(localStorage.getItem(KEY)) || [];
-    return ids.filter((id) => getProduct(id)).slice(0, COMPARE_MAX);
+    return ids.filter((id) => typeof id === "string").slice(0, COMPARE_MAX);
   } catch {
     return [];
   }
@@ -15,6 +17,12 @@ function readStored() {
 
 export function CompareProvider({ children }) {
   const [ids, setIds] = useState(readStored);
+  const { status } = useCatalog();
+
+  // Drop saved products that no longer exist, once the product list is known.
+  useEffect(() => {
+    if (status === "ready") setIds((cur) => (cur.every((id) => getProduct(id)) ? cur : cur.filter((id) => getProduct(id))));
+  }, [status]);
 
   useEffect(() => {
     try {

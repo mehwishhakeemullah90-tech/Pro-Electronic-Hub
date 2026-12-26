@@ -1,12 +1,65 @@
-// All product data lives in src/data/products.json.
-// These helpers are the only place the rest of the app reads it from.
-import data from "../data/products.json";
+// Catalogue data comes from the API, or from src/data/products.json when the API is unavailable
+// (see src/lib/api.js). These helpers are the only place the rest of the app reads it from.
+// setCatalog() fills the lists once at start-up. Pages render only after that (see CatalogContext),
+// so every helper below can stay simple and synchronous.
+export let CATEGORIES = [];
+export let PRODUCTS = [];
+export let FEATURED = [];
+export let PRICE_LIST = null;
 
-export const CATEGORIES = data.categories;
-export const PRODUCTS = data.products;
-export const FEATURED = data.featured;
+export function setCatalog(data) {
+  CATEGORIES = data.categories;
+  PRODUCTS = data.products;
+  FEATURED = data.featured;
+  PRICE_LIST = data.priceList ?? null;
+}
+
 export const PENDING = "Pending Haier confirmation";
 export const COMPARE_MAX = 3;
+
+// Prices come only from the catalogue data (the API or products.json) and are shown exactly as stored, never rounded.
+// Digits are grouped the Pakistani way, with a non-breaking space after "Rs": 123400 → "Rs 1,23,400". No valid price → null (show nothing).
+export function formatPrice(amount) {
+  if (typeof amount !== "number" || !Number.isFinite(amount) || amount <= 0) return null;
+  const [whole, decimals] = String(amount).split(".");
+  const last3 = whole.slice(-3);
+  const rest = whole.slice(0, -3).replace(/\B(?=(\d{2})+(?!\d))/g, ",");
+  return `Rs\u00a0${rest ? `${rest},${last3}` : last3}${decimals ? `.${decimals}` : ""}`;
+}
+
+export const mrpOf = (p) => (formatPrice(p?.price?.mrp) ? p.price.mrp : null);
+
+// "Rs 33,500 (without tax Rs 28,390 + sales tax Rs 5,110)", or just the MRP if the split is missing.
+export function priceBreakdown(p) {
+  const mrp = formatPrice(p?.price?.mrp);
+  if (!mrp) return null;
+  const exTax = formatPrice(p.price.exTax);
+  const tax = formatPrice(p.price.salesTax);
+  return exTax && tax ? `${mrp} (without tax ${exTax} + sales tax ${tax})` : mrp;
+}
+
+// "2026-12-01" → "1 Dec 2026"
+export const priceListDate = () =>
+  PRICE_LIST?.effectiveFrom
+    ? new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(new Date(PRICE_LIST.effectiveFrom))
+    : null;
+
+// Sort options for product grids. Products without a price go last; "Default" keeps the file order.
+export const SORTS = [
+  { value: "default", label: "Default" },
+  { value: "price-asc", label: "Price low to high" },
+  { value: "price-desc", label: "Price high to low" },
+];
+export function sortProducts(list, sort) {
+  if (sort !== "price-asc" && sort !== "price-desc") return list;
+  const dir = sort === "price-asc" ? 1 : -1;
+  return [...list].sort((a, b) => {
+    const x = mrpOf(a);
+    const y = mrpOf(b);
+    if (x === null || y === null) return (x === null) - (y === null);
+    return (x - y) * dir;
+  });
+}
 
 export const getProduct = (id) => PRODUCTS.find((p) => p.id === id);
 export const getCategory = (slug) => CATEGORIES.find((c) => c.slug === slug);

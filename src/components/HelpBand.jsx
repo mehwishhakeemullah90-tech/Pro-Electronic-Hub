@@ -1,7 +1,9 @@
-import { ButtonLink } from "./Button";
-import { HeadsetIcon } from "./Icons";
+import { useWhatsApp } from "../context/WhatsAppContext";
+import Button, { ButtonLink } from "./Button";
+import { HeadsetIcon, WhatsAppIcon } from "./Icons";
 
 export default function HelpBand() {
+  const openChat = useWhatsApp();
   return (
     <section className="bg-grad py-8 text-white">
       <div className="wrap flex flex-col items-start justify-between gap-5 sm:flex-row sm:flex-wrap sm:items-center">
@@ -15,6 +17,9 @@ export default function HelpBand() {
           </div>
         </div>
         <div className="flex flex-wrap gap-2.5">
+          <Button variant="whatsapp" onClick={openChat}>
+            <WhatsAppIcon /> WhatsApp
+          </Button>
           <ButtonLink to="/contact" variant="white">Contact us</ButtonLink>
           <ButtonLink to="/dealers" variant="ghost">Find a dealer</ButtonLink>
         </div>

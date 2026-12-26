@@ -7,7 +7,7 @@ import ProductImage from "../components/ProductImage";
 import SpecValue from "../components/SpecValue";
 import { useCompare } from "../context/CompareContext";
 import useDocumentTitle from "../hooks/useDocumentTitle";
-import { CATEGORIES, COMPARE_MAX, getCategory, getProduct, imageUrl, productsIn } from "../lib/catalog";
+import { CATEGORIES, COMPARE_MAX, formatPrice, getCategory, getProduct, imageUrl, productsIn } from "../lib/catalog";
 
 const selectCls =
   "w-full flex-[1_1_220px] rounded-xl border border-line bg-white px-3.5 py-3 text-[14.5px] text-ink outline-none focus:border-brand-400 focus:ring-4 focus:ring-brand-400/15";
@@ -83,6 +83,16 @@ export default function Compare() {
                   </tr>
                 </thead>
                 <tbody>
+                  {list.some((p) => formatPrice(p.price?.mrp)) && (
+                    <tr className="border-b border-line">
+                      <th scope="row" className="w-[170px] bg-brand-50 px-4 py-3.5 text-left align-top font-semibold text-brand-900">MRP</th>
+                      {list.map((p) => (
+                        <td key={p.id} className="px-4 py-3.5 align-top font-bold text-brand-600">
+                          {formatPrice(p.price?.mrp) ?? <span className="font-normal text-muted">—</span>}
+                        </td>
+                      ))}
+                    </tr>
+                  )}
                   {labels.map((label) => (
                     <tr key={label} className="border-b border-line last:border-0">
                       <th scope="row" className="w-[170px] bg-brand-50 px-4 py-3.5 text-left align-top font-semibold text-brand-900">{label}</th>

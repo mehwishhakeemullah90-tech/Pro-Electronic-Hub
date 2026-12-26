@@ -7,9 +7,22 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "images": "node scripts/download-images.mjs"
+    "images": "node scripts/download-images.mjs",
+    "server": "node --watch server/index.js",
+    "db:migrate": "node server/db/migrate.js",
+    "db:seed": "node server/db/seed.js",
+    "db:setup": "npm run db:migrate && npm run db:seed",
+    "db:check": "node server/db/check.js",
+    "db:migrate:neon": "node server/db/neon.js migrate",
+    "db:seed:neon": "node server/db/neon.js seed",
+    "db:setup:neon": "node server/db/neon.js migrate seed",
+    "db:check:neon": "node server/db/neon.js check"
   },
   "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-router-dom": "^7.6.0"
