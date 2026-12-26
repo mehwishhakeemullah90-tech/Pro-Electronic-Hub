@@ -1,15 +1,35 @@
 // Builds the Express app. It does not listen on a port: server/index.js does that locally,
-// and a host such as Vercel can import this file directly later.
+// and api/index.js hands it to Vercel as a serverless function.
 import cors from "cors";
 import express from "express";
 import pool from "./db/pool.js";
 import HttpError from "./lib/httpError.js";
 import categoriesRouter from "./routes/categories.js";
+import priceListRouter from "./routes/priceList.js";
 import { featuredRouter, productsRouter } from "./routes/products.js";
+
+// Which websites may call the API from the browser. The site itself calls /api on its own domain,
+// which needs no CORS at all. Vercel fills in the VERCEL_* addresses of the deployment automatically.
+const ALLOWED_ORIGINS = new Set(
+  [
+    "http://localhost:5173",
+    ...["VERCEL_URL", "VERCEL_BRANCH_URL", "VERCEL_PROJECT_PRODUCTION_URL"].map((k) => process.env[k] && `https://${process.env[k]}`),
+    ...(process.env.CORS_ORIGINS || "").split(","), // extra domains, e.g. a custom domain: https://www.example.com
+  ]
+    .map((o) => o && o.trim().replace(/\/$/, ""))
+    .filter(Boolean),
+);
 
 const app = express();
 app.disable("x-powered-by");
-app.use(cors({ origin: "http://localhost:5173", methods: ["GET"] }));
+app.use(cors({ origin: (origin, done) => done(null, ALLOWED_ORIGINS.has(origin)), methods: ["GET"] }));
+
+// Catalogue answers may be cached by Vercel's CDN for a minute, which keeps database use low.
+// After a re-seed, the site shows the new data within about a minute.
+app.use("/api", (req, res, next) => {
+  res.set("Cache-Control", req.path === "/health" ? "no-store" : "public, max-age=0, s-maxage=60, stale-while-revalidate=600");
+  next();
+});
 
 // GET /api/health – is the database reachable, and how many products does it have?
 app.get("/api/health", async (_req, res) => {
@@ -25,6 +45,7 @@ app.get("/api/health", async (_req, res) => {
 app.use("/api/categories", categoriesRouter);
 app.use("/api/products", productsRouter);
 app.use("/api/featured", featuredRouter);
+app.use("/api/price-list", priceListRouter);
 
 // Unknown /api address
 app.use("/api", (_req, _res, next) => next(new HttpError(404, "Not found.")));
@@ -32,6 +53,7 @@ app.use("/api", (_req, _res, next) => next(new HttpError(404, "Not found.")));
 // Every error ends here: a short JSON message for the client, full details only in the server log.
 // eslint-disable-next-line no-unused-vars
 app.use((err, req, res, _next) => {
+  res.set("Cache-Control", "no-store"); // never cache an error
   if (err instanceof HttpError) return res.status(err.status).json({ error: err.message });
   // Express's own client errors, such as a badly encoded address
   if (err.status >= 400 && err.status < 500) return res.status(err.status).json({ error: "Bad request." });

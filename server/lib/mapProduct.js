@@ -44,3 +44,11 @@ export const mapCategory = (row) => ({
 });
 
 export const mapFeatured = (row) => ({ id: row.product_id, title: row.title, points: row.points });
+
+// effective_from must be selected as text ("2026-12-01"), so no time zone can shift the date.
+export const mapPriceList = (row) => ({
+  title: row.title,
+  effectiveFrom: row.effective_from,
+  currency: row.currency.trim(),
+  note: row.note,
+});
