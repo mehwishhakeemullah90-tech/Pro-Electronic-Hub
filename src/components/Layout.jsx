@@ -1,13 +1,16 @@
 import { useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
+import { useCatalog } from "../context/CatalogContext";
 import { WhatsAppProvider } from "../context/WhatsAppContext";
 import CompareTray from "./CompareTray";
 import Footer from "./Footer";
 import Header from "./Header";
+import PageSkeleton from "./PageSkeleton";
 import WhatsAppButton from "./WhatsAppButton";
 
 export default function Layout() {
   const { pathname } = useLocation();
+  const { status } = useCatalog();
   // Start every new page at the top
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -20,7 +23,7 @@ export default function Layout() {
       </a>
       <Header />
       <main id="main">
-        <Outlet />
+        {status === "ready" ? <Outlet /> : <PageSkeleton error={status === "error"} />}
       </main>
       <Footer />
       <CompareTray />

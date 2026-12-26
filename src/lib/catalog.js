@@ -1,16 +1,23 @@
-// All product data lives in src/data/products.json.
-// These helpers are the only place the rest of the app reads it from.
-import data from "../data/products.json";
+// Catalogue data comes from the API, or from src/data/products.json when the API is unavailable
+// (see src/lib/api.js). These helpers are the only place the rest of the app reads it from.
+// setCatalog() fills the lists once at start-up. Pages render only after that (see CatalogContext),
+// so every helper below can stay simple and synchronous.
+export let CATEGORIES = [];
+export let PRODUCTS = [];
+export let FEATURED = [];
+export let PRICE_LIST = null;
 
-export const CATEGORIES = data.categories;
-export const PRODUCTS = data.products;
-export const FEATURED = data.featured;
+export function setCatalog(data) {
+  CATEGORIES = data.categories;
+  PRODUCTS = data.products;
+  FEATURED = data.featured;
+  PRICE_LIST = data.priceList ?? null;
+}
+
 export const PENDING = "Pending Haier confirmation";
 export const COMPARE_MAX = 3;
 
-export const PRICE_LIST = data.priceList;
-
-// Prices come only from products.json and are shown exactly as stored, never rounded.
+// Prices come only from the catalogue data (the API or products.json) and are shown exactly as stored, never rounded.
 // Digits are grouped the Pakistani way, with a non-breaking space after "Rs": 123400 → "Rs 1,23,400". No valid price → null (show nothing).
 export function formatPrice(amount) {
   if (typeof amount !== "number" || !Number.isFinite(amount) || amount <= 0) return null;
