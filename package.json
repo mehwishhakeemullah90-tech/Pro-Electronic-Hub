@@ -16,9 +16,14 @@
     "db:migrate:neon": "node server/db/neon.js migrate",
     "db:seed:neon": "node server/db/neon.js seed",
     "db:setup:neon": "node server/db/neon.js migrate seed",
-    "db:check:neon": "node server/db/neon.js check"
+    "db:check:neon": "node server/db/neon.js check",
+    "db:export": "node server/db/export.js",
+    "db:export:neon": "node server/db/neon.js export",
+    "admin:hash": "node server/admin/hash-password.js",
+    "admin:secret": "node server/admin/make-secret.js"
   },
   "dependencies": {
+    "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",

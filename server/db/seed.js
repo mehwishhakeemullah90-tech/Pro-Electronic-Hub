@@ -6,6 +6,26 @@ import { readFile } from "node:fs/promises";
 import pool from "./pool.js";
 
 const JSON_FILE = new URL("../../src/data/products.json", import.meta.url);
+const force = process.argv.includes("--force");
+
+// Once the admin panel is used, the database holds the newest data. Seeding would replace it with
+// products.json, so refuse while there are admin changes that were never exported.
+async function checkNoUnsavedAdminChanges(client) {
+  const { rows: [t] } = await client.query("SELECT to_regclass('admin_audit_log') IS NOT NULL AS exists");
+  if (!t.exists) return;
+  const { rows: [c] } = await client.query(
+    `SELECT count(*)::int AS n FROM admin_audit_log
+     WHERE action IN ('product.update', 'price.update', 'prices.import')
+       AND created_at > coalesce((SELECT max(created_at) FROM admin_audit_log WHERE action = 'catalog.export'), '-infinity')`,
+  );
+  if (c.n && !force) {
+    throw new Error(
+      `The database has ${c.n} admin panel change(s) that are not in products.json yet.\n` +
+      "Seeding now would overwrite them. Run \"npm run db:export\" first to save them into products.json,\n" +
+      "or run \"npm run db:seed -- --force\" to overwrite them on purpose.",
+    );
+  }
+}
 
 // Stop before touching the database if the file would not load cleanly.
 function check(data) {
@@ -45,6 +65,8 @@ async function seed() {
   const client = await pool.connect();
   try {
     await client.query("BEGIN");
+    await checkNoUnsavedAdminChanges(client);
+    // Price history and the audit log are kept: they are a permanent record.
     await client.query(
       "TRUNCATE featured_products, product_prices, product_specs, product_images, products, categories, price_lists RESTART IDENTITY",
     );

@@ -1,12 +1,13 @@
 // Runs the database scripts against Neon instead of the local database.
 //   npm run db:setup:neon   (migrate + seed)
-//   npm run db:migrate:neon | db:seed:neon | db:check:neon
+//   npm run db:migrate:neon | db:seed:neon | db:check:neon | db:export:neon
 // Reads NEON_DATABASE_URL from .env. Never prints it.
 import "dotenv/config";
 import { spawnSync } from "node:child_process";
 
-const STEPS = new Set(["migrate", "seed", "check"]);
-const steps = process.argv.slice(2);
+const STEPS = new Set(["migrate", "seed", "check", "export"]);
+const steps = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+const flags = process.argv.slice(2).filter((a) => a.startsWith("--")); // e.g. --force, --check
 if (!steps.length || steps.some((s) => !STEPS.has(s))) {
   console.error(`Usage: node server/db/neon.js ${[...STEPS].join("|")} [...]`);
   process.exit(1);
@@ -32,6 +33,6 @@ url.hostname = url.hostname.replace("-pooler.", ".");
 const env = { ...process.env, DATABASE_URL: url.href, DATABASE_SSL: "require" };
 for (const step of steps) {
   console.log(`\n=== Neon: ${step} ===`);
-  const run = spawnSync(process.execPath, [`server/db/${step}.js`], { stdio: "inherit", env });
+  const run = spawnSync(process.execPath, [`server/db/${step}.js`, ...flags], { stdio: "inherit", env });
   if (run.status !== 0) process.exit(run.status ?? 1);
 }

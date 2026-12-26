@@ -2,34 +2,41 @@
 // and api/index.js hands it to Vercel as a serverless function.
 import cors from "cors";
 import express from "express";
+import adminRouter from "./admin/routes.js";
 import pool from "./db/pool.js";
 import HttpError from "./lib/httpError.js";
+import { ALLOWED_ORIGINS } from "./lib/origins.js";
 import categoriesRouter from "./routes/categories.js";
 import priceListRouter from "./routes/priceList.js";
 import { featuredRouter, productsRouter } from "./routes/products.js";
 
-// Which websites may call the API from the browser. The site itself calls /api on its own domain,
-// which needs no CORS at all. Vercel fills in the VERCEL_* addresses of the deployment automatically.
-const ALLOWED_ORIGINS = new Set(
-  [
-    "http://localhost:5173",
-    ...["VERCEL_URL", "VERCEL_BRANCH_URL", "VERCEL_PROJECT_PRODUCTION_URL"].map((k) => process.env[k] && `https://${process.env[k]}`),
-    ...(process.env.CORS_ORIGINS || "").split(","), // extra domains, e.g. a custom domain: https://www.example.com
-  ]
-    .map((o) => o && o.trim().replace(/\/$/, ""))
-    .filter(Boolean),
-);
-
 const app = express();
 app.disable("x-powered-by");
-app.use(cors({ origin: (origin, done) => done(null, ALLOWED_ORIGINS.has(origin)), methods: ["GET"] }));
-
-// Catalogue answers may be cached by Vercel's CDN for a minute, which keeps database use low.
-// After a re-seed, the site shows the new data within about a minute.
-app.use("/api", (req, res, next) => {
-  res.set("Cache-Control", req.path === "/health" ? "no-store" : "public, max-age=0, s-maxage=60, stale-while-revalidate=600");
+app.use((_req, res, next) => {
+  res.set("X-Content-Type-Options", "nosniff");
   next();
 });
+// The site itself calls /api on its own domain, which needs no CORS. Cross-site browsers may only read (GET).
+app.use(cors({ origin: (origin, done) => done(null, ALLOWED_ORIGINS.has(origin)), methods: ["GET"] }));
+
+// Public catalogue answers may be cached by Vercel's CDN for a minute, which keeps database use low:
+// after an edit or re-seed, the public site shows the new data within about a minute.
+// Health and admin answers are never cached.
+app.use("/api", (req, res, next) => {
+  const noCache = req.path === "/health" || req.path === "/admin" || req.path.startsWith("/admin/");
+  if (noCache) {
+    res.set("Cache-Control", "no-store");
+  } else {
+    // Browsers check back every time (a cheap 304 when nothing changed), so a visitor never sees an old price
+    // from their own cache. Only Vercel's CDN keeps a copy, for a minute (Vercel removes this header).
+    res.set("Cache-Control", "public, no-cache");
+    res.set("Vercel-CDN-Cache-Control", "max-age=60, stale-while-revalidate=600");
+  }
+  next();
+});
+
+// Admin panel API (signed-in admin only, see server/admin/). The public routes below stay read-only.
+app.use("/api/admin", adminRouter);
 
 // GET /api/health – is the database reachable, and how many products does it have?
 app.get("/api/health", async (_req, res) => {
