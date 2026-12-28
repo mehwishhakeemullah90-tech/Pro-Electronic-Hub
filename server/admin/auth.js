@@ -3,8 +3,12 @@ import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypt
 import bcrypt from "bcryptjs";
 import pool from "../db/pool.js";
 import HttpError from "../lib/httpError.js";
-import { isSameSiteRequest } from "../lib/origins.js";
-import { adminConfig } from "./config.js";
+import { isSameSiteRequest, sameSiteDetails } from "../lib/origins.js";
+import { adminConfig, normalizeEmail } from "./config.js";
+
+// One line in the server log (Vercel: the deployment's Logs tab) saying why a sign-in was refused.
+// Never includes the email, password, hash, secret or IP address.
+const refused = (reason) => console.warn(`Admin sign-in refused: ${reason}`);
 
 const COOKIE = "__Host-peh_admin"; // __Host-: only sent to this exact site, over HTTPS, for every path
 const SESSION_HOURS = 8;
@@ -94,10 +98,20 @@ async function lockIfNeeded(keys) {
 
 // POST /api/admin/login  { email, password }
 export async function login(req, res) {
-  const cfg = config();
-  if (!isSameSiteRequest(req)) throw new HttpError(403, "Request blocked. Reload the page and try again.");
+  let cfg;
+  try {
+    cfg = config();
+  } catch (err) {
+    refused(err.message);
+    throw err;
+  }
+  if (!isSameSiteRequest(req)) {
+    refused(`the request did not come from this site (${sameSiteDetails(req)}).`);
+    throw new HttpError(403, "Request blocked. Reload the page and try again.");
+  }
   const { email, password } = req.body ?? {};
   if (typeof email !== "string" || typeof password !== "string" || !email.trim() || !password || email.length > 254 || password.length > 200) {
+    refused("email or password was empty or too long.");
     throw new HttpError(400, "Enter your email and password.");
   }
 
@@ -107,13 +121,16 @@ export async function login(req, res) {
   ];
   if (await countAttempt(keys)) {
     await lockIfNeeded(keys);
+    refused(`locked after too many failed tries (it unlocks by itself after ${LOCK_MINUTES} minutes, or run npm run admin:unlock:neon).`);
     res.set("Retry-After", String(LOCK_MINUTES * 60));
     throw new HttpError(429, LOCKED_ERROR);
   }
 
-  const emailOk = safeEqual(sha256(email.trim().toLowerCase()), sha256(cfg.email));
+  const emailOk = safeEqual(sha256(normalizeEmail(email)), sha256(cfg.email));
   const passwordOk = await bcrypt.compare(password, emailOk ? cfg.passwordHash : DUMMY_HASH);
   if (!emailOk || !passwordOk) {
+    // The visitor only ever sees the generic message; the log says which part was wrong.
+    refused(!emailOk ? "the email is not the one in ADMIN_EMAIL." : "the password does not match ADMIN_PASSWORD_HASH (check it with npm run admin:verify).");
     await lockIfNeeded(keys);
     throw new HttpError(401, GENERIC_LOGIN_ERROR);
   }
@@ -140,12 +157,28 @@ export async function logout(req, res) {
   res.json({ authenticated: false });
 }
 
+// A readable reason why sign-in cannot work with this database, or "" when it is ready.
+async function databaseProblem() {
+  try {
+    const { rows } = await pool.query("SELECT to_regclass('public.admin_login_attempts') IS NOT NULL AND to_regclass('public.admin_sessions') IS NOT NULL AS ready");
+    return rows[0].ready ? "" : "Admin can't sign in yet: this database is missing the admin tables. Run migration 002 on the database this deployment uses (npm run db:migrate:neon).";
+  } catch (err) {
+    console.error("Admin session check failed:", err.message);
+    return err.code === "DB_NOT_CONFIGURED" ? err.message : "Admin can't sign in yet: the database could not be reached.";
+  }
+}
+
 // GET /api/admin/session – who is signed in, plus the CSRF token for write requests.
 export async function sessionInfo(req, res) {
   const cfg = adminConfig();
   if (!cfg.ok) return res.json({ authenticated: false, configured: false, message: cfg.message, missing: cfg.missing });
   const session = await findSession(req, cfg);
-  if (!session) return res.json({ authenticated: false, configured: true });
+  if (!session) {
+    // Before the sign-in form is used: is the database ready for it? (Missing setting or admin tables.)
+    const problem = await databaseProblem();
+    if (problem) return res.json({ authenticated: false, configured: false, message: problem });
+    return res.json({ authenticated: false, configured: true });
+  }
   res.json({ authenticated: true, configured: true, email: cfg.email, csrfToken: csrfFor(cfg, session.token), expiresAt: session.expiresAt });
 }
 

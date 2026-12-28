@@ -22,6 +22,24 @@ export function isSameSiteRequest(req) {
   } catch {
     return false;
   }
-  const ownHost = (process.env.VERCEL && req.get("x-forwarded-host")) || req.get("host");
-  return Boolean(ownHost) && host === ownHost;
+  return ownHosts(req).includes(host);
+}
+
+// This site's own host name(s) for the request. On Vercel the public name arrives in x-forwarded-host.
+function ownHosts(req) {
+  return [process.env.VERCEL && req.get("x-forwarded-host"), req.get("host")]
+    .flatMap((h) => (h ? h.split(",") : []))
+    .map((h) => h.trim())
+    .filter(Boolean);
+}
+
+// For the server log when the check fails: host names only (never cookies or other headers).
+export function sameSiteDetails(req) {
+  let from = "no Origin header";
+  try {
+    if (req.get("origin")) from = `from ${new URL(req.get("origin")).host}`;
+  } catch {
+    from = "a malformed Origin header";
+  }
+  return `${from}, this site is ${ownHosts(req).join(" / ") || "unknown"}`;
 }

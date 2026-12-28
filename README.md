@@ -173,6 +173,15 @@ npm run db:migrate     # creates the admin tables (Neon: npm run db:migrate:neon
 
 In `.env`, put the hash in single quotes, because it contains `$` signs: `ADMIN_PASSWORD_HASH='$2b$12$...'`. In Vercel, paste it without quotes. Changing `SESSION_SECRET` signs everyone out.
 
+**If you can't sign in:** the sign-in page says why when the server is not set up (it names the setting, never its value). Also:
+
+```bash
+npm run admin:verify       # checks your password against the hash, and your email against ADMIN_EMAIL: MATCH / NO MATCH
+npm run admin:unlock:neon  # shows the sign-in lock on Neon and clears it after you type yes (local: admin:unlock)
+```
+
+On Vercel, open the deployment's **Logs** and search for "Admin sign-in refused" to see why a sign-in failed. After changing a setting in Vercel, **Redeploy**: a deployment keeps the settings it was built with.
+
 **Keep the backup copy up to date.** The site falls back to `src/data/products.json` if the database cannot be reached, so after editing in the admin panel, update that file:
 
 ```bash

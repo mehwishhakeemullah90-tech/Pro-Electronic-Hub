@@ -1,11 +1,11 @@
 // Runs the database scripts against Neon instead of the local database.
 //   npm run db:setup:neon   (migrate + seed)
-//   npm run db:migrate:neon | db:seed:neon | db:check:neon | db:export:neon
+//   npm run db:migrate:neon | db:seed:neon | db:check:neon | db:export:neon | admin:unlock:neon
 // Reads NEON_DATABASE_URL from .env. Never prints it.
 import "dotenv/config";
 import { spawnSync } from "node:child_process";
 
-const STEPS = new Set(["migrate", "seed", "check", "export"]);
+const STEPS = new Set(["migrate", "seed", "check", "export", "admin-unlock"]);
 const steps = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const flags = process.argv.slice(2).filter((a) => a.startsWith("--")); // e.g. --force, --check
 if (!steps.length || steps.some((s) => !STEPS.has(s))) {
