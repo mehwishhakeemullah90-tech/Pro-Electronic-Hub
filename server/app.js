@@ -45,7 +45,8 @@ app.get("/api/health", async (_req, res) => {
     res.json({ ok: true, db: "connected", products: rows[0].n });
   } catch (err) {
     console.error("Health check failed:", err.message);
-    res.status(503).json({ ok: false, db: "disconnected" });
+    // "not configured": DATABASE_URL is missing or wrong in the settings (the log names it, never its value).
+    res.status(503).json({ ok: false, db: err.code === "DB_NOT_CONFIGURED" ? "not configured" : "disconnected" });
   }
 });
 
@@ -64,6 +65,11 @@ app.use((err, req, res, _next) => {
   if (err instanceof HttpError) return res.status(err.status).json({ error: err.message });
   // Express's own client errors, such as a badly encoded address
   if (err.status >= 400 && err.status < 500) return res.status(err.status).json({ error: "Bad request." });
+  // The admin tables are not in this database yet (migration 002 has not been run on it).
+  if (err.code === "42P01" && req.path.startsWith("/api/admin")) {
+    console.error(`${req.method} ${req.originalUrl} failed: ${err.message}`);
+    return res.status(503).json({ error: "The database is missing the admin tables: run migration 002 (npm run db:migrate, or db:migrate:neon for Neon)." });
+  }
   console.error(`${req.method} ${req.originalUrl} failed:`, err);
   res.status(500).json({ error: "Something went wrong on the server." });
 });

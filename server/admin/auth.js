@@ -29,7 +29,7 @@ function safeEqual(a, b) {
 
 function config() {
   const cfg = adminConfig();
-  if (!cfg.ok) throw new HttpError(503, "The admin panel is not set up yet.");
+  if (!cfg.ok) throw new HttpError(503, cfg.message); // names the missing settings, never their values
   return cfg;
 }
 
@@ -143,7 +143,7 @@ export async function logout(req, res) {
 // GET /api/admin/session – who is signed in, plus the CSRF token for write requests.
 export async function sessionInfo(req, res) {
   const cfg = adminConfig();
-  if (!cfg.ok) return res.json({ authenticated: false, configured: false });
+  if (!cfg.ok) return res.json({ authenticated: false, configured: false, message: cfg.message, missing: cfg.missing });
   const session = await findSession(req, cfg);
   if (!session) return res.json({ authenticated: false, configured: true });
   res.json({ authenticated: true, configured: true, email: cfg.email, csrfToken: csrfFor(cfg, session.token), expiresAt: session.expiresAt });

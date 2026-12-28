@@ -7,7 +7,7 @@ import { Alert, inputCls, labelCls, useAdminTitle } from "../ui";
 
 export default function Login() {
   useAdminTitle("Sign in");
-  const { status, login } = useAuth();
+  const { status, problem, login } = useAuth();
   const [params] = useSearchParams();
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
@@ -24,7 +24,7 @@ export default function Login() {
     try {
       await login(String(form.get("email")), String(form.get("password")));
     } catch (err) {
-      setError(err.message);
+      setError(typeof err?.message === "string" && err.message ? err.message : "Sign-in failed. Please try again.");
       e.target.elements.password.value = "";
     } finally {
       setBusy(false);
@@ -40,9 +40,7 @@ export default function Login() {
         </div>
         <form onSubmit={submit} className="grid gap-4 rounded-[22px] border border-line bg-white p-6 shadow-soft sm:p-8">
           <h1 className="text-2xl font-extrabold">Sign in</h1>
-          {status === "not-configured" && (
-            <Alert type="error">The admin panel is not set up yet: ADMIN_EMAIL, ADMIN_PASSWORD_HASH and SESSION_SECRET are missing on the server.</Alert>
-          )}
+          {problem && !error && <Alert type="error">{problem}</Alert>}
           <div>
             <label htmlFor="ad-email" className={labelCls}>Email</label>
             <input id="ad-email" name="email" type="email" autoComplete="username" required maxLength={254} className={inputCls} />

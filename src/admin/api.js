@@ -6,7 +6,7 @@ export const onSessionEnded = (fn) => (onSignedOut = fn);
 
 export class ApiError extends Error {
   constructor(status, message) {
-    super(message);
+    super(typeof message === "string" ? message : "Something went wrong. Please try again.");
     this.status = status;
   }
 }
@@ -28,8 +28,31 @@ export async function adminApi(path, { method = "GET", body } = {}) {
     /* not JSON */
   }
   if (!res.ok) {
-    if (res.status === 401 && !path.startsWith("/login")) onSignedOut();
-    throw new ApiError(res.status, data?.error || `Something went wrong (error ${res.status}).`);
+    const message = errorMessage(res, data);
+    if (res.status === 401 && !path.startsWith("/login") && !isVercelReply(res, data)) onSignedOut();
+    throw new ApiError(res.status, message);
   }
   return data;
+}
+
+// Text from a value that might be a string, an object with a message, or anything else.
+const textOf = (v) => (typeof v === "string" ? v.trim() : v && typeof v.message === "string" ? v.message.trim() : "");
+
+// Vercel itself answered (preview protection, or the function crashed), not our server.
+// Its JSON looks like { error: { code, message } }, and a crash also sets the x-vercel-error header.
+const isVercelReply = (res, data) => Boolean(res.headers.get("x-vercel-error") || data?.protection || (data?.error && typeof data.error === "object"));
+
+// Always a readable sentence, never an object.
+function errorMessage(res, data) {
+  const vercelError = res.headers.get("x-vercel-error");
+  if (data?.protection || (res.status === 401 && isVercelReply(res, data))) {
+    return "This preview is protected by Vercel. Sign in to Vercel in this browser, then reload the page.";
+  }
+  if (vercelError) {
+    return `The server could not start or crashed (Vercel error ${vercelError}). The Vercel function logs show why; often DATABASE_URL is missing for this environment.`;
+  }
+  // Our server sends { error: "text" }.
+  const text = textOf(data?.error) || textOf(data?.message) || textOf(data);
+  if (text) return text;
+  return `Something went wrong (error ${res.status}). Please try again.`;
 }
