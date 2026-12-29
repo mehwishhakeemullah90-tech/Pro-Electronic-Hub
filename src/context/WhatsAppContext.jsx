@@ -48,8 +48,8 @@ export function WhatsAppProvider({ children }) {
 
     const url = whatsappUrl(
       product
-        ? `Hi Pro Electronic Hub, I'm ${name}. I'm interested in ${product.name} (model ${product.model}).`
-        : `Hi Pro Electronic Hub, I'm ${name}. I have a question about your products.`,
+        ? `Hi Electronic Hub, I'm ${name}. I'm interested in ${product.name} (model ${product.model}).`
+        : `Hi Electronic Hub, I'm ${name}. I have a question about your products.`,
     );
     window.open(url, "_blank", "noopener");
     setChatUrl(url);
