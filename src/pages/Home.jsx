@@ -162,7 +162,7 @@ export default function Home() {
 
       <section className="pb-[clamp(56px,8vw,88px)]">
         <div className="wrap">
-          <SectionHead center eyebrow="Why Pro Electronic Hub" title="Quality appliances, backed by real support" />
+          <SectionHead center eyebrow="Why Electronic Hub" title="Quality appliances, backed by real support" />
           <div className="grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
             <InfoCard icon={ShieldIcon} title="Genuine products">Every product comes with official warranty details.</InfoCard>
             <InfoCard icon={ToolIcon} title="After-sales support">Help with installation, service and warranty questions.</InfoCard>
@@ -192,7 +192,7 @@ export default function Home() {
 
       <section className="section-y">
         <div className="wrap">
-          <SectionHead eyebrow="News & updates" title="Latest from Pro Electronic Hub" />
+          <SectionHead eyebrow="News & updates" title="Latest from Electronic Hub" />
           {/* TODO: add real news cards here, or remove this section */}
           <EmptyState>News articles will appear here once you add them.</EmptyState>
         </div>

@@ -9,7 +9,7 @@ export const smallBtn =
 
 export function useAdminTitle(title) {
   useEffect(() => {
-    document.title = `${title} · Admin · Pro Electronic Hub`;
+    document.title = `${title} · Admin · Electronic Hub`;
   }, [title]);
 }
 

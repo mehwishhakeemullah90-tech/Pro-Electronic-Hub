@@ -1,4 +1,4 @@
-# Pro Electronic Hub – React + Tailwind CSS
+# Electronic Hub – React + Tailwind CSS
 
 A fast, responsive catalogue for **84 verified Haier models** in 5 categories, built with **React 19, Vite, Tailwind CSS v4 and React Router**.
 

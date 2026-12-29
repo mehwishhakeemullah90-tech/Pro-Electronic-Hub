@@ -8,7 +8,7 @@ export default function DealerLocator() {
   useDocumentTitle("Find a dealer");
   return (
     <>
-      <PageHero title="Find a dealer" subtitle="Locate an authorised Pro Electronic Hub dealer in your city." crumbs={[{ label: "Home", to: "/" }, { label: "Dealer locator" }]} />
+      <PageHero title="Find a dealer" subtitle="Locate an authorised Electronic Hub dealer in your city." crumbs={[{ label: "Home", to: "/" }, { label: "Dealer locator" }]} />
       <section className="section-y">
         <div className="wrap">
           {/* TODO: add real dealer names, cities, addresses and phone numbers */}

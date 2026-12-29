@@ -43,7 +43,7 @@ export default function Contact() {
     saveLead({ name, phone, offers: data.has("offers"), email: get("email"), topic: get("type"), model: get("model"), source: "/contact" });
 
     const url = whatsappUrl(
-      [`Hi Pro Electronic Hub, I'm ${name}.`, get("type"), get("model") && `Model: ${get("model")}`, get("email") && `Email: ${get("email")}`, get("message")]
+      [`Hi Electronic Hub, I'm ${name}.`, get("type"), get("model") && `Model: ${get("model")}`, get("email") && `Email: ${get("email")}`, get("message")]
         .filter(Boolean)
         .join("\n"),
     );

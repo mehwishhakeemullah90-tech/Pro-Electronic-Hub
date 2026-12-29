@@ -53,7 +53,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="mt-11 border-t border-white/15 py-[18px] text-center text-[13px]">
-        <div className="wrap">© {new Date().getFullYear()} Pro Electronic Hub. All rights reserved. Haier is a trademark of its owner.</div>
+        <div className="wrap">© {new Date().getFullYear()} Electronic Hub. All rights reserved. Haier is a trademark of its owner.</div>
       </div>
     </footer>
   );
