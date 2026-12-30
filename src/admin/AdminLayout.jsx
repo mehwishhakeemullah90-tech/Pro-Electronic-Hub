@@ -28,7 +28,8 @@ export default function AdminLayout() {
       <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur-md">
         <div className="wrap flex h-16 items-center gap-3">
           <div onClickCapture={guard}>
-            <Logo />
+            {/* On phones: as large as fits beside the Log out button, never above 30px. */}
+            <Logo size="h-[min(30px,calc((100vw_-_132px)/8.4))] sm:h-10" />
           </div>
           {/* Hidden on phones, where the wider logo needs the room; the admin menu below still shows it. */}
           <span className="hidden rounded-full bg-brand-100 px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.1em] text-brand-600 sm:inline">Admin</span>

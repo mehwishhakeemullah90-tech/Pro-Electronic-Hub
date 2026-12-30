@@ -13,8 +13,9 @@ export default function Footer() {
     <footer className="bg-grad-dark pt-16 text-[14.5px] text-sky-soft">
       <div className="wrap grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
         <div>
-          <div className="mb-3.5">
-            <Logo light />
+          {/* White rounded badge so the dark-blue part of the EH icon stands out on the dark footer. */}
+          <div className="mb-3.5 inline-flex rounded-[14px] bg-white px-3.5 py-2.5 shadow-soft">
+            <Logo size="h-8" />
           </div>
           <p>Official Haier home appliances for every corner of your home, available through authorised dealers.</p>
         </div>

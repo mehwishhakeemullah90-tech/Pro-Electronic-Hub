@@ -1,12 +1,23 @@
 import { Link } from "react-router-dom";
 
-export default function Logo({ light = false }) {
+// The official logo image. The file is 1107×132 (3× the shown size, so it stays sharp on
+// high-resolution screens); CSS sets the height and the width follows the aspect ratio.
+// `light` uses the white-text version for dark backgrounds (the footer).
+// On phones the height is as large as fits beside the header's three round buttons
+// (screen width − 178px of padding, gap and buttons, ÷ 8.4 for the logo's shape), never above 30px.
+const PHONE_FIT = "h-[min(30px,calc((100vw_-_178px)/8.4))] sm:h-10";
+
+export default function Logo({ light = false, size = PHONE_FIT }) {
   return (
-    <Link to="/" aria-label="Electronic Hub home" className={`flex shrink-0 items-center gap-2.5 font-extrabold leading-none ${light ? "text-white hover:text-white" : "text-brand-900 hover:text-brand-900"}`}>
-      <span className={`grid size-[38px] place-items-center rounded-[11px] text-xl font-extrabold ${light ? "bg-white text-brand-600" : "bg-grad text-white"}`}>E</span>
-      <span className="whitespace-nowrap text-lg tracking-wide">
-        ELECTRONIC <span className={light ? "text-[#9CC3FF]" : "text-brand-600"}>HUB</span>
-      </span>
+    <Link to="/" aria-label="Electronic Hub home" className="flex shrink-0 items-center">
+      <img
+        src={light ? "/images/brand/electronic-hub-logo-white.png" : "/images/brand/electronic-hub-logo-web.png"}
+        alt="Electronic Hub"
+        width={1107}
+        height={132}
+        className={`${size} w-auto max-w-none select-none`}
+        draggable="false"
+      />
     </Link>
   );
 }
