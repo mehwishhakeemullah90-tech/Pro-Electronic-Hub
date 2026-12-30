@@ -35,7 +35,7 @@ export default function Login() {
     <div className="grid min-h-screen place-items-center bg-brand-50 px-4 py-10">
       <div className="w-full max-w-[400px]">
         <div className="mb-6 flex items-center justify-center gap-3">
-          <Logo />
+          <Logo size="h-[30px] sm:h-9" />
           <span className="rounded-full bg-brand-100 px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.1em] text-brand-600">Admin</span>
         </div>
         <form onSubmit={submit} className="grid gap-4 rounded-[22px] border border-line bg-white p-6 shadow-soft sm:p-8">
