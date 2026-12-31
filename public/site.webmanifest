@@ -1,0 +1,14 @@
+{
+  "name": "Electronic Hub",
+  "short_name": "Electronic Hub",
+  "description": "Haier home appliances: refrigerators, air conditioners, washing machines, LED TVs and deep freezers.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#FE4D02",
+  "icons": [
+    { "src": "/images/brand/electronic-hub-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/images/brand/electronic-hub-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
