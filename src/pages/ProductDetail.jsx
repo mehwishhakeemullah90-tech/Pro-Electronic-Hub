@@ -58,7 +58,7 @@ export default function ProductDetail() {
               <div className="mb-3 mt-3">
                 <p className="text-[clamp(1.9rem,4vw,2.4rem)] font-extrabold leading-tight text-brand-600">{price}</p>
                 <p className="mt-1 text-[13px] text-muted">
-                  MRP incl. sales tax{listDate && ` · Price list effective ${listDate}`}
+                  MRP incl. sales tax{listDate && ` · Price list effective ${listDate}`} · Market prices may vary
                 </p>
               </div>
             )}
