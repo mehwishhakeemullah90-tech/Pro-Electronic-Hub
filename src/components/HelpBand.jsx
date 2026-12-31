@@ -13,7 +13,7 @@ export default function HelpBand() {
           </span>
           <div>
             <h3 className="mb-1 text-xl text-white">Need help choosing or servicing a product?</h3>
-            <p className="text-[15px] text-[#EAF5FF]">Talk to our team or visit an authorised dealer near you.</p>
+            <p className="text-[15px] text-[#EAF5FF]">Talk to our team on WhatsApp or send us a message.</p>
           </div>
         </div>
         <div className="flex flex-wrap gap-2.5">
@@ -21,7 +21,6 @@ export default function HelpBand() {
             <WhatsAppIcon /> WhatsApp
           </Button>
           <ButtonLink to="/contact" variant="white">Contact us</ButtonLink>
-          <ButtonLink to="/dealers" variant="ghost">Find a dealer</ButtonLink>
         </div>
       </div>
     </section>

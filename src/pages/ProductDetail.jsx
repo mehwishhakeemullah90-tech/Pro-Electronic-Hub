@@ -1,5 +1,5 @@
 import { Link, useParams } from "react-router-dom";
-import Button, { buttonClass, ButtonLink } from "../components/Button";
+import Button, { ButtonLink } from "../components/Button";
 import CompareButton from "../components/CompareButton";
 import EmptyState from "../components/EmptyState";
 import HelpBand from "../components/HelpBand";
@@ -58,7 +58,7 @@ export default function ProductDetail() {
               <div className="mb-3 mt-3">
                 <p className="text-[clamp(1.9rem,4vw,2.4rem)] font-extrabold leading-tight text-brand-600">{price}</p>
                 <p className="mt-1 text-[13px] text-muted">
-                  MRP incl. sales tax{listDate && ` · Price list effective ${listDate}`} · Dealer prices may vary
+                  MRP incl. sales tax{listDate && ` · Price list effective ${listDate}`}
                 </p>
               </div>
             )}
@@ -69,7 +69,6 @@ export default function ProductDetail() {
                 <WhatsAppIcon /> Ask on WhatsApp
               </Button>
               <ButtonLink to={`/contact?model=${encodeURIComponent(p.model)}`}>Enquire about this model</ButtonLink>
-              <Link to="/dealers" className={buttonClass("outline", "md")}>Find a dealer</Link>
               <CompareButton id={p.id} />
             </div>
 

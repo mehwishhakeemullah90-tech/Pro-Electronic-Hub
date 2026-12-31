@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
 import { useCompare } from "../context/CompareContext";
-import Button, { ButtonLink } from "./Button";
+import Button from "./Button";
 import { CloseIcon, CompareIcon, MenuIcon, SearchIcon } from "./Icons";
 import Logo from "./Logo";
 import SearchField from "./SearchField";
@@ -10,7 +10,6 @@ const NAV = [
   { to: "/", label: "Home", end: true },
   { to: "/products", label: "Products", match: ["/products", "/category", "/product/"] },
   { to: "/compare", label: "Compare" },
-  { to: "/dealers", label: "Dealers" },
   { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
 ];
@@ -51,8 +50,7 @@ export default function Header() {
         <div className="wrap flex flex-wrap justify-between gap-3 py-[7px]">
           <span>Official Haier home appliances – refrigerators, ACs, washing machines, LED TVs &amp; deep freezers</span>
           <span className="hidden sm:inline">
-            <Link to="/contact" className="text-sky-soft hover:text-white">Contact</Link> ·{" "}
-            <Link to="/dealers" className="text-sky-soft hover:text-white">Find a dealer</Link>
+            <Link to="/contact" className="text-sky-soft hover:text-white">Contact</Link>
           </span>
         </div>
       </div>
@@ -93,11 +91,6 @@ export default function Header() {
                 </span>
               )}
             </Link>
-            <span className="hidden lg:block">
-              <ButtonLink to="/dealers" size="sm">
-                Find a dealer
-              </ButtonLink>
-            </span>
             <button
               type="button"
               className={`${iconBtn} lg:hidden`}
