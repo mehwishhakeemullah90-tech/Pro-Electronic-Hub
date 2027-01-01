@@ -2,8 +2,8 @@
 export const WHATSAPP_NUMBER = "923331757277"; // international format, digits only
 export const WHATSAPP_DISPLAY = "0333 1757277";
 
-// Paste the Google Apps Script "Web app" URL here (it ends in /exec).
-// Setup steps: docs/whatsapp/SETUP.md. While this is empty, customer numbers are NOT saved.
+// Optional backup copy in a Google Sheet: paste the Google Apps Script "Web app" URL here (it ends in /exec).
+// Setup steps: docs/whatsapp/SETUP.md. Leads are always saved in the database (admin → Leads) either way.
 export const LEADS_URL = "";
 
 export const whatsappUrl = (text) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
@@ -25,23 +25,42 @@ export function normalizePhone(input) {
   return null;
 }
 
-// Saves the customer to the Google Sheet. Never blocks or breaks the WhatsApp chat.
-export async function saveLead({ name, phone, offers, email = "", topic = "", model = "", source }) {
-  if (!LEADS_URL) {
-    console.warn("Customer number not saved: LEADS_URL is empty in src/lib/whatsapp.js");
-    return;
+// Saves the customer: always to the database (POST /api/leads, shown in admin → Leads), and also to the
+// Google Sheet when LEADS_URL is set. Never throws and never blocks or breaks the WhatsApp chat.
+// source: where the form was opened (header, menu, floating, product_page, contact_form, contact_page, help_band, footer).
+// website: the hidden spam-trap field, empty for real people.
+export function saveLead({ name, phone, offers, email = "", topic = "", model = "", productId = "", source = "other", website = "" }) {
+  const page = window.location.pathname;
+  return Promise.all([saveToDatabase({ name, phone, offers, email, topic, model, productId, source, page, website }), saveToSheet({ name, phone, offers, email, topic, model, source: page })]);
+}
+
+async function saveToDatabase(lead) {
+  try {
+    const res = await fetch("/api/leads", {
+      method: "POST",
+      keepalive: true, // finish sending even when the phone switches to the WhatsApp app
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(lead),
+    });
+    if (!res.ok) console.warn(`Customer details not saved (error ${res.status}).`); // the reason, never the details
+  } catch {
+    console.warn("Customer details not saved: the server could not be reached.");
   }
+}
+
+async function saveToSheet({ name, phone, offers, email, topic, model, source }) {
+  if (!LEADS_URL) return; // the Google Sheet backup is not set up
   try {
     const res = await fetch(LEADS_URL, {
       method: "POST",
-      keepalive: true, // finish sending even when the phone switches to the WhatsApp app
+      keepalive: true,
       // A plain-text body avoids a CORS preflight, which Apps Script cannot answer.
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify({ name, phone, offers, email, topic, model, source }),
     });
     const result = await res.json();
     if (!result.ok) throw new Error(result.error);
-  } catch (err) {
-    console.error("Could not save the customer number", err);
+  } catch {
+    console.warn("Customer details not saved to the Google Sheet backup.");
   }
 }

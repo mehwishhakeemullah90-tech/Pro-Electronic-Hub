@@ -65,7 +65,7 @@ export default function ProductDetail() {
             <p className="text-muted">The specifications below are taken from Haier Pakistan’s official product page.</p>
 
             <div className="mb-[30px] mt-[22px] flex flex-wrap items-center gap-2.5">
-              <Button variant="whatsapp" onClick={openChat}>
+              <Button variant="whatsapp" onClick={() => openChat("product_page")}>
                 <WhatsAppIcon /> Ask on WhatsApp
               </Button>
               <ButtonLink to={`/contact?model=${encodeURIComponent(p.model)}`}>Enquire about this model</ButtonLink>

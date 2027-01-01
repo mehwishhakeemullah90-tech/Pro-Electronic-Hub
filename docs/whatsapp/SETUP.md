@@ -1,4 +1,6 @@
-# Save customer numbers to a Google Sheet
+# Save customer numbers to a Google Sheet (optional backup)
+
+Every customer is already saved in the website's database and shown in the admin panel under **Leads**. This Google Sheet is an optional extra copy: the site only sends to it when `LEADS_URL` is filled in.
 
 Do this once. Use the shop's own Google account, because the customer list will belong to it.
 

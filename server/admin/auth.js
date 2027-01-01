@@ -53,7 +53,7 @@ function readCookie(req) {
 
 // The visitor's address. On Vercel the platform sets x-forwarded-for itself; locally the header
 // could be faked, so the real connection address is used instead.
-function clientIp(req) {
+export function clientIp(req) {
   if (process.env.VERCEL) return (req.get("x-forwarded-for") || "").split(",")[0].trim() || "unknown";
   return req.socket.remoteAddress || "unknown";
 }

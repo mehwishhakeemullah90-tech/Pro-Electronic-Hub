@@ -1,6 +1,7 @@
 import { createContext, useContext, useRef, useState } from "react";
 import { useMatch } from "react-router-dom";
 import Button, { buttonClass } from "../components/Button";
+import HoneypotField from "../components/HoneypotField";
 import { CloseIcon, WhatsAppIcon } from "../components/Icons";
 import OffersCheckbox from "../components/OffersCheckbox";
 import { getProduct } from "../lib/catalog";
@@ -13,15 +14,18 @@ const field =
   "w-full rounded-xl border border-line bg-brand-50 px-3.5 py-3 text-base text-ink outline-none transition focus:border-brand-400 focus:bg-white focus:ring-4 focus:ring-brand-400/15";
 const labelCls = "mb-1.5 block text-[13.5px] font-semibold text-brand-900";
 
-// Gives every page openChat(), which asks for a name and number and then opens WhatsApp.
+// Gives every page openChat(source), which asks for a name and number and then opens WhatsApp.
+// source says which button opened the form (header, menu, floating, product_page, …); it is saved with the lead.
 export function WhatsAppProvider({ children }) {
   const dialog = useRef(null);
   const [error, setError] = useState("");
   const [chatUrl, setChatUrl] = useState("");
+  const source = useRef("other");
   const match = useMatch("/product/:id");
   const product = match ? getProduct(match.params.id) : null;
 
-  function openChat() {
+  function openChat(from) {
+    source.current = typeof from === "string" ? from : "other";
     setError("");
     setChatUrl("");
     dialog.current.showModal();
@@ -44,7 +48,7 @@ export function WhatsAppProvider({ children }) {
       return;
     }
     setError("");
-    saveLead({ name, phone, offers: data.has("offers"), model: product?.model, source: window.location.pathname });
+    saveLead({ name, phone, offers: data.has("offers"), model: product?.model, productId: product?.id, source: source.current, website: data.get("website") || "" });
 
     const url = whatsappUrl(
       product
@@ -87,11 +91,13 @@ export function WhatsAppProvider({ children }) {
               <input id="wa-phone" name="phone" type="tel" autoComplete="tel" placeholder="0300 1234567" maxLength={24} required className={field} />
             </div>
             <OffersCheckbox />
+            <HoneypotField />
             <p role="alert" className="text-sm font-semibold text-[#B42318] empty:hidden">{error}</p>
             <Button type="submit" variant="whatsapp">
               <WhatsAppIcon /> Continue to WhatsApp
             </Button>
             <p className="text-[12.5px] text-muted">We save your name and number so we can follow up on your enquiry.</p>
+            <p className="-mt-2 text-[12.5px] text-muted">We use your details only to reply to you and, if you tick the box, to send offers.</p>
           </form>
 
           {chatUrl && (

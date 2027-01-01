@@ -7,6 +7,7 @@ const NAV = [
   { to: "/admin", label: "Dashboard", end: true },
   { to: "/admin/products", label: "Products" },
   { to: "/admin/prices/import", label: "Import prices" },
+  { to: "/admin/leads", label: "Leads" },
 ];
 
 export default function AdminLayout() {
@@ -33,7 +34,7 @@ export default function AdminLayout() {
           </div>
           {/* Hidden on phones, where the wider logo needs the room; the admin menu below still shows it. */}
           <span className="hidden rounded-full bg-brand-100 px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.1em] text-brand-600 sm:inline">Admin</span>
-          <nav aria-label="Admin" className="ml-4 hidden gap-1 lg:flex">
+          <nav aria-label="Admin" className="ml-4 hidden gap-1 xl:flex">
             {NAV.map((n) => (
               <NavLink key={n.to} to={n.to} end={n.end} onClick={guard}
                 className={({ isActive }) => `whitespace-nowrap rounded-[10px] px-3 py-2 text-[14.5px] font-medium transition ${isActive ? "bg-brand-100 text-brand-600" : "text-ink hover:bg-brand-100 hover:text-brand-600"}`}>
@@ -42,7 +43,7 @@ export default function AdminLayout() {
             ))}
           </nav>
           <div className="ml-auto flex items-center gap-2">
-            <span className="hidden max-w-[220px] truncate text-sm text-muted xl:inline" title={email}>{email}</span>
+            <span className="hidden max-w-[220px] truncate text-sm text-muted 2xl:inline" title={email}>{email}</span>
             <a href="/" target="_blank" rel="noopener noreferrer" className="hidden whitespace-nowrap text-sm font-semibold sm:inline">View site ↗</a>
             <button type="button" onClick={signOut}
               className="cursor-pointer whitespace-nowrap rounded-full border-[1.5px] border-brand-600 px-4 py-1.5 text-sm font-semibold text-brand-600 transition hover:bg-brand-600 hover:text-white">
@@ -50,7 +51,7 @@ export default function AdminLayout() {
             </button>
           </div>
         </div>
-        <nav aria-label="Admin" className="no-scrollbar wrap flex gap-1 overflow-x-auto pb-2 lg:hidden">
+        <nav aria-label="Admin" className="wrap flex flex-wrap gap-1 pb-2 xl:hidden">
           {NAV.map((n) => (
             <NavLink key={n.to} to={n.to} end={n.end} onClick={guard}
               className={({ isActive }) => `whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-semibold ${isActive ? "bg-grad text-white" : "border border-line bg-white text-brand-900"}`}>

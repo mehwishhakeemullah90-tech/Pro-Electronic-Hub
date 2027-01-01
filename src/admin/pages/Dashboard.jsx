@@ -17,6 +17,16 @@ export default function Dashboard() {
   return (
     <>
       <PageTitle title="Dashboard" subtitle={`${data.total} products in the catalogue.`} />
+      {data.new_leads !== null && data.new_leads !== undefined && (
+        <Link to="/admin/leads?status=new"
+          className="mb-4 flex items-center justify-between gap-4 rounded-[18px] border border-line bg-white p-4 shadow-soft transition hover:-translate-y-0.5 hover:border-brand-400 sm:p-5">
+          <span>
+            <span className="block text-[13px] font-semibold text-muted">New leads</span>
+            <span className="mt-1 block text-3xl font-extrabold text-brand-900">{data.new_leads}</span>
+          </span>
+          <span className="text-sm font-semibold text-brand-600">View leads →</span>
+        </Link>
+      )}
       <div className="mb-8 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 xl:grid-cols-5">
         {data.categories.map((c) => (
           <Link key={c.slug} to={`/admin/products?category=${c.slug}`}

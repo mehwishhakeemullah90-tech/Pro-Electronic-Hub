@@ -4,6 +4,7 @@ import express, { Router } from "express";
 import pool from "../db/pool.js";
 import HttpError from "../lib/httpError.js";
 import { login, logout, requireAdmin, sessionInfo } from "./auth.js";
+import leadsRouter, { newLeadsCount } from "./leads.js";
 import { analyseImport, lockPrices, samePrice, writePrice } from "./prices.js";
 import * as v from "./validate.js";
 
@@ -19,6 +20,7 @@ router.post("/login", login);
 router.post("/logout", logout);
 router.get("/session", sessionInfo);
 router.use(requireAdmin);
+router.use("/leads", leadsRouter);
 
 // Runs fn inside one transaction: everything is saved, or nothing is.
 async function transaction(fn) {
@@ -72,18 +74,20 @@ function checkVersion(body, current) {
   }
 }
 
-// GET /api/admin/dashboard – products per category and the last 10 price changes
+// GET /api/admin/dashboard – products per category, the last 10 price changes and the number of new leads
 router.get("/dashboard", async (_req, res) => {
-  const [cats, recent] = await Promise.all([
+  const [cats, recent, newLeads] = await Promise.all([
     pool.query(`SELECT c.slug, c.name, count(p.id)::int AS count FROM categories c
                 LEFT JOIN products p ON p.category_slug = c.slug GROUP BY c.slug, c.name, c.sort_order ORDER BY c.sort_order`),
     pool.query(`SELECT h.id, h.product_id, p.model, h.old_mrp, h.new_mrp, h.source, h.note, h.changed_at
                 FROM price_history h LEFT JOIN products p ON p.id = h.product_id ORDER BY h.changed_at DESC, h.id DESC LIMIT 10`),
+    newLeadsCount(),
   ]);
   res.json({
     total: cats.rows.reduce((n, c) => n + c.count, 0),
     categories: cats.rows,
     recent_price_changes: recent.rows,
+    new_leads: newLeads, // null until migration 003 has run on this database
   });
 });
 
