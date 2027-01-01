@@ -17,17 +17,28 @@ import { CATEGORIES, FEATURED, PRODUCTS, getCategory, getProduct, imageUrl, prod
 
 const arrowLink = "whitespace-nowrap text-[15px] font-semibold";
 
-// Transparent cut-outs made for the hero; the catalogue photos keep their white background.
-const HERO_FRIDGES = [
-  { id: "hrf-276ebs", src: "/images/hero/haier-hrf-276ebs.png", width: 339, height: 910 },
-  { id: "hrf-438epb", src: "/images/hero/haier-hrf-438epb.png", width: 392, height: 987 },
-];
+// Hero background: WebP in three widths (JPG for browsers without WebP); the original is hero-bg.png.
+// It is drawn "cover", anchored on the glowing platform on the right, so phones keep the glow and platform in view.
+// Its rendered width is often wider than the screen (cover on a tall hero), hence the sizes value.
+// index.html preloads the same srcset/sizes on the home page: keep the two in sync.
+// (The fridge cut-outs haier-hrf-276ebs.png / haier-hrf-438epb.png stay in public/images/hero/ for later.)
+const HERO_BG_SRCSET = "/images/hero/hero-bg-768.webp 768w, /images/hero/hero-bg-1280.webp 1280w, /images/hero/hero-bg-2048.webp 2048w";
+const HERO_BG_SIZES = "(max-width: 1023px) 1600px, 100vw";
 
 function Hero() {
   return (
-    <section className="hero-rings relative overflow-hidden bg-grad pb-[clamp(110px,12vw,140px)] pt-[clamp(56px,8vw,96px)] text-white">
-      <div className="wrap relative z-[1] grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
-        <div>
+    // Bottom padding = the search card's overlap (48px, see QuickBar's -mt-12) + 36px of clear space under the button.
+    <section className="relative overflow-hidden bg-[#012470] pt-[20px] pb-[84px] text-white">
+      {/* The image fills the whole hero, right to its bottom edge. Its box is set by the section, so nothing moves while it loads. */}
+      <picture>
+        <source type="image/webp" srcSet={HERO_BG_SRCSET} sizes={HERO_BG_SIZES} />
+        <img src="/images/hero/hero-bg.jpg" alt="" width={2048} height={768} fetchPriority="high"
+          className="pointer-events-none absolute inset-0 size-full select-none object-cover object-[72%_100%]" />
+      </picture>
+      {/* Soft dark blue behind the text only: from the top on phones/tablets, from the left on laptops. */}
+      <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(180deg,rgb(1_36_112/0.75),rgb(1_36_112/0.4)_40%,transparent_62%)] lg:bg-[linear-gradient(90deg,rgb(1_36_112/0.7),rgb(1_36_112/0.35)_38%,transparent_60%)]" />
+      <div className="wrap relative z-[1]">
+        <div className="lg:max-w-[600px]">
           <span className="mb-[18px] inline-block rounded-full border border-white/28 bg-white/16 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.1em]">
             Haier home appliances
           </span>
@@ -38,13 +49,6 @@ function Hero() {
           <div className="mt-[26px] flex flex-wrap gap-3">
             <ButtonLink to="/category/refrigerators" variant="white">Explore refrigerators →</ButtonLink>
           </div>
-        </div>
-        <div className="relative flex items-end justify-center gap-9 before:absolute before:inset-x-[5%] before:inset-y-[10%] before:bg-[radial-gradient(circle,rgb(255_255_255/0.45),transparent_65%)] before:blur-[10px] sm:gap-14 lg:gap-10 xl:gap-14">
-          {HERO_FRIDGES.map(({ id, ...img }) => (
-            <Link key={id} to={`/product/${id}`} className="relative block transition duration-300 hover:-translate-y-1.5">
-              <img {...img} alt={`${getProduct(id).name} refrigerator`} decoding="async" className="h-[min(360px,100vw)] w-auto max-w-none sm:h-[460px] xl:h-[520px]" />
-            </Link>
-          ))}
         </div>
       </div>
     </section>
@@ -59,7 +63,7 @@ function QuickBar() {
     { to: "/compare", label: "Compare", icon: CompareIcon },
   ];
   return (
-    <div className="relative z-[5] -mt-16">
+    <div className="relative z-[5] -mt-12">
       <div className="wrap">
         <div className="grid items-center gap-6 rounded-[22px] border border-line bg-white p-4 shadow-lift sm:px-6 sm:py-5 lg:grid-cols-[1.4fr_1fr]">
           <form

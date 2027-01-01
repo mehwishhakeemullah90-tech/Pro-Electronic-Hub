@@ -10,6 +10,15 @@
     <link rel="icon" href="/images/brand/favicon-48.png" type="image/png" sizes="48x48" />
     <link rel="apple-touch-icon" href="/images/brand/apple-touch-icon.png" sizes="180x180" />
     <link rel="manifest" href="/site.webmanifest" />
+    <!-- Home page only: start loading the hero background straight away (same srcset/sizes as src/pages/Home.jsx). -->
+    <script>
+      if (location.pathname === "/") {
+        const l = Object.assign(document.createElement("link"), { rel: "preload", as: "image", type: "image/webp", fetchPriority: "high" });
+        l.setAttribute("imagesrcset", "/images/hero/hero-bg-768.webp 768w, /images/hero/hero-bg-1280.webp 1280w, /images/hero/hero-bg-2048.webp 2048w");
+        l.setAttribute("imagesizes", "(max-width: 1023px) 1600px, 100vw");
+        document.head.appendChild(l);
+      }
+    </script>
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Electronic Hub" />
     <meta property="og:title" content="Electronic Hub" />
