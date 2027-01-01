@@ -27,19 +27,16 @@ const HERO_BG_SIZES = "(max-width: 1023px) 1600px, 100vw";
 
 function Hero() {
   return (
-    <section className="relative overflow-hidden bg-[#012470] pb-[250px] pt-[clamp(56px,8vw,96px)] text-white sm:pb-[210px] lg:min-h-[580px] lg:pb-[clamp(110px,12vw,140px)]">
-      {/* Behind the search bar below (it overlaps the hero's last 64px): the colours of the image's floor edge. */}
-      <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(90deg,#012470,#0351b8_45%,#0567d8_75%,#0a77ed)]" />
-      {/* The image ends where the search bar starts, so the platform is never hidden behind it. Its box is set by the
-          section, so nothing moves while it loads. */}
+    // Bottom padding = the search card's overlap (48px, see QuickBar's -mt-12) + 36px of clear space under the button.
+    <section className="relative overflow-hidden bg-[#012470] pt-[20px] pb-[84px] text-white">
+      {/* The image fills the whole hero, right to its bottom edge. Its box is set by the section, so nothing moves while it loads. */}
       <picture>
         <source type="image/webp" srcSet={HERO_BG_SRCSET} sizes={HERO_BG_SIZES} />
         <img src="/images/hero/hero-bg.jpg" alt="" width={2048} height={768} fetchPriority="high"
-          className="pointer-events-none absolute inset-x-0 top-0 h-[calc(100%-64px)] w-full select-none object-cover object-[72%_100%]" />
+          className="pointer-events-none absolute inset-0 size-full select-none object-cover object-[72%_100%]" />
       </picture>
       {/* Soft dark blue behind the text only: from the top on phones/tablets, from the left on laptops. */}
       <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(180deg,rgb(1_36_112/0.75),rgb(1_36_112/0.4)_40%,transparent_62%)] lg:bg-[linear-gradient(90deg,rgb(1_36_112/0.7),rgb(1_36_112/0.35)_38%,transparent_60%)]" />
-      {/* Below 1024px the extra bottom space is where the platform shows, between the button and the search bar. */}
       <div className="wrap relative z-[1]">
         <div className="lg:max-w-[600px]">
           <span className="mb-[18px] inline-block rounded-full border border-white/28 bg-white/16 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.1em]">
@@ -66,7 +63,7 @@ function QuickBar() {
     { to: "/compare", label: "Compare", icon: CompareIcon },
   ];
   return (
-    <div className="relative z-[5] -mt-16">
+    <div className="relative z-[5] -mt-12">
       <div className="wrap">
         <div className="grid items-center gap-6 rounded-[22px] border border-line bg-white p-4 shadow-lift sm:px-6 sm:py-5 lg:grid-cols-[1.4fr_1fr]">
           <form
