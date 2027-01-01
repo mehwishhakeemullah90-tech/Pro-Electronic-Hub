@@ -4,8 +4,8 @@ import { Link } from "react-router-dom";
 // high-resolution screens); CSS sets the height and the width follows the aspect ratio.
 // `light` uses the white-text version for dark backgrounds (the footer).
 // On phones the height is as large as fits beside the header's three round buttons
-// (screen width − 178px of padding, gap and buttons, ÷ 8.4 for the logo's shape), never above 30px.
-const PHONE_FIT = "h-[min(30px,calc((100vw_-_178px)/8.4))] sm:h-10";
+// (screen width − 224px of padding, gap and four buttons, ÷ 8.4 for the logo's shape), never above 30px.
+const PHONE_FIT = "h-[min(30px,calc((100vw_-_224px)/8.4))] sm:h-10";
 
 export default function Logo({ light = false, size = PHONE_FIT }) {
   return (
