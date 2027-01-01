@@ -3,6 +3,7 @@ import { useSearchParams } from "react-router-dom";
 import Button, { buttonClass } from "../components/Button";
 import { HeadsetIcon } from "../components/Icons";
 import InfoCard from "../components/InfoCard";
+import HoneypotField from "../components/HoneypotField";
 import OffersCheckbox from "../components/OffersCheckbox";
 import PageHero from "../components/PageHero";
 import { useWhatsApp } from "../context/WhatsAppContext";
@@ -40,7 +41,7 @@ export default function Contact() {
       return;
     }
     setError("");
-    saveLead({ name, phone, offers: data.has("offers"), email: get("email"), topic: get("type"), model: get("model"), source: "/contact" });
+    saveLead({ name, phone, offers: data.has("offers"), email: get("email"), topic: get("type"), model: get("model"), source: "contact_form", website: get("website") });
 
     const url = whatsappUrl(
       [`Hi Electronic Hub, I'm ${name}.`, get("type"), get("model") && `Model: ${get("model")}`, get("email") && `Email: ${get("email")}`, get("message")]
@@ -97,6 +98,7 @@ export default function Contact() {
               </div>
               <div className="sm:col-span-2">
                 <OffersCheckbox />
+                <HoneypotField />
               </div>
               <div className="sm:col-span-2">
                 <p role="alert" className="mb-3 text-sm font-semibold text-[#B42318] empty:hidden">{error}</p>
@@ -122,7 +124,7 @@ export default function Contact() {
               Phone: <em>to be added</em>
               <br />
               WhatsApp:{" "}
-              <button type="button" onClick={openChat} className="cursor-pointer font-semibold text-brand-600 underline hover:text-brand-700">{WHATSAPP_DISPLAY}</button>
+              <button type="button" onClick={() => openChat("contact_page")} className="cursor-pointer font-semibold text-brand-600 underline hover:text-brand-700">{WHATSAPP_DISPLAY}</button>
               <br />
               Email: <em>to be added</em>
               <br />

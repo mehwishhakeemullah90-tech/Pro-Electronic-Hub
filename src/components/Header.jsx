@@ -83,7 +83,7 @@ export default function Header() {
                 {item.label}
               </NavLink>
             ))}
-            <Button variant="whatsapp" className="mt-3 lg:hidden" aria-label="Chat with Electronic Hub on WhatsApp" onClick={() => { setMenuOpen(false); openChat(); }}>
+            <Button variant="whatsapp" className="mt-3 lg:hidden" aria-label="Chat with Electronic Hub on WhatsApp" onClick={() => { setMenuOpen(false); openChat("menu"); }}>
               <WhatsAppIcon /> WhatsApp us
             </Button>
           </nav>
@@ -101,11 +101,11 @@ export default function Header() {
               )}
             </Link>
             {/* Phones: round icon only. Tablet and desktop: full button, where "Find a dealer" used to be. */}
-            <button type="button" onClick={openChat} aria-label="Chat with Electronic Hub on WhatsApp" className={waIconBtn}>
+            <button type="button" onClick={() => openChat("header")} aria-label="Chat with Electronic Hub on WhatsApp" className={waIconBtn}>
               <WhatsAppIcon />
             </button>
             <span className="hidden md:block">
-              <Button variant="whatsapp" size="sm" className="whitespace-nowrap" aria-label="Chat with Electronic Hub on WhatsApp" onClick={openChat}>
+              <Button variant="whatsapp" size="sm" className="whitespace-nowrap" aria-label="Chat with Electronic Hub on WhatsApp" onClick={() => openChat("header")}>
                 <WhatsAppIcon className="size-4" /> WhatsApp us
               </Button>
             </span>

@@ -3,6 +3,7 @@ import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import AdminLayout from "./AdminLayout";
 import { AuthProvider, useAuth } from "./AuthContext";
 import Dashboard from "./pages/Dashboard";
+import Leads from "./pages/Leads";
 import Login from "./pages/Login";
 import PriceImport from "./pages/PriceImport";
 import ProductEdit from "./pages/ProductEdit";
@@ -40,6 +41,7 @@ export default function AdminApp() {
             <Route path="products" element={<ProductList />} />
             <Route path="products/:id" element={<ProductEdit />} />
             <Route path="prices/import" element={<PriceImport />} />
+            <Route path="leads" element={<Leads />} />
             <Route path="*" element={<Navigate to="/admin" replace />} />
           </Route>
         </Routes>

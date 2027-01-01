@@ -7,6 +7,7 @@ import pool from "./db/pool.js";
 import HttpError from "./lib/httpError.js";
 import { ALLOWED_ORIGINS } from "./lib/origins.js";
 import categoriesRouter from "./routes/categories.js";
+import leadsRouter from "./routes/leads.js";
 import priceListRouter from "./routes/priceList.js";
 import { featuredRouter, productsRouter } from "./routes/products.js";
 
@@ -23,7 +24,7 @@ app.use(cors({ origin: (origin, done) => done(null, ALLOWED_ORIGINS.has(origin))
 // after an edit or re-seed, the public site shows the new data within about a minute.
 // Health and admin answers are never cached.
 app.use("/api", (req, res, next) => {
-  const noCache = req.path === "/health" || req.path === "/admin" || req.path.startsWith("/admin/");
+  const noCache = req.path === "/health" || req.path === "/leads" || req.path === "/admin" || req.path.startsWith("/admin/");
   if (noCache) {
     res.set("Cache-Control", "no-store");
   } else {
@@ -54,6 +55,8 @@ app.use("/api/categories", categoriesRouter);
 app.use("/api/products", productsRouter);
 app.use("/api/featured", featuredRouter);
 app.use("/api/price-list", priceListRouter);
+// The only public write: customers from the WhatsApp and contact forms (see server/routes/leads.js).
+app.use("/api/leads", leadsRouter);
 
 // Unknown /api address
 app.use("/api", (_req, _res, next) => next(new HttpError(404, "Not found.")));
@@ -65,6 +68,17 @@ app.use((err, req, res, _next) => {
   if (err instanceof HttpError) return res.status(err.status).json({ error: err.message });
   // Express's own client errors, such as a badly encoded address
   if (err.status >= 400 && err.status < 500) return res.status(err.status).json({ error: "Bad request." });
+  // Lead requests carry names and phone numbers: log only the error text (never the request or error details).
+  const leadRequest = req.path === "/api/leads" || req.path.startsWith("/api/admin/leads");
+  // The leads tables are not in this database yet (migration 003 has not been run on it).
+  if (err.code === "42P01" && (leadRequest || /relation "lead/.test(err.message))) {
+    console.error(`${req.method} ${req.path} failed: ${err.message}`);
+    return res.status(503).json({ error: "The database is missing the leads table: run migration 003 (npm run db:migrate, or db:migrate:neon for Neon)." });
+  }
+  if (leadRequest) {
+    console.error(`${req.method} ${req.path} failed: ${err.code ?? ""} ${err.message}`);
+    return res.status(500).json({ error: "Something went wrong on the server." });
+  }
   // The admin tables are not in this database yet (migration 002 has not been run on it).
   if (err.code === "42P01" && req.path.startsWith("/api/admin")) {
     console.error(`${req.method} ${req.originalUrl} failed: ${err.message}`);

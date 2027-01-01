@@ -17,7 +17,7 @@ export default function HelpBand() {
           </div>
         </div>
         <div className="flex flex-wrap gap-2.5">
-          <Button variant="whatsapp" onClick={openChat}>
+          <Button variant="whatsapp" onClick={() => openChat("help_band")}>
             <WhatsAppIcon /> WhatsApp
           </Button>
           <ButtonLink to="/contact" variant="white">Contact us</ButtonLink>

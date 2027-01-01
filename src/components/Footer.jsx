@@ -45,7 +45,7 @@ export default function Footer() {
             <li>Phone: <Todo /></li>
             <li>
               WhatsApp:{" "}
-              <button type="button" onClick={openChat} className={`cursor-pointer underline ${linkCls}`}>{WHATSAPP_DISPLAY}</button>
+              <button type="button" onClick={() => openChat("footer")} className={`cursor-pointer underline ${linkCls}`}>{WHATSAPP_DISPLAY}</button>
             </li>
             <li>Email: <Todo /></li>
             <li>Hours: <Todo /></li>
