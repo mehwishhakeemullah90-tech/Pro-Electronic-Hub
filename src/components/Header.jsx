@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
 import { useCompare } from "../context/CompareContext";
+import { useWhatsApp } from "../context/WhatsAppContext";
 import Button from "./Button";
-import { CloseIcon, CompareIcon, MenuIcon, SearchIcon } from "./Icons";
+import { CloseIcon, CompareIcon, MenuIcon, SearchIcon, WhatsAppIcon } from "./Icons";
 import Logo from "./Logo";
 import SearchField from "./SearchField";
 
@@ -17,10 +18,15 @@ const NAV = [
 const iconBtn =
   "relative grid size-10 flex-none sm:size-[42px] cursor-pointer place-items-center rounded-xl border border-line bg-white text-brand-900 transition hover:border-brand-400 hover:text-brand-600";
 
+// Round WhatsApp icon for phones, in the site's WhatsApp green (same as the floating button).
+const waIconBtn =
+  "grid size-10 flex-none cursor-pointer place-items-center rounded-full bg-[#0F7A3E] text-white transition duration-200 hover:-translate-y-0.5 hover:bg-[#0B6331] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-400/30 sm:size-[42px] md:hidden";
+
 export default function Header() {
   const { pathname } = useLocation();
   const navigate = useNavigate();
   const { ids } = useCompare();
+  const openChat = useWhatsApp(); // same form and flow as the floating WhatsApp button
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [q, setQ] = useState("");
@@ -77,6 +83,9 @@ export default function Header() {
                 {item.label}
               </NavLink>
             ))}
+            <Button variant="whatsapp" className="mt-3 lg:hidden" aria-label="Chat with Electronic Hub on WhatsApp" onClick={() => { setMenuOpen(false); openChat(); }}>
+              <WhatsAppIcon /> WhatsApp us
+            </Button>
           </nav>
 
           <div className="ml-auto flex items-center gap-1.5 sm:gap-2 lg:ml-0">
@@ -91,6 +100,15 @@ export default function Header() {
                 </span>
               )}
             </Link>
+            {/* Phones: round icon only. Tablet and desktop: full button, where "Find a dealer" used to be. */}
+            <button type="button" onClick={openChat} aria-label="Chat with Electronic Hub on WhatsApp" className={waIconBtn}>
+              <WhatsAppIcon />
+            </button>
+            <span className="hidden md:block">
+              <Button variant="whatsapp" size="sm" className="whitespace-nowrap" aria-label="Chat with Electronic Hub on WhatsApp" onClick={openChat}>
+                <WhatsAppIcon className="size-4" /> WhatsApp us
+              </Button>
+            </span>
             <button
               type="button"
               className={`${iconBtn} lg:hidden`}
