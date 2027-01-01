@@ -14,8 +14,8 @@
     <script>
       if (location.pathname === "/") {
         const l = Object.assign(document.createElement("link"), { rel: "preload", as: "image", type: "image/webp", fetchPriority: "high" });
-        l.setAttribute("imagesrcset", "/images/hero/hero-bg-768.webp 768w, /images/hero/hero-bg-1280.webp 1280w, /images/hero/hero-bg-2048.webp 2048w");
-        l.setAttribute("imagesizes", "(max-width: 1023px) 1600px, 100vw");
+        l.setAttribute("imagesrcset", "/images/hero/hero-products-768.webp 768w, /images/hero/hero-products-1280.webp 1280w, /images/hero/hero-products-2048.webp 2048w");
+        l.setAttribute("imagesizes", "(min-width: 1280px) 1150px, (min-width: 576px) 720px, 129vw");
         document.head.appendChild(l);
       }
     </script>
