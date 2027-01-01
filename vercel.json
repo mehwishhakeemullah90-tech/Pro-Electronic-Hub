@@ -38,6 +38,18 @@
       ]
     }
   ],
+  "redirects": [
+    {
+      "source": "/dealers",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/dealers/:path*",
+      "destination": "/",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/(.*)",

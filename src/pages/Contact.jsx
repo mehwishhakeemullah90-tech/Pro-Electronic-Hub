@@ -75,7 +75,6 @@ export default function Contact() {
                 <select id="cf-type" name="type" className={field}>
                   <option>Product enquiry</option>
                   <option>Service request</option>
-                  <option>Finding a dealer</option>
                   <option>Something else</option>
                 </select>
               </div>

@@ -1,5 +1,5 @@
 import { lazy, Suspense } from "react";
-import { Route, Routes } from "react-router-dom";
+import { Navigate, Route, Routes } from "react-router-dom";
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import Products from "./pages/Products";
@@ -8,7 +8,6 @@ import ProductDetail from "./pages/ProductDetail";
 import Compare from "./pages/Compare";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
-import DealerLocator from "./pages/DealerLocator";
 import NotFound from "./pages/NotFound";
 
 // The admin panel is a separate download, loaded only when someone opens /admin.
@@ -34,7 +33,8 @@ export default function App() {
         <Route path="/compare" element={<Compare />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/dealers" element={<DealerLocator />} />
+        {/* The dealer locator was removed; old links go to the home page. */}
+        <Route path="/dealers/*" element={<Navigate to="/" replace />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

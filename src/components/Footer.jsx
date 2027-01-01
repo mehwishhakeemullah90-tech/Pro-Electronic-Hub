@@ -17,7 +17,7 @@ export default function Footer() {
           <div className="mb-3.5 inline-flex rounded-[14px] bg-white px-3.5 py-2.5 shadow-soft">
             <Logo size="h-8" />
           </div>
-          <p>Official Haier home appliances for every corner of your home, available through authorised dealers.</p>
+          <p>Official Haier home appliances for every corner of your home.</p>
         </div>
         <div>
           <h4 className="mb-3.5 text-sm uppercase tracking-[0.08em] text-white">Products</h4>
@@ -33,7 +33,6 @@ export default function Footer() {
           <h4 className="mb-3.5 text-sm uppercase tracking-[0.08em] text-white">Support</h4>
           <ul className="grid gap-2">
             <li><Link to="/contact" className={linkCls}>Contact us</Link></li>
-            <li><Link to="/dealers" className={linkCls}>Dealer locator</Link></li>
             <li><Link to="/compare" className={linkCls}>Compare products</Link></li>
             <li><Link to="/about" className={linkCls}>About us</Link></li>
           </ul>

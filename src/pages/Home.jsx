@@ -4,7 +4,7 @@ import Button, { ButtonLink } from "../components/Button";
 import CategoryCard from "../components/CategoryCard";
 import EmptyState from "../components/EmptyState";
 import HelpBand from "../components/HelpBand";
-import { ChatIcon, CompareIcon, LeafIcon, PinIcon, ShieldIcon, StoreIcon, ToolIcon } from "../components/Icons";
+import { ChatIcon, CompareIcon, LeafIcon, ShieldIcon, StoreIcon, ToolIcon } from "../components/Icons";
 import InfoCard from "../components/InfoCard";
 import ProductCard from "../components/ProductCard";
 import ProductImage from "../components/ProductImage";
@@ -33,11 +33,10 @@ function Hero() {
           </span>
           <h1 className="mb-4 text-[clamp(2.3rem,5vw,3.7rem)] font-extrabold tracking-[-0.02em] text-white">Smart appliances for every corner of your home.</h1>
           <p className="max-w-[520px] text-[clamp(1rem,1.5vw,1.15rem)] text-[#EAF5FF]">
-            Refrigerators, air conditioners, washing machines, LED TVs and deep freezers – browse {PRODUCTS.length} Haier models and find an authorised dealer near you.
+            Refrigerators, air conditioners, washing machines, LED TVs and deep freezers – browse {PRODUCTS.length} Haier models.
           </p>
           <div className="mt-[26px] flex flex-wrap gap-3">
             <ButtonLink to="/category/refrigerators" variant="white">Explore refrigerators →</ButtonLink>
-            <ButtonLink to="/dealers" variant="ghost">Find a dealer</ButtonLink>
           </div>
         </div>
         <div className="relative flex items-end justify-center gap-9 before:absolute before:inset-x-[5%] before:inset-y-[10%] before:bg-[radial-gradient(circle,rgb(255_255_255/0.45),transparent_65%)] before:blur-[10px] sm:gap-14 lg:gap-10 xl:gap-14">
@@ -57,7 +56,6 @@ function QuickBar() {
   const [q, setQ] = useState("");
   const links = [
     { to: "/contact", label: "Product enquiry", icon: ChatIcon },
-    { to: "/dealers", label: "Dealer locator", icon: PinIcon },
     { to: "/compare", label: "Compare", icon: CompareIcon },
   ];
   return (
@@ -75,7 +73,7 @@ function QuickBar() {
             <SearchField value={q} onChange={setQ} />
             <Button type="submit">Search</Button>
           </form>
-          <div className="grid grid-cols-3 gap-2">
+          <div className="grid grid-cols-2 gap-2">
             {links.map(({ to, label, icon: Icon }) => (
               <Link key={to} to={to} className="flex flex-col items-center gap-1.5 rounded-[14px] px-1.5 py-2.5 text-center text-[11.5px] font-semibold text-brand-900 hover:bg-brand-100 hover:text-brand-600 sm:text-[12.5px]">
                 <Icon className="size-[22px] text-brand-600" />
@@ -167,7 +165,7 @@ export default function Home() {
             <InfoCard icon={ShieldIcon} title="Genuine products">Every product comes with official warranty details.</InfoCard>
             <InfoCard icon={ToolIcon} title="After-sales support">Help with installation, service and warranty questions.</InfoCard>
             <InfoCard icon={LeafIcon} title="Energy-efficient range">Appliances chosen to help keep running costs down.</InfoCard>
-            <InfoCard icon={StoreIcon} title="Authorised dealers">Buy with confidence from our dealer network.</InfoCard>
+            <InfoCard icon={StoreIcon} title="Clear, official prices">See the official MRP for every model before you buy.</InfoCard>
           </div>
         </div>
       </section>
@@ -175,11 +173,10 @@ export default function Home() {
       <section className="section-y bg-brand-100">
         <div className="wrap">
           <SectionHead eyebrow="Service & support" title="We are here after you buy" />
-          <div className="grid gap-3 sm:gap-5 lg:grid-cols-3">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-5">
             {[
               { icon: ChatIcon, title: "Product enquiry", text: "Ask about a model, availability or which appliance suits your home.", to: "/contact", cta: "Contact us →" },
               { icon: ToolIcon, title: "Request a service", text: "Get help with installation, repair or maintenance.", to: "/contact", cta: "Get started →" },
-              { icon: PinIcon, title: "Find a dealer", text: "Locate an authorised dealer in your city.", to: "/dealers", cta: "Get started →" },
             ].map((s) => (
               <InfoCard key={s.title} icon={s.icon} title={s.title}>
                 <p>{s.text}</p>
