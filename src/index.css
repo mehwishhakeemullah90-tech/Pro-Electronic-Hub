@@ -88,28 +88,6 @@
   transform: none;
 }
 
-/* Decorative rings behind the hero */
-.hero-rings::before,
-.hero-rings::after {
-  content: "";
-  position: absolute;
-  border-radius: 9999px;
-  border: 1px solid rgb(255 255 255 / 0.14);
-  pointer-events: none;
-}
-.hero-rings::before {
-  width: 620px;
-  height: 620px;
-  right: -160px;
-  top: -220px;
-}
-.hero-rings::after {
-  width: 900px;
-  height: 900px;
-  right: -320px;
-  top: -360px;
-}
-
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
