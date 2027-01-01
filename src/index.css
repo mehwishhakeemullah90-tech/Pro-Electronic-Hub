@@ -45,6 +45,37 @@
     padding-inline: 16px;
   }
 }
+/* Home hero (see Home.jsx). --w is the photo's width; in the photo (2048x988) the products span 21.7%-99.4% of the
+   width, the lower platform ends 73.4% down (26.6% of the height, 0.1285 of the width, is plain floor) and the products
+   are 0.347 of the width tall. The platform is put 60px above the hero's bottom: 48px go behind the search card,
+   12px of floor stay visible. The photo's edges fade into the hero's blue, so no edge line shows. */
+.hero-products {
+  --w: min(720px, calc((100vw - 16px) * 1.287)); /* phones/tablets: products nearly full width, at most 560px */
+  background: linear-gradient(180deg, #012470 0%, #012a85 60%, #013596 100%);
+  padding-bottom: calc(84px + var(--w) * 0.347); /* room under the button for the products */
+}
+.hero-photo {
+  width: var(--w);
+  max-width: none;
+  height: auto;
+  bottom: calc(60px - var(--w) * 0.1285);
+  left: calc(50% - var(--w) * 0.6055); /* products centred */
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 16%, #000 92%, transparent), linear-gradient(180deg, transparent, #000 6%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, transparent, #000 16%, #000 92%, transparent), linear-gradient(180deg, transparent, #000 6%);
+  mask-composite: intersect;
+}
+@media (min-width: 1280px) {
+  /* Laptops: products start ~35px after the end of the text (text starts at the wrap's edge, ~545px wide). */
+  .hero-products {
+    --w: min(1150px, calc((100vw - max(24px, 50vw - 576px) - 580px) * 1.277));
+    padding-bottom: 84px;
+  }
+  .hero-photo {
+    left: auto;
+    right: 0;
+  }
+}
 @utility section-y {
   padding-block: clamp(56px, 8vw, 88px);
 }
